@@ -1,29 +1,15 @@
-**Test Plan (All platforms)**
+### Test Plan (Initial implementation)
 
-* Verify upgrade shows Binance widget on the new tab page
-* Verify widget doesn't show on Private/Guest/Tor windows
-* Verify able to sign up on Binance using the referral link from the widget
-* Verify any transaction that goes through the widget uses the referral link(just check the URL that opens in same tab or check headers for the referral?)
-* Verify existing user account on Binance works fine the widget
-* Verify 2 Binance account doesn't cause the widget to break (Sign up using the widget, logout and login with a second account, the widget should pick up the new login and work)
-* Verify account balance is shown correctly on the widget 
-* Verify clearing browser data doesn't disconnect the widget 
-* Verify disable/enable widget doesn't lose connect state
-
--------
-
-**Desktop**
-
-* Verify multiple browser profiles doesn't affect the widget usage on each of them
-* Verify widget is shown correctly irrespective of browser size
-* Verify disable/enable widget from setting doesn't disconnect the active user account
-* Verify any account transaction updates the widget automatically with balance (2 windows, one new tab with widget and second window where the transaction happens )
-* Verify setup fails when either an invalid API Key or secret key is entered
-* Verify able to complete the setup successfully even after multiple failed attempts to connect API Key
-
------
-
-**Mobile**
-
-* Verify device orientation doesn't hide the widget in new tab
-* Verify widget doesn't conflict with Binance app(if installed) once signed in
+- [ ] Verify Binance widget is stacked behind Rewards widget on a clean install profile
+- [ ] Verify clicking on Binance widget brings it into focus and backgrounds Rewards widget 
+- [ ] Verify you are able to hide Binance widget from NTP by clicking on the drop-down arrow and selecting `Hide`
+- [ ] Verify you are able to hide/show Binance widget via dashboard settings
+- [ ] Verify bringing Binance widget into foreground and restarting browser retains Binance widget as the foreground widget
+- [ ] Verify clicking on `Buy` opens the landing page in a new tab 
+- [ ] Verify correct asset name is shown in the landing page for both Fiat and Crypto asset
+- [ ] Verify landing page uses correct ref code
+- [ ] Verify for an existing session on `https://binance.com`, landing page doesn't ask for login
+- [ ] Verify for an existing session on `https://binance.com` and `https://binance.us`, landing page uses the correct session to buy assets on 
+- [ ] Verify invalid input (text/special characters) are not permitted in Fiat asset field on the widget
+- [ ] Verify only 2 decimal values are used for Fiat currency field on the landing page
+- [ ] Verify you are able to make a successful purchase of Crypto asset from the landing page
