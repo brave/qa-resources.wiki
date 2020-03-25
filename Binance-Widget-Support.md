@@ -14,3 +14,4 @@
 - [ ] Verify invalid input (text/special characters) are not permitted in Fiat asset field on the widget
 - [ ] Verify only 2 decimal values are used for Fiat currency field on the landing page
 - [ ] Verify you are able to make a successful purchase of Crypto asset from the landing page
+- [ ] Verify Binance widget is not listed on NTP for Japanese install
