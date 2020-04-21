@@ -2,7 +2,7 @@ You can download/view the current staging publisher list from the following URL:
 
 * `https://publishers-staging-distro.basicattentiontoken.org/api/v3/public/channels`
 
-List of publisher/website created by @laurenwags:
+List of publisher/website created by **@laurenwags**:
 
 * `Website` - https://laurenwags.github.io
 * `YouTube` - https://www.youtube.com/channel/UCCs7AQEDwrHEc86r0NNXE_A
@@ -12,7 +12,7 @@ List of publisher/website created by @laurenwags:
 * `Reddit` - http://reddit.com/u/beachbum0407
 * `Vimeo` - https://vimeo.com/bravelaurenwags
 
-List of publisher/website created by @kjozwiak:
+List of publisher/website created by **@kjozwiak**:
 
 * `Website` - https://kjozwiakstaging.github.io
 
