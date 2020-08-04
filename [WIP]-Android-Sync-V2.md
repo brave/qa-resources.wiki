@@ -1,6 +1,6 @@
 ### Standalone Sync chain
 
-*Create a standalone Sync chain using QR code*
+**Create a standalone Sync chain using QR code**
 
 - Clean install
 - Go to Settings -> Advanced -> Sync 
@@ -11,7 +11,7 @@
 - Click on Done
 - Verify device is listed correctly 
 
-*Create a standalone Sync chain using Code words*
+**Create a standalone Sync chain using Code words**
 
 - Clean install
 - Go to Settings -> Advanced -> Sync 
@@ -22,14 +22,14 @@
 - Click on Done
 - Verify device is listed correctly 
 
-*Create a sync chain when device is offline*
+**Create a sync chain when device is offline**
 
 - Clean install
 - Disconnect network on device
 - Go to Settings -> Advanced -> Sync -> Start a new sync chain
 - Make sure erorr message is shown for no network connectivity 
 
-*Remove a sync chain when device is offline*
+**Remove a sync chain when device is offline**
 
 - Clean install
 - Create a sync chain on the device
@@ -37,16 +37,16 @@
 - Go to Settings -> Advanced -> Sync -> Remove device
 - Make sure erorr message is shown for no network connectivity 
 
-*Remove sync chain on device*
+**Remove sync chain on device**
 
 - Create a sync chain on the device
 - Go to Settings -> Advanced -> Sync -> Remove device
 - Ensure sync chain is removed and goes back to optin page
 - Ensure Credentials/Identity is removed on `brave://sync-interals`
 
-#### Sync Internals check
+### Sync Internals check
 
-*Verify Identity of sync chain*
+**Verify Identity of sync chain**
 
 - Clean install 
 - Create a standalone sync chain on the device
@@ -55,13 +55,13 @@
 - Recreate a standalone sync chain again on the same device
 - Verify values are different from the one created in step 3
 
-*Verify Credentials of sync chain*
+**Verify Credentials of sync chain**
 
 - Create a standalone sync chain on the device
 - Go to `chrome://sync-internals`
 - Verify under Credentials in brave://sync-interanls, `Has token` is set to `True`
 
-*Verify Encryption of sync chain*
+**Verify Encryption of sync chain**
 
 - Create a standalone sync chain on the device
 - Go to `chrome://sync-internals`
@@ -84,7 +84,7 @@
 
 ### Sync Bookmarks 
 
-*Default sync bookmarks*
+**Default sync bookmarks**
 
 - Clean install 
 - Create a sync chain 
