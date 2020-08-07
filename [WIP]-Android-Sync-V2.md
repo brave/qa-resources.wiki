@@ -1,4 +1,4 @@
-### Standalone Sync chain
+## Standalone Sync chain
 
 **Create a standalone Sync chain using QR code**
 
@@ -22,12 +22,6 @@
 - Click on Done
 - Verify device is listed correctly 
 
-**Create a sync chain when device is offline**
-
-- Clean install
-- Disconnect network on device
-- Go to Settings -> Advanced -> Sync -> Start a new sync chain
-- Make sure erorr message is shown for no network connectivity 
 
 **Remove a sync chain when device is offline**
 
@@ -44,7 +38,34 @@
 - Ensure sync chain is removed and goes back to optin page
 - Ensure Credentials/Identity is removed on `brave://sync-interals`
 
-### Sync Internals check
+----------------------
+
+## Offline Sync
+
+**Sync chain creation**
+
+- Clean install
+- Disconnect network on device
+- Go to Settings -> Advanced -> Sync -> Start a new sync chain
+- Ensure device name is not listed
+- Verify Categories button is enabled 
+- Verified you `Add another device` button is enabled 
+- Verify QR code shows up when `Add a mobile` option is selected
+- Verify code words shows up when `Add a Computer` option is selected
+- Verify if device goes online sync setup process is complete and shows the device name
+
+**Sync chain removal**
+
+- Clean install 
+- Join a sync chain either by scanning QR code or by adding code words
+- Put device in aeroplane mode or disconnect network
+- Got to Settings -> Advanced -> Sync 
+- Click on `Remove this device` 
+- Bring device back online, ensure device is removed from sync chain
+
+----------------------
+
+## Sync Internals check
 
 **Verify Identity of sync chain**
 
@@ -69,8 +90,45 @@
   - `Encryption Types` lists ```Bookmarks, Preferences, Passwords, Autofill Profiles, Autofill, Autofill Wallet Metadata, Themes, Typed URLs, Extensions, Search Engines, Sessions, Apps, App settings, Extension settings, Dictionary, Favicon Images, Favicon Tracking, Device Info, App List, Arc Package, Printers, Reading List, Send Tab To Self, Wifi Configurations, Web Apps, OS Preferences```
   - `Passphrase Type` is `PassphraseType::kCustomPassphrase`
 
+----------------------
 
-### Multi-device sync
+## Invalid Sync codes
+
+**No code words**
+
+- Clean install 
+- Go to Settings -> Advanced -> Sync
+- Select `Scan or enter sync code`
+- Select `Enter code words`
+- Click on `Confirm`
+- Ensure warning message is shown that says `Sync could not be setup [Incorrect number of words]
+
+
+**Wrong code words**
+
+- Clean install 
+- Go to Settings -> Advanced -> Sync
+- Select `Scan or enter sync code`
+- Select `Enter code words` and type in incorrect sync codes
+- Click on `Confirm`
+- Ensure warning message is shown that says `Sync could not be setup [Wrong sync code]
+
+
+**Leading and trailing spaces**
+
+- Clean install 
+- Go to Settings -> Advanced -> Sync
+- Select `Scan or enter sync code`
+- Select `Enter code words`
+- Add whitespace leading to sync code and after the code words
+- Click on `Confirm`
+- Ensure Sync chain is created successfully
+
+----------------------
+
+## Multi-device sync
+
+**Android <> Android Sync**
 
 - Clean install on `Device A`
 - Create a sync chain on the device 
@@ -82,7 +140,43 @@
 - Verify `Username` under Identity in `brave://sync-internals` is same on both devices
 
 
-### Sync Bookmarks 
+**Android <> Desktop Sync**
+
+- Clean install on `Device A`
+- Create a sync chain on the device 
+- Click on `Add another device`
+- Click on `Add a computer` device
+- Copy the code words on `Device B`
+- Ensure sync chain is created on `Device B` and is listed under devices on `Device A`
+- Verify code words is same on both the devices
+- Verify `Username` under Identity in `brave://sync-internals` is same on both devices
+
+
+**Desktop <> Android Sync**
+
+- Clean install on desktop(Device A)
+- Create a sync chain on the `Device A` 
+- Click on `Add another device`
+- Click on `Add a mobile` device
+- Scan the QR code on a Android `Device B`
+- Ensure sync chain is created on `Device B` and is listed under devices on `Device A`
+- Verify code words is same on both the devices
+- Verify `Username` under Identity in `brave://sync-internals` is same on both devices
+
+**Desktop <> Android Sync**
+
+- Clean install on desktop(Device A)
+- Create a sync chain on the `Device A` 
+- Click on `Add another device`
+- Click on `Add a computer` device
+- Copy-paste/Type the code words on Android `Device B`
+- Ensure sync chain is created on `Device B` and is listed under devices on `Device A`
+- Verify code words is same on both the devices
+- Verify `Username` under Identity in `brave://sync-internals` is same on both devices
+
+----------------------
+
+## Manage Sync Settings
 
 **Default sync bookmarks**
 
@@ -91,3 +185,199 @@
 - Click on `Categories`
 - Verify Bookmarks sync is enabled by default
 
+
+**Sync All On/Off**
+
+- Clean install
+- Create a sync chain
+- Click on `Categories`
+- Verify Bookmarks sync is enabled by default
+- Eanble `Sync All` option
+- Ensure all sub categories gets enabled
+- Turn off `Sync All`
+- Ensure all sub categories remain enabled and user has to turn off them individually
+
+----------------------
+
+## Autofill Sync
+
+**Autofill On**
+
+- Clean install on Android `Device A`
+- Create a sync chain and **enable** Autofill sync
+- Go to Settings -> Basics -> Addresses and More -> Add address
+- Save new address
+- Add Android `Device B` to the sync chain
+- Wait till sync connection is established and sync happens
+- Ensure address from `Device A` is sync'd to `Device B`
+- Add a desktop `Device C` to the sycn chain
+- Ensure address is sync'd on  `Device C` as well
+
+**Autofill Off**
+
+- Clean install on Android `Device A`
+- Create a sync chain and keep defaults (Autofill disabled)
+- Go to Settings -> Basics -> Addresses and More -> Add address
+- Save new address
+- Add Android `Device B` to the sync chain
+- Wait till sync connection is established and sync happens
+- Ensure address from `Device A` is **note** sync'd to `Device B`
+- Add a desktop `Device C` to the sycn chain
+- Ensure address is **not** sync'd on  `Device C` as well
+
+**Edit Autofill**
+
+- Clean install on Android `Device A`
+- Create a sync chain and **enable** Autofill sync
+- Go to Settings -> Basics -> Addresses and More -> Add address
+- Save new address
+- Add Android `Device B` to the sync chain
+- Wait till sync connection is established and sync happens
+- Ensure address from `Device A` is sync'd to `Device B`
+- Add a desktop `Device C` to the sycn chain
+- Ensure address is sync'd on  `Device C` as well
+- Edit address on `Device B`, ensure the update propogates to all devices on the chain
+- Edit address on `Device C`, ensure the new update is propogated to all devices on the chain
+
+**Delete Autofill**	
+
+- Clean install on Android `Device A`
+- Create a sync chain and **enable** Autofill sync
+- Go to Settings -> Basics -> Addresses and More -> Add address
+- Save new address
+- Add Android `Device B` to the sync chain
+- Wait till sync connection is established and sync happens
+- Ensure address from `Device A` is sync'd to `Device B`
+- Add a desktop `Device C` to the sycn chain
+- Ensure address is sync'd on  `Device C` as well
+- Delete address on `Device B`, ensure the address is removed on all devices
+
+----------------------
+
+## Bookmark Sync
+
+**Bookmarks On**
+**Bookmarks off**
+**Edit Bookmarks**
+**Delete Bookmarks**
+**Reorder Bookmarks**
+
+----------------------
+
+## History Sync
+
+**History On**
+
+- Clean install on Android `Device A`
+- Create a sync chain and **enable** History sync
+- Browse some sites on `Device A`
+- Add Android `Device B` to the sync chain
+- Wait till sync connection is established and sync happens
+- Ensure history from `Device A` is sync'd to `Device B`
+- Add a desktop `Device C` to the sycn chain
+- Ensure history is sync'd on  `Device C` as well
+
+**History Off**
+
+- Clean install on Android `Device A`
+- Create a sync chain and **disable** History sync
+- Browse some sites on `Device A`
+- Add Android `Device B` to the sync chain
+- Wait till sync connection is established and sync happens
+- Ensure history from `Device A` is sync'd to `Device B`
+- Add a desktop `Device C` to the sycn chain
+- Ensure history is sync'd on  `Device C` as well
+
+**Delete History**
+
+- Clean install on Android `Device A`
+- Create a sync chain and **enable** history sync
+- Visit `https://slashdot.org` on `Device A` 
+- Add Android `Device B` to the sync chain
+- Wait till sync connection is established and sync happens
+- Add a desktop `Device C` to the sycn chain
+- Visit a `https://brave.com` on `Device C` 
+- Ensure `https://slashdot.org` and `https://brave.com` is listed on all three devices
+- Delete browsing history on `Device B`
+- Ensure history is removed on all devices
+
+----------------------
+
+## Open Tabs Sync
+
+**Open Tabs On**
+TBA
+
+**Open Tabs Off**
+TBA
+
+----------------------
+
+## Passwords Sync
+
+**Passwords On**
+
+- Clean install on Android `Device A`
+- Create a sync chain and **enable** Password sync
+- Visit a site and enter password
+- Save password when prompted
+- Sign out and click on login field, ensure saved password prompt is shown
+- Add Android `Device B` to the sync chain
+- Wait till sync connection is established and sync happens
+- Ensure password from `Device A` is sync'd to `Device B`
+- Visit the same site on `Device B` and click on login field, ensure saved password prompt is shown
+- Add a desktop `Device C` to the sycn chain
+- Ensure password is sync'd on  `Device C` as well
+- Visit the same site on `Device B` and click on login field, ensure saved password prompt is shown
+
+**Passwords Off**
+
+- Clean install on Android `Device A`
+- Create a sync chain and **disable** Password sync
+- Visit a site and enter password
+- Save password when prompted
+- Sign out and click on login field, ensure saved password prompt is shown
+- Add Android `Device B` to the sync chain
+- Wait till sync connection is established and sync happens
+- Ensure password from `Device A` is **not** sync'd to `Device B`
+- Visit the same site on `Device B` and click on login field, ensure saved password prompt is shown
+- Add a desktop `Device C` to the sycn chain
+- Ensure password is **not** sync'd on  `Device C` as well
+- Visit the same site on `Device B` and click on login field, ensure saved password prompt is shown
+
+**Delete Passwords**	
+
+- Clean install on Android `Device A`
+- Create a sync chain and **enable** Password sync
+- Visit a site and enter password
+- Save password when prompted
+- Sign out and click on login field, ensure saved password prompt is shown
+- Add Android `Device B` to the sync chain
+- Wait till sync connection is established and sync happens
+- Ensure password from `Device A` is sync'd to `Device B`
+- Add a desktop `Device C` to the sycn chain
+- Ensure password is sync'd on  `Device C` as well
+- Visit the same site on `Device C` and click on login field, ensure saved password prompt is shown
+- Delete password on `Device B`, ensure password is removed on all devices
+
+----------------------
+
+## Settings Sync
+
+**Settings On**
+
+- Clean install on Android `Device A`
+- Create a sync chain and **enable** Settings sync
+- Go to Settings -> Privacy -> Enable Preload pages for faster browsing and searching
+- Add Android `Device B` to the sync chain and **enable** Settings sync
+- Wait till sync connection is established and sync happens
+- Ensure `Preload pages for faster browsing and searching` setting is enabled on `Device B`
+
+**Settings Off**
+
+- Clean install on Android `Device A`
+- Create a sync chain and **enable** Settings sync
+- Go to Settings -> Privacy -> Enable Preload pages for faster browsing and searching
+- Add Android `Device B` to the sync chain and **disable** Settings sync
+- Wait till sync connection is established and sync happens
+- Ensure `Preload pages for faster browsing and searching` setting is **not sync'd** on `Device B`
