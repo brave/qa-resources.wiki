@@ -388,10 +388,31 @@
 ## Open Tabs Sync
 
 **Open Tabs On**
-TBA
+
+- Clean install on Android `Device A`
+- Create a sync chain and **enable** Open tabs sync
+- Add desktop `Device B` to the sync chain 
+- **Enable** Open tabs sync on desktop
+- Visit a page on desktop
+- Right click on the tab and click on `Send to <device name> Phone`
+- Ensure `Device A` gets a notification message about the page visited and shows `Sent from <device name>`
+- Click on notification message on Android, loads the page in a new tab
+- Visit a second page on Desktop and send it to mobile device
+- Ensure Android device gets a new notification about the site sent from desktop
+- Encure page is automatically added in history
 
 **Open Tabs Off**
-TBA
+
+
+- Clean install on Android `Device A`
+- Create a sync chain and **disable** Open tabs sync
+- Add desktop `Device B` to the sync chain 
+- **Enable** Open tabs sync on desktop
+- Visit a page on desktop
+- Right click on the tab and click on `Send to <device name> Phone`
+- Ensure `Device A` **doesn't** get any notification of the page that was sent
+- Ensure `Device A` **doesn't** have the page listed in history
+
 
 ----------------------
 
