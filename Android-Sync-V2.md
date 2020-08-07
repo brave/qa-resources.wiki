@@ -372,17 +372,26 @@
 - Delete browsing history on `Device B`
 - Ensure history is removed on all devices
 
+**Private Tabs History**
+
+- Clean install on Android `Device A`
+- Create a sync chain and **enable** History sync
+- Browse some sites on `Device A`
+- Add Android `Device B` to the sync chain
+- Wait till sync connection is established and device syncs
+- Ensure history from `Device A` is sync'd to `Device B`
+- Visit a site in a private tab on `Device B`
+- Ensure sites visited in private tab **doesn't** sync
+
 ----------------------
 
 ## Open Tabs Sync
 
 **Open Tabs On**
-
-TBA as desktop doesn't show `Send to Phone` option on a tab
+TBA
 
 **Open Tabs Off**
-
-TBA as desktop doesn't show `Send to Phone` option on a tab
+TBA
 
 ----------------------
 
