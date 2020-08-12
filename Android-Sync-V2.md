@@ -29,14 +29,14 @@
 - Create a sync chain on the device
 - Disconnect network on device
 - Go to Settings -> Advanced -> Sync -> Remove device
-- Make sure erorr message is shown for no network connectivity 
+- Make sure error message is shown for no network connectivity 
 
 **Remove sync chain on device**
 
 - Create a sync chain on the device
 - Go to Settings -> Advanced -> Sync -> Remove device
 - Ensure sync chain is removed and goes back to optin page
-- Ensure Credentials/Identity is removed on `brave://sync-interals`
+- Ensure Credentials/Identity is removed on `brave://sync-internals`
 
 ----------------------
 
@@ -58,7 +58,7 @@
 
 - Clean install 
 - Join a sync chain either by scanning QR code or by adding code words
-- Put device in aeroplane mode or disconnect network
+- Put the device in aeroplane mode or disconnect network
 - Got to Settings -> Advanced -> Sync 
 - Click on `Remove this device` 
 - Bring device back online, ensure device is removed from sync chain
@@ -80,7 +80,7 @@
 
 - Create a standalone sync chain on the device
 - Go to `chrome://sync-internals`
-- Verify under Credentials in brave://sync-interanls, `Has token` is set to `True`
+- Verify under Credentials in brave://sync-internals, `Has token` is set to `True`
 
 **Verify Encryption of sync chain**
 
@@ -192,7 +192,7 @@
 - Create a sync chain
 - Click on `Categories`
 - Verify Bookmarks sync is enabled by default
-- Eanble `Sync All` option
+- Enable `Sync All` option
 - Ensure all sub categories gets enabled
 - Turn off `Sync All`
 - Ensure all sub categories remain enabled and user has to turn off them individually
@@ -210,7 +210,7 @@
 - Add Android `Device B` to the sync chain
 - Wait till sync connection is established and device syncs
 - Ensure address from `Device A` is sync'd to `Device B`
-- Add a desktop `Device C` to the sycn chain
+- Add a desktop `Device C` to the sync chain
 - Ensure address is sync'd on  `Device C` as well
 
 **Autofill Off**
@@ -221,8 +221,8 @@
 - Save new address
 - Add Android `Device B` to the sync chain
 - Wait till sync connection is established and device syncs
-- Ensure address from `Device A` is **note** sync'd to `Device B`
-- Add a desktop `Device C` to the sycn chain
+- Ensure address from `Device A` is **not** sync'd to `Device B`
+- Add a desktop `Device C` to the sync chain
 - Ensure address is **not** sync'd on  `Device C` as well
 
 **Edit Autofill**
@@ -234,10 +234,10 @@
 - Add Android `Device B` to the sync chain
 - Wait till sync connection is established and device syncs
 - Ensure address from `Device A` is sync'd to `Device B`
-- Add a desktop `Device C` to the sycn chain
+- Add a desktop `Device C` to the sync chain
 - Ensure address is sync'd on  `Device C` as well
-- Edit address on `Device B`, ensure the update propogates to all devices on the chain
-- Edit address on `Device C`, ensure the new update is propogated to all devices on the chain
+- Edit address on `Device B`, ensure the update propagates to all devices on the chain
+- Edit address on `Device C`, ensure the new update is propagated to all devices on the chain
 
 **Delete Autofill**	
 
@@ -248,7 +248,7 @@
 - Add Android `Device B` to the sync chain
 - Wait till sync connection is established and device syncs
 - Ensure address from `Device A` is sync'd to `Device B`
-- Add a desktop `Device C` to the sycn chain
+- Add a desktop `Device C` to the sync chain
 - Ensure address is sync'd on  `Device C` as well
 - Delete address on `Device B`, ensure the address is removed on all devices
 
@@ -258,7 +258,7 @@
 
 **Bookmarks On**
 
-- Clean instal on Android `Device A`
+- Clean install on Android `Device A`
 - Add a few bookmarks
 - Create a sync chain and **enable** Bookmark sync
 - Add a second set of bookmarks
@@ -272,7 +272,7 @@
 
 **Bookmarks off**
 
-- Clean instal on Android `Device A`
+- Clean install on Android `Device A`
 - Add a few bookmarks
 - Create a sync chain and **enable** Bookmark sync
 - Add a second set of bookmarks
@@ -286,7 +286,7 @@
 
 **Edit Bookmarks**
 
-- Clean instal on Android `Device A`
+- Clean install on Android `Device A`
 - Create a sync chain and **enable** Bookmark sync
 - Visit `https://brave.com` and add it as bookmark
 - Add Android `Device B` to the sync chain 
@@ -298,12 +298,12 @@
 - Ensure `https://brave.com` updates to `https://basicattentiontoken.org` on `Device A` as well
 - Add a desktop `Device C` to the sync chain and **enable** Bookmark Sync
 - Ensure `Device C` gets two bookmarks under Mobile Bookmarks  `https://basicattentiontoken.org` and `https://espn.com` 
-- Edit `https://espn.com` to `https://formual1.com` on desktop
-- Ensure `https://espn.com` updates to `https://formual1.com` on both `Device A` and `Device B`
+- Edit `https://espn.com` to `https://formula.com` on desktop
+- Ensure `https://espn.com` updates to `https://formula.com` on both `Device A` and `Device B`
 
 **Delete Bookmarks**
 
-- Clean instal on Android `Device A`
+- Clean install on Android `Device A`
 - Create a sync chain and **enable** Bookmark sync
 - Visit `https://brave.com` and add it as bookmark
 - Add Android `Device B` to the sync chain 
@@ -320,7 +320,7 @@
 
 **Reorder Bookmarks**
 
-- Clean instal on Android `Device A`
+- Clean install on Android `Device A`
 - Create a sync chain and **enable** Bookmark sync
 - Visit `https://brave.com` and add it as bookmark under a folder `Folder 1`
 - Add Android `Device B` to the sync chain 
@@ -345,7 +345,7 @@
 - Add Android `Device B` to the sync chain
 - Wait till sync connection is established and device syncs
 - Ensure history from `Device A` is sync'd to `Device B`
-- Add a desktop `Device C` to the sycn chain
+- Add a desktop `Device C` to the sync chain
 - Ensure history is sync'd on  `Device C` as well
 
 **History Off**
@@ -356,7 +356,7 @@
 - Add Android `Device B` to the sync chain
 - Wait till sync connection is established and device syncs
 - Ensure history from `Device A` is sync'd to `Device B`
-- Add a desktop `Device C` to the sycn chain
+- Add a desktop `Device C` to the sync chain
 - Ensure history is sync'd on  `Device C` as well
 
 **Delete History**
@@ -366,7 +366,7 @@
 - Visit `https://slashdot.org` on `Device A` 
 - Add Android `Device B` to the sync chain
 - Wait till sync connection is established and device syncs
-- Add a desktop `Device C` to the sycn chain
+- Add a desktop `Device C` to the sync chain
 - Visit a `https://brave.com` on `Device C` 
 - Ensure `https://slashdot.org` and `https://brave.com` is listed on all three devices
 - Delete browsing history on `Device B`
@@ -399,10 +399,9 @@
 - Click on notification message on Android, loads the page in a new tab
 - Visit a second page on Desktop and send it to mobile device
 - Ensure Android device gets a new notification about the site sent from desktop
-- Encure page is automatically added in history
+- Ensure page is automatically added in history
 
 **Open Tabs Off**
-
 
 - Clean install on Android `Device A`
 - Create a sync chain and **disable** Open tabs sync
@@ -413,6 +412,15 @@
 - Ensure `Device A` **doesn't** get any notification of the page that was sent
 - Ensure `Device A` **doesn't** have the page listed in history
 
+**Send tabs from Android -> Desktop**
+
+- Clean install on Android device 
+- Create a sync chain on Android 
+- Add a desktop device to the sync chain using code words
+- Visit some page on Android
+- On active tab, press Menu -> Share -> Send to your devices
+- Select desktop device which is part of sync chain
+- Open tabs should be sent to desktop 
 
 ----------------------
 
@@ -429,7 +437,7 @@
 - Wait till sync connection is established and device syncs
 - Ensure password from `Device A` is sync'd to `Device B`
 - Visit the same site on `Device B` and click on login field, ensure saved password prompt is shown
-- Add a desktop `Device C` to the sycn chain
+- Add a desktop `Device C` to the sync chain
 - Ensure password is sync'd on  `Device C` as well
 - Visit the same site on `Device B` and click on login field, ensure saved password prompt is shown
 
@@ -444,7 +452,7 @@
 - Wait till sync connection is established and device syncs
 - Ensure password from `Device A` is **not** sync'd to `Device B`
 - Visit the same site on `Device B` and click on login field, ensure saved password prompt is shown
-- Add a desktop `Device C` to the sycn chain
+- Add a desktop `Device C` to the sync chain
 - Ensure password is **not** sync'd on  `Device C` as well
 - Visit the same site on `Device B` and click on login field, ensure saved password prompt is shown
 
@@ -458,7 +466,7 @@
 - Add Android `Device B` to the sync chain
 - Wait till sync connection is established and device syncs
 - Ensure password from `Device A` is sync'd to `Device B`
-- Add a desktop `Device C` to the sycn chain
+- Add a desktop `Device C` to the sync chain
 - Ensure password is sync'd on  `Device C` as well
 - Visit the same site on `Device C` and click on login field, ensure saved password prompt is shown
 - Delete password on `Device B`, ensure password is removed on all devices
@@ -484,3 +492,16 @@
 - Add Android `Device B` to the sync chain and **disable** Settings sync
 - Wait till sync connection is established and device syncs
 - Ensure `Preload pages for faster browsing and searching` setting is **not sync'd** on `Device B`
+
+--------------
+
+**Chromium Upgrade tests**
+
+- Enable sync chain on Android device A
+- Connect Android device B to the sync chain
+- Ensure both devices can see each other and can sync bookmark
+- Close browser on device A via Menu -> Exit
+- Relaunch browser on device A
+- Wait a minute on device A
+- Add bookmark on device A
+- Ensure new bookmark was synced to device B
