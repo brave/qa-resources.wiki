@@ -15,7 +15,3 @@ List of publisher/website created by **@laurenwags**:
 List of publisher/website created by **@kjozwiak**:
 
 * `Website` - https://kjozwiakstaging.github.io
-
-You can also parse through the staging publisher list via the following to get a list of verified publishers:
-
-```curl https://publishers-staging-distro.basicattentiontoken.org/api/v3/public/channels | python -c 'import sys; import json; print [x[0] for x in json.load(sys.stdin) if x[1]]'```
