@@ -19,7 +19,7 @@ Development | Staging | Beta | Production
 - [ ] Verify using unsupported iOS versions (< = `ios 12.4`) gives the `Brave Talk requires that your device is running the latest version of iOS.  Please upgrade.  Yes, this is an inconvenience and we do apologize!` message.
 - [ ] Verify the `Download Brave` button on `https://brave.com/?ref=LVT920` (from above) links to `https://laptop-updates.brave.com/download/LVT920`.
 
-New Brave user (no account), Ads _disabled_ - `start call`
+### New Brave user (no account), Ads _disabled_ - `start call`
 - [ ] New profile, launch Brave.
 - [ ] Load `talk.brave.com`.
 - [ ] Click `Start call`.
@@ -50,9 +50,9 @@ New Brave user (no account), Ads _disabled_ - `start call`
 - [ ] Open a new-tab page and click on `Start using Rewards`.
 - [ ] Load `talk.brave.com`.
 - [ ] Click on the `Get Premium for ${price}/mo` button.
-- [ ] Enter a new test/throwaway email address, e.g. [brave@mailinator.com](brave@mailinator.com)
+- [ ] Enter a new test/throwaway email address, e.g. [`brave@mailinator.com`](`brave@mailinator.com`)
 - [ ] Click on the `Get login link` button.
-- [ ] Check for a confirmation email (for e.g. but use your own: brave@mailinator.com, can be used with `https://www.mailinator.com/v4/public/inboxes.jsp?to=brave`) and click either the embedded `Confirm your access` button or the link.
+- [ ] Check for a confirmation email (for e.g. but use your own: `brave@mailinator.com`, can be used with `https://www.mailinator.com/v4/public/inboxes.jsp?to=brave`) and click either the embedded `Confirm your access` button or the link.
 - [ ] Confirm the tab opens on `https://account.brave.com/account`.
 - [ ] Confirm `Account` heading.
 - [ ] Confirm `Email address` subheading.
