@@ -19,14 +19,31 @@ Development | Staging | Beta | Production
 - [ ] Verify using unsupported iOS versions (< = `ios 12.4`) gives the `Brave Talk requires that your device is running the latest version of iOS.  Please upgrade.  Yes, this is an inconvenience and we do apologize!` message.
 - [ ] Verify the `Download Brave` button on `https://brave.com/?ref=LVT920` (from above) links to `https://laptop-updates.brave.com/download/LVT920`.
 
-~~New Brave user (no account), Ads _disabled_ - `start cal
+New Brave user (no account), Ads _disabled_ - `start call`
+- [ ] New profile, launch Brave.
+- [ ] Load `talk.brave.com`.
+- [ ] Click `Start call`.
+- [ ] Confirm you see a `To start a free call, turn on Brave Rewards` roadblock dialog.
+- [ ] Click on the `x` and confirm the dialog dismisses.  Clicking again on the `Start call` button invokes it again.
+- [ ] Enable Rewards via any of these methods/locations:
+  - [ ] via the BAT-logo icon in the URL bar
+  - [ ] via the `Start using Rewards` button on `brave://rewards`
+  - [ ] via the new-tab page's `Brave Rewards` widget
+  - [ ] via an inline tip button on `https://twitter.com/bravelaurenwags` or `https://reddit.com/u/alex_the_brave`
+- [ ] Confirm the page automatically refreshes and gives you the `Creating the meeting room...` interstitial.
+- [ ] Confirm you are now on a talk URL such as `talk.brave.com/osq24izezq1m0pvXg6K60-mJ7j22S3siQHXtgN-2oU8`, and are prompted for microphone/video-camera permissions.
 
 ## New Brave user (no account), Ads _enabled_ - `start call`
 - [ ] New profile, launch Brave.
-- [ ] Open a new-tab page and click on `Start using Rewards`.
+- [ ] Open a new-tab page and click on `Start using Rewards` using any of the following:
+  - [ ] via the BAT-logo icon in the URL bar
+  - [ ] via the `Start using Rewards` button on `brave://rewards`
+  - [ ] via the new-tab page's `Brave Rewards` widget
+  - [ ] via an inline tip button on `https://twitter.com/bravelaurenwags` or `https://reddit.com/u/alex_the_brave`
 - [ ] Load `talk.brave.com`.
 - [ ] Click `Start call`.
-- [ ] Confirm you can start a call.
+- [ ] Confirm the page automatically refreshes and gives you the `Creating the meeting room...` interstitial.
+- [ ] Confirm you are now on a talk URL such as `talk.brave.com/osq24izezq1m0pvXg6K60-mJ7j22S3siQHXtgN-2oU8`, and are prompted for microphone/video-camera permissions.
 
 ### Premium user - `sign up`
 - [ ] New profile, launch Brave.
@@ -35,7 +52,7 @@ Development | Staging | Beta | Production
 - [ ] Click on the `Get Premium for ${price}/mo` button.
 - [ ] Enter a new test/throwaway email address, e.g. [brave@mailinator.com](brave@mailinator.com)
 - [ ] Click on the `Get login link` button.
-- [ ] Check your Inbox for a confirmation email for e.g. brave@mailinator.com (`https://www.mailinator.com/v4/public/inboxes.jsp?to=brave` can be used to view the above test account's emails) and click on either the embedded `Confirm your access` button or the link.
+- [ ] Check for a confirmation email (for e.g. but use your own: brave@mailinator.com, can be used with `https://www.mailinator.com/v4/public/inboxes.jsp?to=brave`) and click either the embedded `Confirm your access` button or the link.
 - [ ] Confirm the tab opens on `https://account.brave.com/account`.
 - [ ] Confirm `Account` heading.
 - [ ] Confirm `Email address` subheading.
@@ -59,8 +76,8 @@ Development | Staging | Beta | Production
 - [ ] With a Brave Talk Premium plan added, with valid payment details:
  - [ ] Under `Subtotal`, click on `Add promotion code`.
  - [ ] Add in a valid promo code.
- - [ ] Click on `Apply`
- - [ ] Confirm `Total due today` drops to `$0.00`
+ - [ ] Click on `Apply`.
+ - [ ] Confirm `Total due today` drops to `$0.00`.
  - [ ] Click `Subscribe`.
  - [ ] Confirm, after some processing time, it automatically redirects and loads `https://talk.brave.com`.
  - [ ] Confirm this `Brave Talk` page **DOES NOT** have a button CTA to `Get Premium for ${price}/mo`.
@@ -71,19 +88,20 @@ Development | Staging | Beta | Production
 - [ ] Load `https://talk.brave.com`
 - [ ] Click on the `Log in` link beneath the `Get Premium...` button.
 - [ ] Enter your Brave Premium-enabled email address and click the `Get Login link`.
-- [ ] Confirm you see `A login email is on the way`.
+- [ ] Confirm you see `A login email is on the way` page, which has a `try again` link.
 - [ ] Click on either the `Log in to Brave` button or link in the email.
-- [ ] Confirm you are redirected and logged in to a page like `https://account.brave.software/account/?intent=recover&product_id=8297c863-bdd8-4ef4-b988-d9e461982c5a`
+- [ ] Confirm you are redirected and logged in to a page like `https://account.brave.com/account/?intent=recover&product_id=8297c863-bdd8-4ef4-b988-d9e461982c5a`, and then to `https://account.brave.com`.
 
 ### Premium user - `logged-in state`
 #### PREREQUISITE: run `Premium user - log in`
-- [ ] Confirm that after logging in with a Premium-enabled account, you are not shown neither the `Get Premium for ${price}/mo` button nor the `Already have Premium?  Log in.` link beneath.
+- [ ] Load `talk.brave.com`.
+- [ ] Confirm that after logging in with a Premium-enabled account, you are not shown the `Get Premium for ${price}/mo` button nor the `Already have Premium?  Log in.` link beneath.
 
 ### Premium user - `Too many recovery attempts`
 #### PREREQUISITE: run `Premium user - log in`
-- [ ] Confirm after logging in four (4) times via the `https://account.brave.software/account/?intent=recover&product=talk` path, you see `Too many recovery attempts`
-- [ ] Click on the `Try again` button and confirm
-- [ ] XXX Click on the `Contact support` button and confirm it loads...
+- [ ] Confirm after logging in four (4) times via the `https://account.brave.com/account/?intent=recover&product=talk` path, you see `Too many recovery attempts`
+- [ ] ~Click on the `Try again` button and confirm the page reloads.~
+- [ ] XXX Click on the `Contact support` button and confirm it loads [NEED URL]
 
 ### Premium user - `edit payment - failed`
 #### PREREQUISITE: run `Premium user - log in`
@@ -108,7 +126,7 @@ Development | Staging | Beta | Production
 - [ ] XXX Confirm prorated (based monthly) refund.
 - [ ] XXX Confirm confirmation email.
 
-### Premium user - `cancel subscription - failure`
+### Premium user - `cancel subscription - failure` (?)
 #### PREREQUISITE: run `Premium user - log in`
 - [ ] Load `talk.brave.com`.
 - [ ] Click on the `Get Premium for ${price}/mo` button.
@@ -119,23 +137,23 @@ Development | Staging | Beta | Production
 
 ### Premium user - `log out`
 #### PREREQUISITE: run `Premium user - log in`
-- [ ] Load `talk.brave.com`.
-- [ ] Click on the `Get login link` button.
-- [ ] Check your Inbox and click on either the embedded `Log in to Brave` button or the confirmation/authentication link in the email.
-- [ ] Confirm the current page loads a `Congrats, your email is on the way` page.
 - [ ] Confirm the tab opens on `https://account.brave.com/account`.
 - [ ] Click on the `Log out` button at the top-right corner.
-- [ ] Confirm you are logged out and taken to `https://account.brave.com`, with the `Log in, or create an account` flow presented.
+- [ ] Confirm you are logged out and taken back to `https://account.brave.com`, with the `Log in, or create an account` flow presented.
 
 ### Premium user - `Go to Brave Talk`
 #### PREREQUISITE: run `Premium user - log in`
 - [ ] Click on the blurple-colored `Go to Brave Talk` button, available on the `Plans` screen, under `Your plan subscriptions`.
 - [ ] Confirm you get redirected to `talk.brave.com`, and are *NOT* shown the `Get Premium for ${price}/mo` button and the `Already have Premium?  Log in.` link beneath.
+- [ ] Click `Start call`.
+- [ ] Confirm the page automatically refreshes and gives you the `Creating the meeting room...` interstitial.
+- [ ] Confirm you are now on a talk URL such as `talk.brave.com/osq24izezq1m0pvXg6K60-mJ7j22S3siQHXtgN-2oU8`, and are prompted for microphone/video-camera permissions.
 
 ### Premium user - `delete my account`
 #### PREREQUISITE: run `Premium user - log in`
 - [ ] Click on the `Delete my account` button.
-- [ ] Confirm `https://support.brave.com/hc/en-us/requests/new?ticket_form_id=360003078831` loads
+- [ ] Confirm `https://support.brave.com/hc/en-us/requests/new?ticket_form_id=360003078831` loads.
+- [ ] XXX
 
 ### Premium user - `failed signup`
 #### PREREQUISITE: run `Premium user - sign up` first, using _invalid_ payment credentials.
