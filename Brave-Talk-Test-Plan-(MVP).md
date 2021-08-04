@@ -45,6 +45,7 @@ in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
 - [ ] Load `talk.brave.com`.
 - [ ] Click on the `Get Premium for $7/mo` button.
 - [ ] Enter a new test/throwaway email address, e.g. [brave@mailinator.com](brave@mailinator.com)
+- [ ] Click on the `Get login link` button.
 - [ ] Check your Inbox for a confirmation email for e.g. brave@mailinator.com (`https://www.mailinator.com/v4/public/inboxes.jsp?to=brave` can be used to view the above test account's emails) and click on either the embedded `Log in to Brave` button or the link.
 - [ ] Confirm the current page loads a `Congrats, your email is on the way` page.
 - [ ] Confirm the tab opens on `https://account.brave.com/account`.
