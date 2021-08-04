@@ -66,7 +66,7 @@ in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
 - [ ] Confirm this `Brave Talk` page **DOES NOT** have a button CTA to `Get Premium for ${price}/mo`.
 - [ ] Also confirm this `Brave Talk` page **DOES NOT** have an `Already have Premium? Log in.` link, beneath.
 
-### Premium user - promo code
+### Premium user - `promo code`
 #### PREREQUISITE: run `Premium user - sign up`, but don't click `Subscribe`
 - [ ] With a Brave Talk Premium plan added, with valid payment details:
  - [ ] Under `Subtotal`, click on `Add promotion code`.
