@@ -84,7 +84,7 @@ in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
 - [ ] Click on the `Log in` link beneath the `Get Premium...` button.
 - [ ] Enter your Brave Premium-enabled email address and click the `Get Login link`.
 - [ ] Confirm you see `A login email is on the way`.
-- [ ] Click on either the button or link in the email.
+- [ ] Click on either the `Log in to Brave` button or link in the email.
 - [ ] Confirm you are redirected and logged in to a page like `https://account.brave.software/account/?intent=recover&product_id=8297c863-bdd8-4ef4-b988-d9e461982c5a`
 
 ### Premium user - `logged-in state`
