@@ -19,18 +19,7 @@ Development | Staging | Beta | Production
 - [ ] Verify using unsupported iOS versions (< = `ios 12.4`) gives the `Brave Talk requires that your device is running the latest version of iOS.  Please upgrade.  Yes, this is an inconvenience and we do apologize!` message.
 - [ ] Verify the `Download Brave` button on `https://brave.com/?ref=LVT920` (from above) links to `https://laptop-updates.brave.com/download/LVT920`.
 
-## Dark Mode / Light Mode
-- [ ] Using Brave, load `talk.brave.com` in `Light` mode, under `Brave colors`
-in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
-- [ ] Using Brave, load `talk.brave.com` in `Dark` mode, under `Brave colors` in `brave://settings`.  Confirm the site's dialog boxes are dark-themed.
-
-## New Brave user (no account), Ads _disabled_ - `start call`
-- [ ] In a new profile or with `Ads` disabled (default), load `talk.brave.com`.
-- [ ] Click on the `Start call` button.
-- [ ] Click on the `Turn on Rewards` button.
-- [ ] Confirm you get the `You can now start a free call` doorhanger, with a CTA to click anywhere on the screen to dismiss/continue with Brave Talk.
-- [ ] Click anywhere on the screen.
-- [ ] Confirm you can start a call / call is started for you.
+~~New Brave user (no account), Ads _disabled_ - `start cal
 
 ## New Brave user (no account), Ads _enabled_ - `start call`
 - [ ] New profile, launch Brave.
@@ -46,7 +35,7 @@ in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
 - [ ] Click on the `Get Premium for ${price}/mo` button.
 - [ ] Enter a new test/throwaway email address, e.g. [brave@mailinator.com](brave@mailinator.com)
 - [ ] Click on the `Get login link` button.
-- [ ] Check your Inbox for a confirmation email for e.g. brave@mailinator.com (`https://www.mailinator.com/v4/public/inboxes.jsp?to=brave` can be used to view the above test account's emails) and click on either the embedded `Log in to Brave` button or the link.
+- [ ] Check your Inbox for a confirmation email for e.g. brave@mailinator.com (`https://www.mailinator.com/v4/public/inboxes.jsp?to=brave` can be used to view the above test account's emails) and click on either the embedded `Confirm your access` button or the link.
 - [ ] Confirm the current page loads a `Congrats, your email is on the way` page.
 - [ ] Confirm the tab opens on `https://account.brave.com/account`.
 - [ ] Confirm `Account` heading.
@@ -198,7 +187,7 @@ in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
 - [ ] Confirm you are able to create and join a 1:1 call with another participant.
 - [ ] Confirm you get `Sorry, this room is full.` error message when joining from shared call URL.
 
-### Responsive design
+## Responsive design
 - [ ] Verify it looks good and works well on Android, both tablets and phones, landscape and horizontal orientations.
 - [ ] Constrain the viewport by resizing the window and ensure the "hamburger" menu shows up and works:
    - [ ] Click on the `Support` link and ensure it loads.
@@ -206,6 +195,11 @@ in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
    - [ ] Click on the `Plans` link and ensure it loads.
    - [ ] Click on the `Log out` link and ensure it loads and you're logged out.
 - [ ] Verify it looks good and works well on iOS (supported versions >= 12.4 and above).
+
+## Dark Mode / Light Mode
+- [ ] Using Brave, load `talk.brave.com` in `Light` mode, under `Brave colors`
+in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
+- [ ] Using Brave, load `talk.brave.com` in `Dark` mode, under `Brave colors` in `brave://settings`.  Confirm the site's dialog boxes are dark-themed.
 -----------
 ### Premium user - `Groupwatch for YouTube`
 #### PREQUISITE: run `Premium user - log in`
@@ -227,3 +221,11 @@ in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
 - [ ] Verify using valid payment information goes to `checkout.stripe.com` to complete signup.
 - [ ] Verify clicking on `Edit payment method` takes you to...TBD
 - [ ] Verify you get an email reminder 3 days before the credit card charge.
+
+## ~~New Brave user (no account), Ads _disabled_ - `start call~~`
+- [ ] In a new profile or with `Ads` disabled (default), load `talk.brave.com`.
+- [ ] Click on the `Start call` button.
+- [ ] Click on the `Turn on Rewards` button.
+- [ ] Confirm you get the `You can now start a free call` doorhanger, with a CTA to click anywhere on the screen to dismiss/continue with Brave Talk.
+- [ ] Click anywhere on the screen.
+- [ ] Confirm you can start a call / call is started for you.
