@@ -87,24 +87,6 @@ in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
 - [ ] Click on the `Try again` button and confirm
 - [ ] XXX Click on the `Contact support` button and confirm it loads...
 
-### Premium user - `recording`
-#### PREQUISITE: run `Premium user - log in`
-- [ ] Click on `Start call`.
-- [ ] Verify a call is started, and the `Participants` button is enabled in the bottom toolbar.
-- [ ] Confirm you can invite > 1 additional participants, and all are able to join the call (up to 100).
-- [ ] Confirm clicking `...` shows a `Start recording` menu item.
-- [ ] Click on the `Start recording` menu item.
-- [ ] Click on the `Start recording` button in the popup.
-- [ ] Confirm you hear `Recording is on`.
-- [ ] Confirm you see `Recording started` popup with a `Copy Link` link and an `(x)`.
-- [ ] Click on `Copy Link`.
-- [ ] Confirm a link like `https://api-vo.jitsi.net/jaas-recordings/us-east-1/vpaas-magic-cookie-a4818bd762a044998d717b70ac734cfe/ijafesvjdyutsgnt` gets copied to your system clipboard.
-- [ ] Click on `...` and choose `Stop recording`.
-- [ ] In the resulting `Are you sure you would like to stop the recording popup?` click on `Cancel`.
-- [ ] Click on `...` and now choose `Stop recording`, followed by `Confirm`.
-- [ ] Verify you hear `Recording has stopped`.
-- [ ] Paste your copied link and confirm you can download and play the recorded conference call.
-
 ### Premium user - `edit payment - failed`
 #### PREQUISITE: run `Premium user - log in`
 - [ ] On the `Account` pane, click on the `Edit payment` link under `Your plan subscriptions`.
@@ -163,7 +145,25 @@ in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
 - [ ] Check your Inbox and click on either the embedded button or the link in the email.
 - [ ] Confirm you land on `https://account.brave.com/account`.
 - [ ] XXX
------
+
+### Premium user - `recording`
+#### PREQUISITE: run `Premium user - log in`
+- [ ] Click on `Start call`.
+- [ ] Verify a call is started, and the `Participants` button is enabled in the bottom toolbar.
+- [ ] Confirm you can invite > 1 additional participants, and all are able to join the call (up to 100).
+- [ ] Confirm clicking `...` shows a `Start recording` menu item.
+- [ ] Click on the `Start recording` menu item.
+- [ ] Click on the `Start recording` button in the popup.
+- [ ] Confirm you hear `Recording is on`.
+- [ ] Confirm you see `Recording started` popup with a `Copy Link` link and an `(x)`.
+- [ ] Click on `Copy Link`.
+- [ ] Confirm a link like `https://api-vo.jitsi.net/jaas-recordings/us-east-1/vpaas-magic-cookie-a4818bd762a044998d717b70ac734cfe/ijafesvjdyutsgnt` gets copied to your system clipboard.
+- [ ] Click on `...` and choose `Stop recording`.
+- [ ] In the resulting `Are you sure you would like to stop the recording popup?` click on `Cancel`.
+- [ ] Click on `...` and now choose `Stop recording`, followed by `Confirm`.
+- [ ] Verify you hear `Recording has stopped`.
+- [ ] Paste your copied link and confirm you can download and play the recorded conference call.
+
 ## New Brave user - `private window`
 - [ ] New profile.
 - [ ] Launch Brave.
