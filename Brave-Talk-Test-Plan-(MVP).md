@@ -1,0 +1,238 @@
+# Brave Talk Test Plan, MVP
+
+**Outstanding client issues:**
+~~ *[fix Card assets in NTP's Customize panel](https://github.com/brave/brave-browser/issues/16798)~~~
+~~ *[promo tooltip showing when it shouldn't](https://github.com/brave/brave-browser/issues/16312)~~~
+~~ *[Update Brave Talk link in Sidebar; might need relanding](https://github.com/brave/brave-browser/issues/16709)~~
+~~ *[iOS audio-channel/WebView-unload issue](https://github.com/brave/brave-ios/issues/3760) landed in iOS `1.29.x`~~
+
+## [MVP launch tracker](https://github.com/brave/brave-together/issues/112) (GitHub)
+
+Development | Staging | Beta | Production
+------------|------------|------|-----------
+`talk.bravesoftware.com` | `talk.brave.software` | `talk-beta.brave.com` | `talk.brave.com`
+`account.bravesoftware.com` | `account.brave.software`| `N/A` | `account.brave.com` | `N/A` |
+`TBD` | `TBD` | `N/A` | `subscriptions.bsg.brave.com`
+`TBD` | `meet.jit.si` | `beta.meet.jit.si` | `8x8.vc`
+
+### Non Brave-Browser Roadblocks
+- [ ] Verify loading `talk.brave.com` with each of the below browsers shows the orange `Download Brave` button; clicking on it loads `https://brave.com/download/bravetalk`, finally redirecting to `https://brave.com/?ref=LVT920`:
+ - [ ] Chrome [desktop, mobile]
+ - [ ] Safari [desktop, mobile]
+ - [ ] Firefox [desktop]
+
+### Minimum iOS-Version `(12.5+`) Roadblocks
+- [ ] Verify using unsupported iOS versions (< = `ios 12.4`) gives the `Brave Talk requires that your device is running the latest version of iOS.  Please upgrade.  Yes, this is an inconvenience and we do apologize!` message.
+- [ ] Verify the `Download Brave` button on `https://brave.com/?ref=LVT920` (from above) links to `https://laptop-updates.brave.com/download/LVT920`.
+
+## Dark Mode / Light Mode
+- [ ] Using Brave, load `talk.brave.com` in `Light` mode, under `Brave colors`
+in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
+- [ ] Using Brave, load `talk.brave.com` in `Dark` mode, under `Brave colors` in `brave://settings`.  Confirm the site's dialog boxes are dark-themed.
+
+## New Brave user (no account), Ads _disabled_ - `start call`
+- [ ] In a new profile or with `Ads` disabled (default), load `talk.brave.com`.
+- [ ] Click on the `Start call` button.
+- [ ] Click on the `Turn on Rewards` button.
+- [ ] Confirm you get the `You can now start a free call` doorhanger, with a CTA to click anywhere on the screen to dismiss/continue with Brave Talk.
+- [ ] Click anywhere on the screen.
+- [ ] Confirm you can start a call / call is started for you.
+
+## New Brave user (no account), Ads _enabled_ - `start call`
+- [ ] New profile, launch Brave.
+- [ ] Open a new-tab page and click on `Start using Rewards`.
+- [ ] Load `talk.brave.com`.
+- [ ] Click `Start call`.
+- [ ] Confirm you can start a call.
+
+### Premium user - `sign up`
+- [ ] New profile, launch Brave.
+- [ ] Open a new-tab page and click on `Start using Rewards`.
+- [ ] Load `talk.brave.com`.
+- [ ] Click on the `Get Premium for $7/mo` button.
+- [ ] Enter a new test/throwaway email address, e.g. [brave@mailinator.com](brave@mailinator.com)
+- [ ] Check your Inbox for a confirmation email for e.g. brave@mailinator.com (`https://www.mailinator.com/v4/public/inboxes.jsp?to=brave` can be used to view the above test account's emails) and click on either the embedded `Log in to Brave` button or the link.
+- [ ] Confirm the current page loads a `Congrats, your email is on the way` page.
+- [ ] Confirm the tab opens on `https://account.brave.com/account`.
+- [ ] Confirm `Account` heading.
+- [ ] Confirm `Email address` subheading.
+- [ ] Confirm your email address is listed, in a read-only textfield.
+- [ ] Confirm `Your plan subscriptions` heading.
+- [ ] Confirm `Brave Talk Premium` plan for current $/month price.
+- [ ] Confirm `Edit payment` link.
+- [ ] Confirm `Cancel` link.
+- [ ] Click the `Complete payment` button.
+- [ ] Confirm you are taken to a Stripe checkout page, similar to `https://checkout.stripe.com/pay/cs_test_b....`
+- [ ] Confirm there is a `<- Brave Software` nav link which returns you to `https://account.brave.software/plans/?intent=checkout&order_id=8....`
+- [ ] Fill out valid test data for all fields, using `https://stripe.com/docs/testing#cards`.
+- [ ] Ensure the email address used here matches the one on the account page.
+- [ ] Click `Subscribe`.
+- [ ] Confirm, after some processing time, it automatically redirects and loads `https://talk.brave.com`.
+- [ ] Confirm this `Brave Talk` page **DOES NOT** have a button CTA to `Get Premium for $7/mo`.
+- [ ] Also confirm this `Brave Talk` page **DOES NOT** have an `Already have Premium? Log in.` link, beneath.
+----
+- [ ] Verify you are taken to `talk.brave.com` with a `Start call` button.
+- [ ] XXX Verify you get an email confirmation/receipt.
+----
+### Premium user - `log in`
+#### PREQUISITE: run `Premium user - sign up`
+- [ ] Load `https://talk.brave.com`
+- [ ] Click on the `Log in` link beneath the `Get Premium...` button.
+- [ ] Enter your Brave Premium-enabled email address and click the `Get Login link`.
+- [ ] Confirm you see `A login email is on the way`.
+- [ ] Click on either the button or link in the email.
+- [ ] Confirm you are redirected and logged in to a page like `https://account.brave.software/account/?intent=recover&product_id=8297c863-bdd8-4ef4-b988-d9e461982c5a`
+
+### Premium user - `logged-in state`
+#### PREQUISITE: run `Premium user - log in`
+- [ ] Confirm that after logging in with a Premium-enabled account, you are not shown neither the `Get Premium for $7/mo` button nor the `Already have Premium?  Log in.` link beneath.
+
+### Premium user - `Too many recovery attempts`
+#### PREQUISITE: run `Premium user - log in`
+- [ ] Confirm after logging in (XXX number of times) via the `https://account.brave.software/account/?intent=recover&product=talk` path, you see `Too many recovery attempts`
+- [ ] Click on the `Try again` button and confirm
+- [ ] XXX Click on the `Contact support` button and confirm it loads...
+
+### Premium user - `recording`
+#### PREQUISITE: run `Premium user - log in`
+- [ ] Click on `Start call`.
+- [ ] Verify a call is started, and the `Participants` button is enabled in the bottom toolbar.
+- [ ] Confirm you can invite > 1 additional participants, and all are able to join the call (up to 100).
+- [ ] Confirm clicking `...` shows a `Start recording` menu item.
+- [ ] Click on the `Start recording` menu item.
+- [ ] Click on the `Start recording` button in the popup.
+- [ ] Confirm you hear `Recording is on`.
+- [ ] Confirm you see `Recording started` popup with a `Copy Link` link and an `(x)`.
+- [ ] Click on `Copy Link`.
+- [ ] Confirm a link like `https://api-vo.jitsi.net/jaas-recordings/us-east-1/vpaas-magic-cookie-a4818bd762a044998d717b70ac734cfe/ijafesvjdyutsgnt` gets copied to your system clipboard.
+- [ ] Click on `...` and choose `Stop recording`.
+- [ ] In the resulting `Are you sure you would like to stop the recording popup?` click on `Cancel`.
+- [ ] Click on `...` and now choose `Stop recording`, followed by `Confirm`.
+- [ ] Verify you hear `Recording has stopped`.
+- [ ] Paste your copied link and confirm you can download and play the recorded conference call.
+
+### Premium user - `edit payment - failed`
+#### PREQUISITE: run `Premium user - log in`
+- [ ] On the `Account` pane, click on the `Edit payment` link under `Your plan subscriptions`.
+- [ ] Confirm you are taken to a Stripe page.
+- [ ] Enter invalid [expired, random, etc.] pieces of the credentials.
+
+### Premium user - `edit payment - success`
+#### PREQUISITE: run `Premium user - log in`
+- [ ] On the `Account` pane, click on the `Edit payment` link under `Your plan subscriptions`.
+- [ ] Confirm you are taken to a Stripe page...
+- [ ] XXX
+
+### Premium user - `cancel subscription - success`
+#### PREQUISITE: run `Premium user - log in`
+- [ ] Load `talk.brave.com`.
+- [ ] Click on the `Get Premium for $7/mo` button.
+- [ ] Check your Inbox and click on either the embedded button `Log in to Brave` button or the confirmation/authentication link in the email.
+- [ ] Confirm the current page loads a `Congrats, your email is on the way` page.
+- [ ] Confirm the tab opens on `https://account.brave.com/account`.
+- [ ] Click the `Cancel subscription` button.
+- [ ] XXX Confirm prorated (based monthly) refund.
+- [ ] XXX Confirm confirmation email.
+
+### Premium user - `cancel subscription - failure`
+#### PREQUISITE: run `Premium user - log in`
+- [ ] Load `talk.brave.com`.
+- [ ] Click on the `Get Premium for $7/mo` button.
+- [ ] Check your Inbox and click on either the embedded button `Log in to Brave` button or the confirmation/authentication link in the email.
+- [ ] Confirm the current page loads a `Congrats, your email is on the way` page.
+- [ ] Confirm the tab opens on `https://account.brave.com/account`.
+- [ ] Click the `Cancel subscription` button.
+
+### Premium user - `log out`
+#### PREQUISITE: run `Premium user - log in`
+- [ ] Load `talk.brave.com`.
+- [ ] Click on the `Get login link` button.
+- [ ] Check your Inbox and click on either the embedded `Log in to Brave` button or the confirmation/authentication link in the email.
+- [ ] Confirm the current page loads a `Congrats, your email is on the way` page.
+- [ ] Confirm the tab opens on `https://account.brave.com/account`.
+- [ ] Click on the `Log out` button at the top-right corner.
+- [ ] Confirm you are logged out and taken to `https://account.brave.com`, with the `Log in, or create an account` flow presented.
+
+### Premium user - `Go to Brave Talk`
+#### PREQUISITE: run `Premium user - log in`
+- [ ] Click on the blurple-colored `Go to Brave Talk` button, available on the `Plans` screen, under `Your plan subscriptions`.
+- [ ] Confirm you get redirected to `talk.brave.com`, and are *NOT* shown the `Get Premium for $7/mo` button and the `Already have Premium?  Log in.` link beneath.
+
+### Premium user - `delete my account`
+#### PREQUISITE: run `Premium user - log in`
+- [ ] Click on the `Delete my account` button.
+- [ ] Confirm `https://support.brave.com/hc/en-us/requests/new?ticket_form_id=360003078831` loads
+
+### Premium user - `failed signup`
+#### PREQUISITE: run `Premium user - sign up` first, using _invalid_ payment credentials.
+- [ ] Load `account.brave.com`, enter your email address, and click `Get login link`.
+- [ ] Check your Inbox and click on either the embedded button or the link in the email.
+- [ ] Confirm you land on `https://account.brave.com/account`.
+- [ ] XXX
+-----
+## New Brave user - `private window`
+- [ ] New profile.
+- [ ] Launch Brave.
+- [ ] Choose `File` -> `New private window`.
+- [ ] Load `https://talk.brave.com`.
+- [ ] Confirm you are able to create and join a 1:1 call with another participant.
+- [ ] Confirm you get `Sorry, this room is full.` error message when joining from shared call URL.
+
+## New Brave user - `private window with Tor`
+- [ ] New profile.
+- [ ] Launch Brave.
+- [ ] Choose `File` -> `New private window with Tor`.
+- [ ] Load `https://talk.brave.com`.
+- [ ] Confirm you are able to create and join a 1:1 call with another participant.
+- [ ] Confirm you get `Sorry, this room is full.` error message when joining from shared call URL.
+
+## New Brave user - `Guest window`
+- [ ] New profile.
+- [ ] Launch Brave.
+- [ ] Choose `File` -> `Guest window`.
+- [ ] Load `https://talk.brave.com`.
+- [ ] Confirm you are able to create and join a 1:1 call with another participant.
+- [ ] Confirm you get `Sorry, this room is full.` error message when joining from shared call URL.
+
+-----
+### Premium user - `Groupwatch for YouTube`
+#### PREQUISITE: run `Premium user - log in`
+- [ ] XXX
+
+### Premium user - `advanced moderator & analytics tools`
+#### PREQUISITE: run `Premium user - log in`
+- [ ] XXX
+
+### Responsive design
+- [ ] Verify it looks good and works well on Android, both tablets and phones, landscape and horizontal orientations.
+- [ ] Constrain the viewport by resizing the window and ensure the "hamburger" menu shows up and works:
+   - [ ] Click on the `Support` link and ensure it loads.
+   - [ ] Click on the `Account` link and ensure it loads.
+   - [ ] Click on the `Plans` link and ensure it loads.
+   - [ ] Click on the `Log out` link and ensure it loads and you're logged out.
+- [ ] Verify it looks good and works well on iOS (supported versions >= 12.4 and above).
+-----------
+~~## Premium - `add participants` (temporarily removed)~~
+- [ ] Confirm you are able to share the call URL with one (1) other participant, and they are able to join the `1:1` call.
+- [ ] Confirm _additional participants_ are **NOT** able to join, and instead see a "Sorry, the room is already full." message.
+- [ ] Confirm you are taken to your created room.
+- [ ] Confirm the `Add Participants` button and menu items are hidden.
+
+### ~~Sidebar widget~~
+- [ ] Verify that the Brave Talk widget appears in the Sidebar by enabling Sidebar in `brave://flags`.
+- [ ] Verify you can click on the purple `Start call` button, and can set up a call with audio/video.
+
+### ~~30-day trial~~
+- [ ] Verify you can cancel your 30-day trial without being charged.
+- [ ] Verify using invalid payment information pops up the `There was a problem with your payment method` dialog, with a `[x]` close widget and an `Edit payment method` button.
+- [ ] Verify using valid payment information goes to `checkout.stripe.com` to complete signup.
+- [ ] Verify clicking on `Edit payment method` takes you to...TBD
+- [ ] Verify you get an email reminder 3 days before the credit card charge.
+------
+## References:
+* Figma: https://www.figma.com/file/ycXqw8euy6z41uXrlDni6K/Desktop-Brave-Talk
+* Brave Talk Premium spec: https://docs.google.com/document/d/1ffvAsYHUsl8fZx_6d2fVprx4FaG_wBcnzjWMzAU2nJI/edit#
+* Brave Premium Rollout Plan: https://docs.google.com/document/d/1dt8PyppEg7i17yQ2jq_zxLE1fzCEziTK5DWvZHs93Os/edit
+* Brave Talk Premium Sidebar spec: https://docs.google.com/document/d/1eDUEzv1cKVh5asJPSJdi2ozt9BapBLmnxq63HI2qUaU/edit
+* Brave Premium Master Project doc: https://docs.google.com/document/d/1LJ_lIMmjV6DykUgQcrDjQjergprx_v1Zxr1c9Z6THEw/edit
+* Brave Premium Payment Site spec: https://docs.google.com/document/d/1-5H7njvFzrq8w0qfisgdSZjCYix3x9varW-gl9DTkvk/edit#heading=h.9vi1zx835thu
