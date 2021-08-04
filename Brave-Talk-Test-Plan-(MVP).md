@@ -188,15 +188,6 @@ in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
 - [ ] Confirm you are able to create and join a 1:1 call with another participant.
 - [ ] Confirm you get `Sorry, this room is full.` error message when joining from shared call URL.
 
------
-### Premium user - `Groupwatch for YouTube`
-#### PREQUISITE: run `Premium user - log in`
-- [ ] XXX
-
-### Premium user - `advanced moderator & analytics tools`
-#### PREQUISITE: run `Premium user - log in`
-- [ ] XXX
-
 ### Responsive design
 - [ ] Verify it looks good and works well on Android, both tablets and phones, landscape and horizontal orientations.
 - [ ] Constrain the viewport by resizing the window and ensure the "hamburger" menu shows up and works:
@@ -206,6 +197,10 @@ in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
    - [ ] Click on the `Log out` link and ensure it loads and you're logged out.
 - [ ] Verify it looks good and works well on iOS (supported versions >= 12.4 and above).
 -----------
+### Premium user - `Groupwatch for YouTube`
+#### PREQUISITE: run `Premium user - log in`
+- [ ] XXX
+
 ~~## Premium - `add participants` (temporarily removed)~~
 - [ ] Confirm you are able to share the call URL with one (1) other participant, and they are able to join the `1:1` call.
 - [ ] Confirm _additional participants_ are **NOT** able to join, and instead see a "Sorry, the room is already full." message.
