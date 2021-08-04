@@ -88,29 +88,29 @@ in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
 - [ ] Confirm you are redirected and logged in to a page like `https://account.brave.software/account/?intent=recover&product_id=8297c863-bdd8-4ef4-b988-d9e461982c5a`
 
 ### Premium user - `logged-in state`
-#### PREQUISITE: run `Premium user - log in`
+#### PREREQUISITE: run `Premium user - log in`
 - [ ] Confirm that after logging in with a Premium-enabled account, you are not shown neither the `Get Premium for ${price}/mo` button nor the `Already have Premium?  Log in.` link beneath.
 
 ### Premium user - `Too many recovery attempts`
-#### PREQUISITE: run `Premium user - log in`
-- [ ] Confirm after logging in (XXX number of times) via the `https://account.brave.software/account/?intent=recover&product=talk` path, you see `Too many recovery attempts`
+#### PREREQUISITE: run `Premium user - log in`
+- [ ] Confirm after logging in four (4) times via the `https://account.brave.software/account/?intent=recover&product=talk` path, you see `Too many recovery attempts`
 - [ ] Click on the `Try again` button and confirm
 - [ ] XXX Click on the `Contact support` button and confirm it loads...
 
 ### Premium user - `edit payment - failed`
-#### PREQUISITE: run `Premium user - log in`
+#### PREREQUISITE: run `Premium user - log in`
 - [ ] On the `Account` pane, click on the `Edit payment` link under `Your plan subscriptions`.
 - [ ] Confirm you are taken to a Stripe page.
 - [ ] Enter invalid [expired, random, etc.] pieces of the credentials.
 
 ### Premium user - `edit payment - success`
-#### PREQUISITE: run `Premium user - log in`
+#### PREREQUISITE: run `Premium user - log in`
 - [ ] On the `Account` pane, click on the `Edit payment` link under `Your plan subscriptions`.
 - [ ] Confirm you are taken to a Stripe page...
 - [ ] XXX
 
 ### Premium user - `cancel subscription - success`
-#### PREQUISITE: run `Premium user - log in`
+#### PREREQUISITE: run `Premium user - log in`
 - [ ] Load `talk.brave.com`.
 - [ ] Click on the `Get Premium for ${price}/mo` button.
 - [ ] Check your Inbox and click on either the embedded button `Log in to Brave` button or the confirmation/authentication link in the email.
@@ -121,7 +121,7 @@ in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
 - [ ] XXX Confirm confirmation email.
 
 ### Premium user - `cancel subscription - failure`
-#### PREQUISITE: run `Premium user - log in`
+#### PREREQUISITE: run `Premium user - log in`
 - [ ] Load `talk.brave.com`.
 - [ ] Click on the `Get Premium for ${price}/mo` button.
 - [ ] Check your Inbox and click on either the embedded button `Log in to Brave` button or the confirmation/authentication link in the email.
@@ -130,7 +130,7 @@ in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
 - [ ] Click the `Cancel subscription` button.
 
 ### Premium user - `log out`
-#### PREQUISITE: run `Premium user - log in`
+#### PREREQUISITE: run `Premium user - log in`
 - [ ] Load `talk.brave.com`.
 - [ ] Click on the `Get login link` button.
 - [ ] Check your Inbox and click on either the embedded `Log in to Brave` button or the confirmation/authentication link in the email.
@@ -140,24 +140,24 @@ in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
 - [ ] Confirm you are logged out and taken to `https://account.brave.com`, with the `Log in, or create an account` flow presented.
 
 ### Premium user - `Go to Brave Talk`
-#### PREQUISITE: run `Premium user - log in`
+#### PREREQUISITE: run `Premium user - log in`
 - [ ] Click on the blurple-colored `Go to Brave Talk` button, available on the `Plans` screen, under `Your plan subscriptions`.
 - [ ] Confirm you get redirected to `talk.brave.com`, and are *NOT* shown the `Get Premium for ${price}/mo` button and the `Already have Premium?  Log in.` link beneath.
 
 ### Premium user - `delete my account`
-#### PREQUISITE: run `Premium user - log in`
+#### PREREQUISITE: run `Premium user - log in`
 - [ ] Click on the `Delete my account` button.
 - [ ] Confirm `https://support.brave.com/hc/en-us/requests/new?ticket_form_id=360003078831` loads
 
 ### Premium user - `failed signup`
-#### PREQUISITE: run `Premium user - sign up` first, using _invalid_ payment credentials.
+#### PREREQUISITE: run `Premium user - sign up` first, using _invalid_ payment credentials.
 - [ ] Load `account.brave.com`, enter your email address, and click `Get login link`.
 - [ ] Check your Inbox and click on either the embedded button or the link in the email.
 - [ ] Confirm you land on `https://account.brave.com/account`.
 - [ ] XXX
 
 ### Premium user - `recording`
-#### PREQUISITE: run `Premium user - log in`
+#### PREREQUISITE: run `Premium user - log in`
 - [ ] Click on `Start call`.
 - [ ] Verify a call is started, and the `Participants` button is enabled in the bottom toolbar.
 - [ ] Confirm you can invite > 1 additional participants, and all are able to join the call (up to 100).
