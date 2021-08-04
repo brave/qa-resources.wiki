@@ -33,7 +33,7 @@ Development | Staging | Beta | Production
 - [ ] Confirm the page automatically refreshes and gives you the `Creating the meeting room...` interstitial.
 - [ ] Confirm you are now on a talk URL such as `talk.brave.com/osq24izezq1m0pvXg6K60-mJ7j22S3siQHXtgN-2oU8`, and are prompted for microphone/video-camera permissions.
 
-## New Brave user (no account), Ads _enabled_ - `start call`
+### New Brave user (no account), Ads _enabled_ - `start call`
 - [ ] New profile, launch Brave.
 - [ ] Open a new-tab page and click on `Start using Rewards` using any of the following:
   - [ ] via the BAT-logo icon in the URL bar
