@@ -68,8 +68,6 @@ Development | Staging | Beta | Production
 - [ ] Ensure the email address used here matches the one on the account page.
 - [ ] Click `Subscribe`.
 - [ ] Confirm, after some processing time, it automatically redirects and loads `https://talk.brave.com`.
-- [ ] Confirm this `Brave Talk` page **DOES NOT** have a button CTA to `Get Premium for ${price}/mo`.
-- [ ] Also confirm this `Brave Talk` page **DOES NOT** have an `Already have Premium? Log in.` link, beneath.
 
 ### Premium user - `promo code`
 #### PREREQUISITE: run `Premium user - sign up`, but don't click `Subscribe`
@@ -80,8 +78,6 @@ Development | Staging | Beta | Production
  - [ ] Confirm `Total due today` drops to `$0.00`.
  - [ ] Click `Subscribe`.
  - [ ] Confirm, after some processing time, it automatically redirects and loads `https://talk.brave.com`.
- - [ ] Confirm this `Brave Talk` page **DOES NOT** have a button CTA to `Get Premium for ${price}/mo`.
- - [ ] Also confirm this `Brave Talk` page **DOES NOT** have an `Already have Premium? Log in.` link, beneath.
 
 ### Premium user - `log in`
 #### PREREQUISITE: run `Premium user - sign up`
