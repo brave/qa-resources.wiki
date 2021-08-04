@@ -36,7 +36,6 @@ Development | Staging | Beta | Production
 - [ ] Enter a new test/throwaway email address, e.g. [brave@mailinator.com](brave@mailinator.com)
 - [ ] Click on the `Get login link` button.
 - [ ] Check your Inbox for a confirmation email for e.g. brave@mailinator.com (`https://www.mailinator.com/v4/public/inboxes.jsp?to=brave` can be used to view the above test account's emails) and click on either the embedded `Confirm your access` button or the link.
-- [ ] Confirm the current page loads a `Congrats, your email is on the way` page.
 - [ ] Confirm the tab opens on `https://account.brave.com/account`.
 - [ ] Confirm `Account` heading.
 - [ ] Confirm `Email address` subheading.
