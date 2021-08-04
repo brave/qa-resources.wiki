@@ -1,11 +1,5 @@
 # Brave Talk Test Plan, MVP
 
-**Outstanding client issues:**
-~~ *[fix Card assets in NTP's Customize panel](https://github.com/brave/brave-browser/issues/16798)~~~
-~~ *[promo tooltip showing when it shouldn't](https://github.com/brave/brave-browser/issues/16312)~~~
-~~ *[Update Brave Talk link in Sidebar; might need relanding](https://github.com/brave/brave-browser/issues/16709)~~
-~~ *[iOS audio-channel/WebView-unload issue](https://github.com/brave/brave-ios/issues/3760) landed in iOS `1.29.x`~~
-
 ## [MVP launch tracker](https://github.com/brave/brave-together/issues/112) (GitHub)
 
 Development | Staging | Beta | Production
