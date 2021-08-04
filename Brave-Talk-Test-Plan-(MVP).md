@@ -113,23 +113,14 @@ Development | Staging | Beta | Production
 
 ### Premium user - `cancel subscription - success`
 #### PREREQUISITE: run `Premium user - log in`
-- [ ] Load `talk.brave.com`.
-- [ ] Click on the `Get Premium for ${price}/mo` button.
-- [ ] Check your Inbox and click on either the embedded button `Log in to Brave` button or the confirmation/authentication link in the email.
-- [ ] Confirm the current page loads a `Congrats, your email is on the way` page.
-- [ ] Confirm the tab opens on `https://account.brave.com/account`.
 - [ ] Click the `Cancel subscription` button.
 - [ ] XXX Confirm prorated (based monthly) refund.
 - [ ] XXX Confirm confirmation email.
 
 ### Premium user - `cancel subscription - failure` (?)
 #### PREREQUISITE: run `Premium user - log in`
-- [ ] Load `talk.brave.com`.
-- [ ] Click on the `Get Premium for ${price}/mo` button.
-- [ ] Check your Inbox and click on either the embedded button `Log in to Brave` button or the confirmation/authentication link in the email.
-- [ ] Confirm the current page loads a `Congrats, your email is on the way` page.
-- [ ] Confirm the tab opens on `https://account.brave.com/account`.
 - [ ] Click the `Cancel subscription` button.
+- [ ] TBD
 
 ### Premium user - `log out`
 #### PREREQUISITE: run `Premium user - log in`
