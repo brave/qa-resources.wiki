@@ -43,7 +43,7 @@ in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
 - [ ] New profile, launch Brave.
 - [ ] Open a new-tab page and click on `Start using Rewards`.
 - [ ] Load `talk.brave.com`.
-- [ ] Click on the `Get Premium for $7/mo` button.
+- [ ] Click on the `Get Premium for ${price}/mo` button.
 - [ ] Enter a new test/throwaway email address, e.g. [brave@mailinator.com](brave@mailinator.com)
 - [ ] Click on the `Get login link` button.
 - [ ] Check your Inbox for a confirmation email for e.g. brave@mailinator.com (`https://www.mailinator.com/v4/public/inboxes.jsp?to=brave` can be used to view the above test account's emails) and click on either the embedded `Log in to Brave` button or the link.
@@ -63,7 +63,7 @@ in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
 - [ ] Ensure the email address used here matches the one on the account page.
 - [ ] Click `Subscribe`.
 - [ ] Confirm, after some processing time, it automatically redirects and loads `https://talk.brave.com`.
-- [ ] Confirm this `Brave Talk` page **DOES NOT** have a button CTA to `Get Premium for $7/mo`.
+- [ ] Confirm this `Brave Talk` page **DOES NOT** have a button CTA to `Get Premium for ${price}/mo`.
 - [ ] Also confirm this `Brave Talk` page **DOES NOT** have an `Already have Premium? Log in.` link, beneath.
 
 ### Premium user - promo code
@@ -75,7 +75,7 @@ in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
  - [ ] Confirm `Total due today` drops to `$0.00`
  - [ ] Click `Subscribe`.
  - [ ] Confirm, after some processing time, it automatically redirects and loads `https://talk.brave.com`.
- - [ ] Confirm this `Brave Talk` page **DOES NOT** have a button CTA to `Get Premium for $7/mo`.
+ - [ ] Confirm this `Brave Talk` page **DOES NOT** have a button CTA to `Get Premium for ${price}/mo`.
  - [ ] Also confirm this `Brave Talk` page **DOES NOT** have an `Already have Premium? Log in.` link, beneath.
 
 ### Premium user - `log in`
@@ -89,7 +89,7 @@ in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
 
 ### Premium user - `logged-in state`
 #### PREQUISITE: run `Premium user - log in`
-- [ ] Confirm that after logging in with a Premium-enabled account, you are not shown neither the `Get Premium for $7/mo` button nor the `Already have Premium?  Log in.` link beneath.
+- [ ] Confirm that after logging in with a Premium-enabled account, you are not shown neither the `Get Premium for ${price}/mo` button nor the `Already have Premium?  Log in.` link beneath.
 
 ### Premium user - `Too many recovery attempts`
 #### PREQUISITE: run `Premium user - log in`
@@ -112,7 +112,7 @@ in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
 ### Premium user - `cancel subscription - success`
 #### PREQUISITE: run `Premium user - log in`
 - [ ] Load `talk.brave.com`.
-- [ ] Click on the `Get Premium for $7/mo` button.
+- [ ] Click on the `Get Premium for ${price}/mo` button.
 - [ ] Check your Inbox and click on either the embedded button `Log in to Brave` button or the confirmation/authentication link in the email.
 - [ ] Confirm the current page loads a `Congrats, your email is on the way` page.
 - [ ] Confirm the tab opens on `https://account.brave.com/account`.
@@ -123,7 +123,7 @@ in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
 ### Premium user - `cancel subscription - failure`
 #### PREQUISITE: run `Premium user - log in`
 - [ ] Load `talk.brave.com`.
-- [ ] Click on the `Get Premium for $7/mo` button.
+- [ ] Click on the `Get Premium for ${price}/mo` button.
 - [ ] Check your Inbox and click on either the embedded button `Log in to Brave` button or the confirmation/authentication link in the email.
 - [ ] Confirm the current page loads a `Congrats, your email is on the way` page.
 - [ ] Confirm the tab opens on `https://account.brave.com/account`.
@@ -142,7 +142,7 @@ in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
 ### Premium user - `Go to Brave Talk`
 #### PREQUISITE: run `Premium user - log in`
 - [ ] Click on the blurple-colored `Go to Brave Talk` button, available on the `Plans` screen, under `Your plan subscriptions`.
-- [ ] Confirm you get redirected to `talk.brave.com`, and are *NOT* shown the `Get Premium for $7/mo` button and the `Already have Premium?  Log in.` link beneath.
+- [ ] Confirm you get redirected to `talk.brave.com`, and are *NOT* shown the `Get Premium for ${price}/mo` button and the `Already have Premium?  Log in.` link beneath.
 
 ### Premium user - `delete my account`
 #### PREQUISITE: run `Premium user - log in`
