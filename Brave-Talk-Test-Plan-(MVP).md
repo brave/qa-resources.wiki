@@ -65,12 +65,21 @@ in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
 - [ ] Confirm, after some processing time, it automatically redirects and loads `https://talk.brave.com`.
 - [ ] Confirm this `Brave Talk` page **DOES NOT** have a button CTA to `Get Premium for $7/mo`.
 - [ ] Also confirm this `Brave Talk` page **DOES NOT** have an `Already have Premium? Log in.` link, beneath.
-----
-- [ ] Verify you are taken to `talk.brave.com` with a `Start call` button.
-- [ ] XXX Verify you get an email confirmation/receipt.
-----
+
+### Premium user - promo code
+#### PREREQUISITE: run `Premium user - `sign up`, but don't click `Subscribe`
+- [ ] With a Brave Talk Premium plan added, with valid payment details:
+ - [ ] Under `Subtotal`, click on `Add promotion code`.
+ - [ ] Add in a valid promo code.
+ - [ ] Click on `Apply`
+ - [ ] Confirm `Total due today` drops to `$0.00`
+ - [ ] Click `Subscribe`.
+ - [ ] Confirm, after some processing time, it automatically redirects and loads `https://talk.brave.com`.
+ - [ ] Confirm this `Brave Talk` page **DOES NOT** have a button CTA to `Get Premium for $7/mo`.
+ - [ ] Also confirm this `Brave Talk` page **DOES NOT** have an `Already have Premium? Log in.` link, beneath.
+
 ### Premium user - `log in`
-#### PREQUISITE: run `Premium user - sign up`
+#### PREREQUISITE: run `Premium user - sign up`
 - [ ] Load `https://talk.brave.com`
 - [ ] Click on the `Log in` link beneath the `Get Premium...` button.
 - [ ] Enter your Brave Premium-enabled email address and click the `Get Login link`.
