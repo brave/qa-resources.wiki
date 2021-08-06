@@ -27,6 +27,7 @@ Development | Staging | Beta | Production
 - [ ] Click on the `x` and confirm the dialog dismisses.  Clicking again on the `Start call` button invokes it again.
 - [ ] Enable Rewards via any of these methods/locations:
   - [ ] via the BAT-logo icon in the URL bar
+  - [ ] via the final onboarding slide on `brave://welcome`
   - [ ] via the `Start using Rewards` button on `brave://rewards`
   - [ ] via the new-tab page's `Brave Rewards` widget
   - [ ] via an inline tip button on `https://twitter.com/bravelaurenwags` or `https://reddit.com/u/alex_the_brave`
