@@ -205,6 +205,9 @@ Development | Staging | Beta | Production
 - [ ] Using Brave, load `talk.brave.com` in `Light` mode, under `Brave colors`
 in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
 - [ ] Using Brave, load `talk.brave.com` in `Dark` mode, under `Brave colors` in `brave://settings`.  Confirm the site's dialog boxes are dark-themed.
+
+## Beta branding
+- [ ] For public-beta launch, confirm `beta` branding similar to the logo from https://search.brave.com/ is in place
 -----------
 ### Premium user - `Groupwatch for YouTube`
 #### PREQUISITE: run `Premium user - log in`
