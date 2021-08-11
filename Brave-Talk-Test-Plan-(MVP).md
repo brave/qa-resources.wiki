@@ -94,6 +94,14 @@ Development | Staging | Beta | Production
 - [ ] Load `talk.brave.com`.
 - [ ] Confirm that after logging in with a Premium-enabled account, you are not shown the `Get Premium for ${price}/mo` button nor the `Already have Premium?  Log in.` link beneath.
 
+### Premium user - `Go to Brave Talk`
+#### PREREQUISITE: run `Premium user - log in`
+- [ ] Click on the blurple-colored `Go to Brave Talk` button, available on the `Plans` screen, under `Your plan subscriptions`.
+- [ ] Confirm you get redirected to `talk.brave.com`, and are *NOT* shown the `Get Premium for ${price}/mo` button and the `Already have Premium?  Log in.` link beneath.
+- [ ] Click `Start call`.
+- [ ] Confirm the page automatically refreshes and gives you the `Creating the meeting room...` interstitial.
+- [ ] Confirm you are now on a talk URL such as `talk.brave.com/osq24izezq1m0pvXg6K60-mJ7j22S3siQHXtgN-2oU8`, and are prompted for microphone/video-camera permissions.
+
 ### Premium user - `Too many recovery attempts`
 #### PREREQUISITE: run `Premium user - log in`
 - [ ] Confirm after logging in four (4) times via the `https://account.brave.com/account/?intent=recover&product=talk` path, you see `Too many recovery attempts`
@@ -128,14 +136,6 @@ Development | Staging | Beta | Production
 - [ ] Confirm the tab opens on `https://account.brave.com/account`.
 - [ ] Click on the `Log out` button at the top-right corner.
 - [ ] Confirm you are logged out and taken back to `https://account.brave.com`, with the `Log in, or create an account` flow presented.
-
-### Premium user - `Go to Brave Talk`
-#### PREREQUISITE: run `Premium user - log in`
-- [ ] Click on the blurple-colored `Go to Brave Talk` button, available on the `Plans` screen, under `Your plan subscriptions`.
-- [ ] Confirm you get redirected to `talk.brave.com`, and are *NOT* shown the `Get Premium for ${price}/mo` button and the `Already have Premium?  Log in.` link beneath.
-- [ ] Click `Start call`.
-- [ ] Confirm the page automatically refreshes and gives you the `Creating the meeting room...` interstitial.
-- [ ] Confirm you are now on a talk URL such as `talk.brave.com/osq24izezq1m0pvXg6K60-mJ7j22S3siQHXtgN-2oU8`, and are prompted for microphone/video-camera permissions.
 
 ### Premium user - `delete my account`
 #### PREREQUISITE: run `Premium user - log in`
