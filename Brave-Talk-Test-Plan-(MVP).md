@@ -102,12 +102,6 @@ Development | Staging | Beta | Production
 - [ ] Confirm the page automatically refreshes and gives you the `Creating the meeting room...` interstitial.
 - [ ] Confirm you are now on a talk URL such as `talk.brave.com/osq24izezq1m0pvXg6K60-mJ7j22S3siQHXtgN-2oU8`, and are prompted for microphone/video-camera permissions.
 
-### Premium user - `Too many recovery attempts`
-#### PREREQUISITE: run `Premium user - log in`
-- [ ] Confirm after logging in four (4) times via the `https://account.brave.com/account/?intent=recover&product=talk` path, you see `Too many recovery attempts`
-- [ ] ~Click on the `Try again` button and confirm the page reloads.~
-- [ ] XXX Click on the `Contact support` button and confirm it loads [NEED URL]
-
 ### Premium user - `edit payment - failed`
 #### PREREQUISITE: run `Premium user - log in`
 - [ ] On the `Account` pane, click on the `Edit payment` link under `Your plan subscriptions`.
@@ -198,6 +192,12 @@ Development | Staging | Beta | Production
    - [ ] Click on the `Plans` link and ensure it loads.
    - [ ] Click on the `Log out` link and ensure it loads and you're logged out.
 - [ ] Verify it looks good and works well on iOS (supported versions >= 12.4 and above).
+
+### Premium user - `Too many recovery attempts`
+#### PREREQUISITE: run `Premium user - log in`
+- [ ] Confirm after logging in four (4) times via the `https://account.brave.com/account/?intent=recover&product=talk` path, you see `Too many recovery attempts`
+- [ ] ~Click on the `Try again` button and confirm the page reloads.~
+- [ ] XXX Click on the `Contact support` button and confirm it loads [NEED URL]
 
 ## Dark Mode / Light Mode
 - [ ] Using Brave, load `talk.brave.com` in `Light` mode, under `Brave colors`
