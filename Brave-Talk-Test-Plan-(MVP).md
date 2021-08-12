@@ -132,6 +132,17 @@ Development | Staging | Beta | Production
 ### PREREQUISITE: run `Premium user - cancel subscription - success`
 - [ ] Click on the `Renew` button.
 - [ ] Confirm you are taken to the Stripe checkout page.
+- [ ] Confirm current credit card details are prefilled accurately.
+- [ ] Click `Subscribe`.
+- [ ] Confirm `talk.brave.com` loads and you see only a `Start call` button (later, My Account at top right header)
+- [ ] Click `Start call` and load the URL in 2 or more _other_ browsers (**not** windows or tabs of same browser)
+- [ ] Confirm the 3rd participant's attempt to join loads a page which says `Sorry, this room is full.`
+
+### Premium user - `Renew` - new card info
+### PREREQUISITE: run `Premium user - cancel subscription - success`
+- [ ] Click on the `Renew` button.
+- [ ] Confirm you are taken to the Stripe checkout page.
+- [ ] Add new card details.
 - [ ] Click `Subscribe`.
 - [ ] Confirm `talk.brave.com` loads and you see only a `Start call` button (later, My Account at top right header)
 - [ ] Click `Start call` and load the URL in 2 or more _other_ browsers (**not** windows or tabs of same browser)
@@ -170,14 +181,14 @@ Development | Staging | Beta | Production
 - [ ] New profile.
 - [ ] Launch Brave.
 - [ ] Choose `File` -> `New private window`.
-- [ ] Confirm you are able to join a 1:1 call with another participant.
+- [ ] Confirm you are able to join a 1:1 call with another participant (must use another browser, not just tab/window); copy the URL.
 - [ ] Confirm you get `Sorry, this room is full.` error message when joining with another browser from shared call URL.
 
 ## New Brave user - `private window with Tor`
 - [ ] New profile.
 - [ ] Launch Brave.
 - [ ] Choose `File` -> `New private window with Tor`.
-- [ ] Confirm you are able to join a 1:1 call with another participant.
+- [ ] Confirm you are able to join a 1:1 call with another participant (must use another browser, not just tab/window); copy the URL.
 - [ ] Confirm you get `Sorry, this room is full.` error message when joining with another browser from shared call URL.
 
 ## New Brave user - `Guest window`
@@ -185,7 +196,7 @@ Development | Staging | Beta | Production
 - [ ] Launch Brave.
 - [ ] Choose `File` -> `Guest window`.
 - [ ] Load `https://talk.brave.com`.
-- [ ] Confirm you are able to join a 1:1 call with another participant.
+- [ ] Confirm you are able to join a 1:1 call with another participant (must use another browser, not just tab/window); copy the URL.
 - [ ] Confirm you get `Sorry, this room is full.` error message when joining with another browser from shared call URL.
 
 ## Responsive design
