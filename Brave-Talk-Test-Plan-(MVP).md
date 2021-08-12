@@ -172,16 +172,14 @@ Development | Staging | Beta | Production
 - [ ] New profile.
 - [ ] Launch Brave.
 - [ ] Choose `File` -> `New private window`.
-- [ ] Load `https://talk.brave.com`.
-- [ ] Confirm you are able to create and join a 1:1 call with another participant.
+- [ ] Confirm you are able to join a 1:1 call with another participant.
 - [ ] Confirm you get `Sorry, this room is full.` error message when joining from shared call URL.
 
 ## New Brave user - `private window with Tor`
 - [ ] New profile.
 - [ ] Launch Brave.
 - [ ] Choose `File` -> `New private window with Tor`.
-- [ ] Load `https://talk.brave.com`.
-- [ ] Confirm you are able to create and join a 1:1 call with another participant.
+- [ ] Confirm you are able to join a 1:1 call with another participant.
 - [ ] Confirm you get `Sorry, this room is full.` error message when joining from shared call URL.
 
 ## New Brave user - `Guest window`
@@ -189,7 +187,7 @@ Development | Staging | Beta | Production
 - [ ] Launch Brave.
 - [ ] Choose `File` -> `Guest window`.
 - [ ] Load `https://talk.brave.com`.
-- [ ] Confirm you are able to create and join a 1:1 call with another participant.
+- [ ] Confirm you are able to join a 1:1 call with another participant.
 - [ ] Confirm you get `Sorry, this room is full.` error message when joining from shared call URL.
 
 ## Responsive design
