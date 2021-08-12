@@ -208,20 +208,22 @@ Development | Staging | Beta | Production
    - [ ] Click on the `Log out` link and ensure it loads and you're logged out.
 - [ ] Verify it looks good and works well on iOS (supported versions >= 12.4 and above).
 
+## Dark Mode / Light Mode
+- [ ] Using Brave, load `talk.brave.com` in `Light` mode, under `Brave colors`
+in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
+- [ ] Using Brave, load `talk.brave.com` in `Dark` mode, under `Brave colors` in `brave://settings`.  Confirm the site's dialog boxes are dark-themed.
+
+
+-----------
+## Beta branding
+- [ ] For public-beta launch, confirm `beta` branding similar to the logo from https://search.brave.com/ is in place
+
 ### Premium user - `Too many recovery attempts`
 #### PREREQUISITE: run `Premium user - log in`
 - [ ] Confirm after logging in four (4) times via the `https://account.brave.com/account/?intent=recover&product=talk` path, you see `Too many recovery attempts`
 - [ ] ~Click on the `Try again` button and confirm the page reloads.~
 - [ ] XXX Click on the `Contact support` button and confirm it loads [NEED URL]
 
-## Dark Mode / Light Mode
-- [ ] Using Brave, load `talk.brave.com` in `Light` mode, under `Brave colors`
-in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
-- [ ] Using Brave, load `talk.brave.com` in `Dark` mode, under `Brave colors` in `brave://settings`.  Confirm the site's dialog boxes are dark-themed.
-
-## Beta branding
-- [ ] For public-beta launch, confirm `beta` branding similar to the logo from https://search.brave.com/ is in place
------------
 ### ~~Premium user - `Groupwatch for YouTube`~~
 #### ~~PREQUISITE: run `Premium user - log in`~~
 - ~~[ ] XXX~~
