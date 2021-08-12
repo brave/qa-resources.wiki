@@ -122,14 +122,22 @@ Development | Staging | Beta | Production
 
 ### Premium user - `cancel subscription - success`
 #### PREREQUISITE: run `Premium user - log in`
-- [ ] Click the `Cancel subscription` button.
-- [ ] XXX Confirm prorated (based monthly) refund.
-- [ ] XXX Confirm confirmation email.
+- [ ] Load `account.brave.com/account`.
+- [ ] Click the `Cancel` button.
+- [ ] Click on the white `Cancel subscription` button.
+- [ ] Confirm you get a confirmation `Your plan has been cancelled.` message.
+- [ ] Click on `Return to account`.
+- [ ] Confirm the cancellation notice disappears, and you are on `account.brave.com/account`.
+- [ ] Confirm under `Your plan subscriptions` you see a notice `Your subscription has been canceled.  Access until [date].`
 
-### Premium user - `cancel subscription - failure` (?)
-#### PREREQUISITE: run `Premium user - log in`
-- [ ] Click the `Cancel subscription` button.
-- [ ] TBD
+### Premium user - `Renew` - same card info
+### PREREQUISITE: run `Premium user - cancel subscription - success`
+- [ ] Click on the `Renew` button.
+- [ ] Confirm you are taken to the Stripe checkout page.
+- [ ] Click `Subscribe`.
+- [ ] Confirm `talk.brave.com` loads and you see only a `Start call` button (later, My Account at top right header)
+- [ ] Click `Start call` and load the URL in 2 or more _other_ browsers (**not** windows or tabs of same browser)
+- [ ] Confirm the 3rd participant's attempt to join loads a page which says `Sorry, this room is full.`
 
 ### Premium user - `log out`
 #### PREREQUISITE: run `Premium user - log in`
@@ -141,14 +149,6 @@ Development | Staging | Beta | Production
 #### PREREQUISITE: run `Premium user - log in`
 - [ ] Click on the `Delete my account` button.
 - [ ] Confirm `https://support.brave.com/hc/en-us/requests/new?ticket_form_id=360003078831` loads.
-- [ ] XXX
-
-### Premium user - `failed signup`
-#### PREREQUISITE: run `Premium user - sign up` first, using _invalid_ payment credentials.
-- [ ] Load `account.brave.com`, enter your email address, and click `Get login link`.
-- [ ] Check your Inbox and click on either the embedded button or the link in the email.
-- [ ] Confirm you land on `https://account.brave.com/account`.
-- [ ] XXX
 
 ### Premium user - `recording`
 #### PREREQUISITE: run `Premium user - log in`
@@ -173,14 +173,14 @@ Development | Staging | Beta | Production
 - [ ] Launch Brave.
 - [ ] Choose `File` -> `New private window`.
 - [ ] Confirm you are able to join a 1:1 call with another participant.
-- [ ] Confirm you get `Sorry, this room is full.` error message when joining from shared call URL.
+- [ ] Confirm you get `Sorry, this room is full.` error message when joining with another browser from shared call URL.
 
 ## New Brave user - `private window with Tor`
 - [ ] New profile.
 - [ ] Launch Brave.
 - [ ] Choose `File` -> `New private window with Tor`.
 - [ ] Confirm you are able to join a 1:1 call with another participant.
-- [ ] Confirm you get `Sorry, this room is full.` error message when joining from shared call URL.
+- [ ] Confirm you get `Sorry, this room is full.` error message when joining with another browser from shared call URL.
 
 ## New Brave user - `Guest window`
 - [ ] New profile.
@@ -188,7 +188,7 @@ Development | Staging | Beta | Production
 - [ ] Choose `File` -> `Guest window`.
 - [ ] Load `https://talk.brave.com`.
 - [ ] Confirm you are able to join a 1:1 call with another participant.
-- [ ] Confirm you get `Sorry, this room is full.` error message when joining from shared call URL.
+- [ ] Confirm you get `Sorry, this room is full.` error message when joining with another browser from shared call URL.
 
 ## Responsive design
 - [ ] Verify it looks good and works well on Android, both tablets and phones, landscape and horizontal orientations.
@@ -207,9 +207,9 @@ in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
 ## Beta branding
 - [ ] For public-beta launch, confirm `beta` branding similar to the logo from https://search.brave.com/ is in place
 -----------
-### Premium user - `Groupwatch for YouTube`
-#### PREQUISITE: run `Premium user - log in`
-- [ ] XXX
+### ~~Premium user - `Groupwatch for YouTube`~~
+#### ~~PREQUISITE: run `Premium user - log in`~~
+- ~~[ ] XXX~~
 
 ~~## Premium - `add participants` (temporarily removed)~~
 - [ ] Confirm you are able to share the call URL with one (1) other participant, and they are able to join the `1:1` call.
