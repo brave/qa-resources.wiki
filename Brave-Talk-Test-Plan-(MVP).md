@@ -14,10 +14,10 @@ Development | Staging | Beta | Production
  - [ ] Chrome [desktop, mobile]
  - [ ] Safari [desktop, mobile]
  - [ ] Firefox [desktop]
+ - [ ] Verify the `Download Brave` button on `https://brave.com/?ref=LVT920` (from above) links to `https://laptop-updates.brave.com/download/LVT920`.
 
 ### Minimum iOS-Version `(12.5+`) Roadblocks
 - [ ] Verify using unsupported iOS versions (< = `ios 12.4`) gives the `Brave Talk requires that your device is running the latest version of iOS.  Please upgrade.  Yes, this is an inconvenience and we do apologize!` message.
-- [ ] Verify the `Download Brave` button on `https://brave.com/?ref=LVT920` (from above) links to `https://laptop-updates.brave.com/download/LVT920`.
 
 ### New Brave user (no account), Ads _disabled_ - `start call`
 - [ ] New profile, launch Brave.
@@ -129,7 +129,7 @@ Development | Staging | Beta | Production
 - [ ] Confirm under `Your plan subscriptions` you see a notice `Your subscription has been canceled.  Access until [date].`
 
 ### Premium user - `Renew` - same card info
-### PREREQUISITE: run `Premium user - cancel subscription - success`
+#### PREREQUISITE: run `Premium user - cancel subscription - success`
 - [ ] Click on the `Renew` button.
 - [ ] Confirm you are taken to the Stripe checkout page.
 - [ ] Confirm current credit card details are prefilled accurately.
@@ -139,7 +139,7 @@ Development | Staging | Beta | Production
 - [ ] Confirm the 3rd participant's attempt to join loads a page which says `Sorry, this room is full.`
 
 ### Premium user - `Renew` - new card info
-### PREREQUISITE: run `Premium user - cancel subscription - success`
+#### PREREQUISITE: run `Premium user - cancel subscription - success`
 - [ ] Click on the `Renew` button.
 - [ ] Confirm you are taken to the Stripe checkout page.
 - [ ] Add new card details.
@@ -213,43 +213,3 @@ Development | Staging | Beta | Production
 - [ ] Using Brave, load `talk.brave.com` in `Light` mode, under `Brave colors`
 in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
 - [ ] Using Brave, load `talk.brave.com` in `Dark` mode, under `Brave colors` in `brave://settings`.  Confirm the site's dialog boxes are dark-themed.
-
-
------------
-## Beta branding
-- [ ] For public-beta launch, confirm `beta` branding similar to the logo from https://search.brave.com/ is in place
-
-### Premium user - `Too many recovery attempts`
-#### PREREQUISITE: run `Premium user - log in`
-- [ ] Confirm after logging in four (4) times via the `https://account.brave.com/account/?intent=recover&product=talk` path, you see `Too many recovery attempts`
-- [ ] ~Click on the `Try again` button and confirm the page reloads.~
-- [ ] XXX Click on the `Contact support` button and confirm it loads [NEED URL]
-
-### ~~Premium user - `Groupwatch for YouTube`~~
-#### ~~PREQUISITE: run `Premium user - log in`~~
-- ~~[ ] XXX~~
-
-~~## Premium - `add participants` (temporarily removed)~~
-- [ ] Confirm you are able to share the call URL with one (1) other participant, and they are able to join the `1:1` call.
-- [ ] Confirm _additional participants_ are **NOT** able to join, and instead see a "Sorry, the room is already full." message.
-- [ ] Confirm you are taken to your created room.
-- [ ] Confirm the `Add Participants` button and menu items are hidden.
-
-### ~~Sidebar widget~~
-- [ ] Verify that the Brave Talk widget appears in the Sidebar by enabling Sidebar in `brave://flags`.
-- [ ] Verify you can click on the purple `Start call` button, and can set up a call with audio/video.
-
-### ~~30-day trial~~
-- [ ] Verify you can cancel your 30-day trial without being charged.
-- [ ] Verify using invalid payment information pops up the `There was a problem with your payment method` dialog, with a `[x]` close widget and an `Edit payment method` button.
-- [ ] Verify using valid payment information goes to `checkout.stripe.com` to complete signup.
-- [ ] Verify clicking on `Edit payment method` takes you to...TBD
-- [ ] Verify you get an email reminder 3 days before the credit card charge.
-
-## ~~New Brave user (no account), Ads _disabled_ - `start call~~`
-- [ ] In a new profile or with `Ads` disabled (default), load `talk.brave.com`.
-- [ ] Click on the `Start call` button.
-- [ ] Click on the `Turn on Rewards` button.
-- [ ] Confirm you get the `You can now start a free call` doorhanger, with a CTA to click anywhere on the screen to dismiss/continue with Brave Talk.
-- [ ] Click anywhere on the screen.
-- [ ] Confirm you can start a call / call is started for you.
