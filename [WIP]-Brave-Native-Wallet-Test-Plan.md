@@ -33,6 +33,7 @@ Test plan items
   - [ ] EIP-1559
   - [ ] Multiple transactions
 - [ ] Brave Settings for new Crypto Wallet
+- [ ] Multiple browser profiles wallet interaction
 
 ---------
 # Native Crypto Wallet on Android
