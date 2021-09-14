@@ -34,8 +34,12 @@ Test plan items
   - [ ] Multiple transactions
 - [ ] Brave Settings for new Crypto Wallet
 - [ ] Multiple browser profiles wallet interaction
-
+- [ ] Account names with imported accounts (refer https://github.com/brave/brave-browser/issues/11705)
 ---------
 # Native Crypto Wallet on Android
+
+Test plan items TBA
+---------
+# Native Crypto Wallet on iOS
 
 Test plan items TBA
