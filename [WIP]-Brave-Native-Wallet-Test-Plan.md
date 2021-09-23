@@ -35,6 +35,8 @@ Test plan items
 - [ ] Brave Settings for new Crypto Wallet
 - [ ] Multiple browser profiles wallet interaction
 - [ ] Account names with imported accounts (refer https://github.com/brave/brave-browser/issues/11705)
+- [ ] Phishing detection links
+- [ ] Proxy call checks
 ---------
 # Native Crypto Wallet on Android
 
