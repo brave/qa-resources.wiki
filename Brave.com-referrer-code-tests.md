@@ -11,6 +11,7 @@ Format: `https://brave.com/?ref=LVT920 `
 
 Clients used:
 
+* Microsoft Edge on Windows 11 (preview)
 * Safari Version 15.1 (17612.2.6.1.1) on macOS 12.0 beta (21A5534d)
 
 #### No referral codes :white_check_mark:
