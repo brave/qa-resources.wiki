@@ -11,9 +11,9 @@ Format: `https://brave.com/?ref=LVT920 `
 
 Clients used:
 
-* Microsoft Edge on Windows 11 (preview)
-* Safari Version 15.1 (17612.2.6.1.1) on macOS 12.0 beta (21A5534d)
-* referral codes aren't supported on Linux due to `https://brave.com/linux/` instructions/process
+* Windows: Microsoft Edge on Windows 11 (preview)
+* macOS: Safari Version 15.1 (17612.2.6.1.1) on macOS 12.0 beta (21A5534d)
+* Linux: referral codes aren't supported on Linux due to `https://brave.com/linux/` instructions/process
 
 #### No referral codes
 
