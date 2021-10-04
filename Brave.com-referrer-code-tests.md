@@ -15,7 +15,7 @@ Clients used:
 * Safari Version 15.1 (17612.2.6.1.1) on macOS 12.0 beta (21A5534d)
 * referral codes aren't supported on Linux due to `https://brave.com/linux/` instructions/process
 
-#### No referral codes :white_check_mark:
+#### No referral codes
 
 1. new profile
 2. launch Brave
@@ -24,7 +24,7 @@ Clients used:
 5. in the resulting popup, check the platform-specific links
 6. confirm there's **no** referral codes in the URLs: `https://laptop-updates-staging.brave.com/latest/osx/release`, `https://laptop-updates-staging.brave.com/latest/osxarm64/release` and `https://laptop-updates-staging.brave.com/latest/winx64`
 
-#### brave.com/rogan referrer (WWK708) :white_check_mark:
+#### brave.com/rogan referrer (WWK708) 
 
 1. new profile
 2. launch Brave
@@ -33,7 +33,7 @@ Clients used:
 5. in the resulting popup, check the platform-specifc links
 6. confirm they are `https://laptop-updates-staging.brave.com/download/desktop/direct/osx/release/WWK708`, `https://laptop-updates-staging.brave.com/download/desktop/direct/osxarm64/release/WWK708`, and `https://laptop-updates-staging.brave.com/download/WWK708`
 
-#### `brave.com/annacramling` referrer (APX606) :white_check_mark:
+#### `brave.com/annacramling` referrer (APX606)
 
 1. new profile
 2. launch Brave
@@ -43,7 +43,7 @@ Clients used:
 6. confirm they are `https://laptop-updates-staging.brave.com/download/desktop/direct/osx/release/APX606`, `https://laptop-updates-staging.brave.com/download/desktop/direct/osxarm64/release/APX606`, and `https://laptop-updates-staging.brave.com/download/APX606`
 
 
-#### `brave.com/talk` referrer (QPU818) :white_check_mark:
+#### `brave.com/talk` referrer (QPU818)
 
 1. new profile
 2. launch Brave
@@ -52,7 +52,7 @@ Clients used:
 5. in the resulting popup, check the platform-specific links
 6. confirm they go to `https://laptop-updates-staging.brave.com/download/desktop/direct/osx/release/QPU818`, `https://laptop-updates-staging.brave.com/download/desktop/direct/osxarm64/release/QPU818`, and `https://laptop-updates-staging.brave.com/download/QPU818`
 
-#### Non-release build channels :white_check_mark:
+#### Non-release build channels
 
 1. new profile
 2. launch Brave
@@ -63,7 +63,7 @@ Clients used:
 5. in the resulting popup, check platform-specific links
 6. confirm there's **no** referral codes in their URLs: `https://laptop-updates-staging.brave.com/latest/osx/beta`, `https://laptop-updates-staging.brave.com/latest/osxarm64/beta` and `https://laptop-updates-staging.brave.com/latest/winx64/beta`
 
-#### Bogus ref code (123456) :white_check_mark:
+#### Bogus ref code (123456)
 
 1. new profile
 2. launch Brave
@@ -72,7 +72,7 @@ Clients used:
 5. in the resulting popup, check the platform-specific links
 6. confirm there's **no** referral codes in their URLs: `https://laptop-updates-staging.brave.com/latest/osx/release`, `https://laptop-updates-staging.brave.com/latest/osxarm64/release`, and `https://laptop-updates-staging.brave.com/latest/winx64`
 
-#### localStorage ref code over ?ref= param :white_check_mark:
+#### localStorage ref code over ?ref= param
 
 1. new profile
 2. launch Brave
