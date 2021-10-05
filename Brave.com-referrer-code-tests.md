@@ -73,7 +73,7 @@ Clients used:
 5. In the resulting popup, check the platform-specific links
 6. Confirm there's **no** referral codes in their URLs: `https://laptop-updates-staging.brave.com/latest/osx/release`, `https://laptop-updates-staging.brave.com/latest/osxarm64/release`, and `https://laptop-updates-staging.brave.com/latest/winx64`
 
-#### localStorage ref code over ?ref= param
+#### `?ref=` param > localStorage refcode
 
 1. New profile
 2. Launch Brave
