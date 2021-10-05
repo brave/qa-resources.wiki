@@ -1,13 +1,11 @@
 `ref=` codes:
 
-* `rogan` = `WWK708`
-* `annacramling` = `APX606`
+* `brave.com/rogan` = `WWK708`
+* `brave.com/annacramling` = `APX606`
 * `brave.com/talk` = `QPU818`
 * `talk.brave.com` = `LVT920`
 
 Format: `https://brave.com/?ref=LVT920 `
-
-
 
 Clients used:
 
@@ -63,6 +61,18 @@ Clients used:
 4. click on the `Download (Beta|Nightly) for macOS` button
 5. in the resulting popup, check platform-specific links
 6. confirm there's **no** referral codes in their URLs: `https://laptop-updates-staging.brave.com/latest/osx/beta`, `https://laptop-updates-staging.brave.com/latest/osxarm64/beta` and `https://laptop-updates-staging.brave.com/latest/winx64/beta`
+
+### Android
+Pre-requisite:
+Custom referral-code-reading capable Brave build on Android
+
+1. visit `staging.brave.com/rogan` using Safari
+2. click the `Download` button which in turn opens Google Play Store
+3. background the Google Play Store
+4. go to your downloads folder and install the custom build (check with @sam for the custom build which has the ref code fix. @keur won't be able to give the build)
+5. once installed, check `brave://local-state` local-state for correct `ref`code for the page you visited
+6. simultaneously, when you launch, check for `Referrer` log in Android Studio and verify the `urpc=<CODE>` matches with what you have in `brave://local-state`
+
 
 #### Bogus ref code (123456)
 
