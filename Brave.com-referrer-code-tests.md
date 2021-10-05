@@ -87,11 +87,11 @@ Clients used:
 
 ### Android
 Pre-requisite:
-Custom referral-code-reading capable Brave build on Android
+Custom (internal) Brave `nightly` build on Android (request from Android team)
 
 1. Visit `staging.brave.com/rogan` using Chrome
 2. Click the `Download` button which in turn opens Google Play Store
 3. Background the Google Play Store
-4. Install the custom build (check with @sam for the custom build which has the ref code fix)
+4. Install the custom build
 5. Once installed, check `brave://local-state` local-state for correct `ref`code for the page you visited
 6. Simultaneously, when you launch, check for `Referrer` log in Android Studio and verify the `urpc=<CODE>` matches with what you have in `brave://local-state`
