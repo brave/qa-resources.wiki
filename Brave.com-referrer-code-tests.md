@@ -13,6 +13,7 @@ Clients used:
 
 * Windows: Microsoft Edge on Windows 11 (preview)
 * macOS: Safari Version 15.1 (17612.2.6.1.1) on macOS 12.0 beta (21A5534d)
+* Android: Chrome on Android 9
 * Linux: referral codes aren't supported on Linux due to `https://brave.com/linux/` instructions/process
 
 #### No referral codes
