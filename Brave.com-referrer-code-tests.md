@@ -89,7 +89,7 @@ Clients used:
 Pre-requisite:
 Custom referral-code-reading capable Brave build on Android
 
-1. Visit `staging.brave.com/rogan` using Safari
+1. Visit `staging.brave.com/rogan` using Chrome
 2. Click the `Download` button which in turn opens Google Play Store
 3. Background the Google Play Store
 4. Install the custom build (check with @sam for the custom build which has the ref code fix)
