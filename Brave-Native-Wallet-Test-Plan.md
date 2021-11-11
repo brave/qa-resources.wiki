@@ -1,7 +1,5 @@
-# Native Crypto Wallet on Desktop
+# Test plan for native Crypto Wallet on Desktop
 
-<details>
-<summary><b>Test Plan</b></summary>
 
 <h2>Wallet Discovery</h2>
 <br/>
@@ -847,6 +845,4 @@ TBD
 	* [ ] macOS
 
 	
-</details>
-
 </details>
