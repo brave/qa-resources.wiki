@@ -47,6 +47,7 @@ Development | Staging | Beta | Production
 - [ ] Confirm you are now on a talk URL such as `talk.brave.com/osq24izezq1m0pvXg6K60-mJ7j22S3siQHXtgN-2oU8`, and are prompted for microphone/video-camera permissions.
 
 ### Premium user - `sign up`
+`Brave Talk:`
 - [ ] New profile, launch Brave.
 - [ ] Open a new-tab page and click on `Start using Rewards`.
 - [ ] Load `talk.brave.com`.
@@ -69,6 +70,11 @@ Development | Staging | Beta | Production
 - [ ] Ensure the email address used here matches the one on the account page.
 - [ ] Click `Subscribe`.
 - [ ] Confirm, after some processing time, it automatically redirects and loads `https://talk.brave.com`.
+
+Repeat the above `Brave Talk` test (abstracting steps slightly), for the following:
+- [ ] Brave Search Subscription
+- [ ] Brave VPN Subscription
+- [ ] Brave News (coming soon)
 
 ### Premium user - `promo code`
 #### PREREQUISITE: run `Premium user - sign up`, but don't click `Subscribe`
