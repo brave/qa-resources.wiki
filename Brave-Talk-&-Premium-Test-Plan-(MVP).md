@@ -1,4 +1,4 @@
-# Brave Talk Test Plan, MVP
+# Brave Talk & Premium Test Plan
 
 ## [MVP launch tracker](https://github.com/brave/brave-together/issues/112) (GitHub)
 
