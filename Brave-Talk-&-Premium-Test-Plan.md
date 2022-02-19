@@ -1,13 +1,13 @@
 # Brave Talk & Premium Test Plan
 
-## [MVP launch tracker](https://github.com/brave/brave-together/issues/112) (GitHub)
-
 Development | Staging | Beta | Production
 ------------|------------|------|-----------
 `talk.bravesoftware.com` | `talk.brave.software` | `talk-beta.brave.com` | `talk.brave.com`
 `account.bravesoftware.com` | `account.brave.software`| `N/A` | `account.brave.com` | `N/A` |
 `TBD` | `TBD` | `N/A` | `subscriptions.bsg.brave.com`
 `TBD` | `meet.jit.si` | `beta.meet.jit.si` | `8x8.vc`
+
+* note the test plan references `talk.brave.com` (production) for brevity; for `staging` and `development`, substitute the respective FQDN from above
 
 ### Non Brave-Browser Roadblocks
 - [ ] Verify loading `talk.brave.com` with each of the below browsers shows the orange `Download Brave` button; clicking on it loads `https://brave.com/download/bravetalk`, finally redirecting to `https://brave.com/?ref=LVT920`:
@@ -23,35 +23,14 @@ Development | Staging | Beta | Production
 - [ ] New profile, launch Brave.
 - [ ] Load `talk.brave.com`.
 - [ ] Click `Start call`.
-- [ ] Confirm you see a `To start a free call, turn on Brave Rewards` roadblock dialog.
-- [ ] Click on the `x` and confirm the dialog dismisses.  Clicking again on the `Start call` button invokes it again.
-- [ ] Enable Rewards via any of these methods/locations:
-  - [ ] via the BAT-logo icon in the URL bar
-  - [ ] via the final onboarding slide on `brave://welcome`
-  - [ ] via the `Start using Rewards` button on `brave://rewards`
-  - [ ] via the new-tab page's `Brave Rewards` widget
-  - [ ] via an inline tip button on `https://twitter.com/bravelaurenwags` or `https://reddit.com/u/alex_the_brave`
-- [ ] Confirm the page automatically refreshes and gives you the `Creating the meeting room...` interstitial.
-- [ ] Confirm you are now on a talk URL such as `talk.brave.com/osq24izezq1m0pvXg6K60-mJ7j22S3siQHXtgN-2oU8`, and are prompted for microphone/video-camera permissions.
-
-### New Brave user (no account), Ads _enabled_ - `start call`
-- [ ] New profile, launch Brave.
-- [ ] Open a new-tab page and click on `Start using Rewards` using any of the following:
-  - [ ] via the BAT-logo icon in the URL bar
-  - [ ] via the `Start using Rewards` button on `brave://rewards`
-  - [ ] via the new-tab page's `Brave Rewards` widget
-  - [ ] via an inline tip button on `https://twitter.com/bravelaurenwags` or `https://reddit.com/u/alex_the_brave`
-- [ ] Load `talk.brave.com`.
-- [ ] Click `Start call`.
 - [ ] Confirm the page automatically refreshes and gives you the `Creating the meeting room...` interstitial.
 - [ ] Confirm you are now on a talk URL such as `talk.brave.com/osq24izezq1m0pvXg6K60-mJ7j22S3siQHXtgN-2oU8`, and are prompted for microphone/video-camera permissions.
 
 ### Premium user - `sign up`
 `Brave Talk:`
 - [ ] New profile, launch Brave.
-- [ ] Open a new-tab page and click on `Start using Rewards`.
 - [ ] Load `talk.brave.com`.
-- [ ] Click on the `Get Premium for ${price}/mo` button.
+- [ ] Click on the `Start free trial` button.
 - [ ] Enter a new test/throwaway email address, e.g. [`brave@mailinator.com`](`brave@mailinator.com`)
 - [ ] Click on the `Get login link` button.
 - [ ] Check for a confirmation email (for e.g. but use your own: `brave@mailinator.com`, can be used with `https://www.mailinator.com/v4/public/inboxes.jsp?to=brave`) and click either the embedded `Confirm your access` button or the link.
