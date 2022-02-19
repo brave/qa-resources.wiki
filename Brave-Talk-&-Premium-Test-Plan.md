@@ -19,10 +19,10 @@ Development | Staging | Beta | Production
 ### Minimum iOS-Version `(12.5+`) Roadblocks
 - [ ] Verify using unsupported iOS versions (< = `ios 12.4`) gives the `Brave Talk requires that your device is running the latest version of iOS.  Please upgrade.  Yes, this is an inconvenience and we do apologize!` message.
 
-### New Brave user (no account), Ads _disabled_ - `start call`
+### New Brave user (no account), Ads _disabled_ - `start free call (up to 4 people)`
 - [ ] New profile, launch Brave.
 - [ ] Load `talk.brave.com`.
-- [ ] Click `Start call`.
+- [ ] Click `Start free call (up to 4 people)`.
 - [ ] Confirm the page automatically refreshes and gives you the `Creating the meeting room...` interstitial.
 - [ ] Confirm you are now on a talk URL such as `talk.brave.com/osq24izezq1m0pvXg6K60-mJ7j22S3siQHXtgN-2oU8`, and are prompted for microphone/video-camera permissions.
 
