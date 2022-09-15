@@ -4,8 +4,6 @@
 
 ## Android -> iOS
 ## desktop -> Android
-
-### VPN - sign up
 <details>
 
 1. install latest `beta`
@@ -33,7 +31,10 @@
 1. toggle from `Disconnected` to `Connecting...`
 1. confirm via various methods that you are truly VPN-connected
 🎉 
-1. (need to bring in the `Android using Desktop VPN` test plan, here: `https://github.com/brave/brave-core/pull/14715#issue-1344082471`)
+1. [linking desktop credentials to Android steps go here]
+
+
+
 
 Outstanding issue:
 * [Allow linking Android-purchased VPN](https://github.com/brave/brave-browser/issues/21972)
