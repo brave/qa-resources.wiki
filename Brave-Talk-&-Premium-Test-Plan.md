@@ -2,7 +2,7 @@
 
 Development | Staging | Beta | Production
 ------------|------------|------|-----------
-`talk.bravesoftware.com` | `talk.brave.software` | `talk-beta.brave.com` | `talk.brave.com`
+`talk.brave.software` | `talk.bravesoftware.com` | `talk-beta.brave.com` | `talk.brave.com`
 `account.bravesoftware.com` | `account.brave.software`| `N/A` | `account.brave.com` | `N/A` |
 `TBD` | `TBD` | `N/A` | `subscriptions.bsg.brave.com`
 `TBD` | `meet.jit.si` | `beta.meet.jit.si` | `8x8.vc`
