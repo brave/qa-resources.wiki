@@ -33,7 +33,7 @@
 1. toggle from `Disconnected` to `Connecting...`
 1. confirm via various methods that you are truly VPN-connected
 🎉 
-
+1. (and now for Android...)
 
 </details>
 
