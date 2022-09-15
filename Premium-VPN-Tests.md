@@ -35,6 +35,9 @@
 🎉 
 1. (and now for Android...)
 
+Outstanding issue:
+* [Allow linking Android-purchased VPN](https://github.com/brave/brave-browser/issues/21972)
+
 </details>
 
 ## desktop -> iOS
