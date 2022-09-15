@@ -2,10 +2,10 @@
 
 ## Android (purchase) -> desktop (link)
 
-### Android -> iOS
-### desktop -> Android
+## Android -> iOS
+## desktop -> Android
 
-#### VPN - sign up
+### VPN - sign up
 <details>
 
 1. install latest `beta`
@@ -37,6 +37,6 @@
 
 </details>
 
-### desktop -> iOS
-### iOS -> Android
-### iOS -> desktop
+## desktop -> iOS
+## iOS -> Android
+## iOS -> desktop
