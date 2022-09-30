@@ -33,8 +33,6 @@
 
 ### `machine 2`
 
-### `machine 1`
-
 1. install latest `beta`
 1. launch Brave
 1. open `brave://flags`
