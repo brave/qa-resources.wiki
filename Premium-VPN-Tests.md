@@ -1,7 +1,9 @@
 # Premium VPN Tests
 
 
-## desktop (purchase) -> desktop (link)
+## desktop (purchase on `machine 1`) -> desktop (link VPN creds with `machine 2`)
+
+### `machine 1`
 
 1. install latest `beta`
 1. launch Brave
@@ -28,6 +30,23 @@
 1. toggle from `Disconnected` to `Connecting...`
 1. confirm via various methods that you are truly VPN-connected 🎉 
 1. (link desktop to desktop steps here)
+
+### `machine 2`
+
+### `machine 1`
+
+1. install latest `beta`
+1. launch Brave
+1. open `brave://flags`
+1. set/ensure `Enable experimental SKU SDK` is `Enabled`
+1. set/ensure `Enable experimental Brave VPN` is `Enabled`
+1. click on `Relaunch`
+1. confirm the `VPN` button appears in the toolbar
+1. load `account.bravesoftware.com`
+1. enter basic auth (in 1PW), click `Sign In`
+1. enter the same email address you purchased VPN with, on `machine 1`
+1. click on the `Get login link` button
+
 
 ## Android (purchase) -> desktop (link)
 
