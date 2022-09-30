@@ -29,7 +29,6 @@
 1. click again on the `VPN` button
 1. toggle from `Disconnected` to `Connecting...`
 1. confirm via various methods that you are truly VPN-connected 🎉 
-1. (link desktop to desktop steps here)
 
 ### `machine 2`
 
@@ -44,6 +43,20 @@
 1. enter basic auth (in 1PW), click `Sign In`
 1. enter the same email address you purchased VPN with, on `machine 1`
 1. click on the `Get login link` button
+1. check for a confirmation email and click either the blurple `Log in to Brave` button or the link below it
+1. confirm you land on `https://account.bravesoftware.com/account/`
+1. click on the `Refresh Brave VPN` button
+1. confirm you see `YOU HAVE ACTIVE CREDENTIALS LOADED!` messaging
+1. click on the `VPN` button on the toolbar
+1. toggle `Brave Firewall & VPN` from `Disconnected` to `Connected`
+1. click on the `Allow` button when prompted by macOS or Windows to add the `Brave Browser Beta` VPN configuration
+1. confirm you see all visible `Connected` indicators and states:
+    * `green `VPN` status indicator in the `VPN` button, main toolbar
+    * OS-appropriate system-level network config added and active
+    * clicking on `"hamburger"` menu -> `Brave VPN` -> `VPN` should show `Connected` toggle state/status
+1. confirm via various methods[0] that you are truly VPN-connected 🎉 
+
+[0] wireshark, Charles Proxy, Fiddler (Everywhere) etc.
 
 
 ## Android (purchase) -> desktop (link)
