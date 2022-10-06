@@ -65,6 +65,23 @@
 
 ## Android (purchase) -> desktop (link)
 
+install latest beta
+launch Brave
+tap through onboarding
+tap the 3-dots menu
+tap `Settings`
+tap `About Brave`
+tap `Application version` a bunch of times
+swipe down and tap on `Developer options`
+tap `QA Preferences`
+enter the password (found in 1PWD)
+tap to toggle `Brave VPN` to `On`
+tap `Relaunch Now`
+tap on the 3-dots menu
+swipe down and tap on `Brave VPN`
+tap on `Monthly subscription`
+(more coming soon...)
+
 ## Android -> iOS
 ## desktop -> Android
 <details>
