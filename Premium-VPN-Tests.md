@@ -2,6 +2,7 @@
 
 
 ## desktop (purchase on `machine 1`) -> desktop (link VPN creds with `machine 2`)
+<details>
 
 ### `machine 1`
 
@@ -29,8 +30,10 @@
 1. click again on the `VPN` button
 1. toggle from `Disconnected` to `Connecting...`
 1. confirm via various methods that you are truly VPN-connected 🎉 
+</details>
 
 ### `machine 2`
+<details>
 
 1. install latest `beta`
 1. launch Brave
@@ -58,6 +61,7 @@
 
 [0] wireshark, Charles Proxy, Fiddler (Everywhere) etc.
 
+</details>
 
 ## Android (purchase) -> desktop (link)
 
