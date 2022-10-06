@@ -83,6 +83,7 @@
 1. tap on `Monthly subscription`
 (more coming soon...)
 
+</details>
 ## Android -> iOS
 ## desktop -> Android
 <details>
