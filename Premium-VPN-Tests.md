@@ -44,7 +44,7 @@ You should run Brave using `--vmodule="*/vpn/*"=2 --enable-logging=stderr --v=0`
 - [ ] Enter your Brave Premium-enabled email address and click the `Get Login link`.
 - [ ] Confirm you see `A login email is on the way` page, which has a `try again` link.
 - [ ] Click on either the `Log in to Brave` button or link in the email.
-- [ ] Confirm you are redirected and logged in to a page like `https://account.bravesoftware.com/account/?intent=recover&product_id=8297c863-bdd8-4ef4-b988-d9e461982c5a`, and then to `https://account.brave.com`.
+- [ ] Confirm you are redirected and logged in to a page like `https://account.bravesoftware.com/account/?intent=recover&product_id=8297c863-bdd8-4ef4-b988-d9e461982c5a`, and then to `https://account.bravesoftware.com`.
 
 </details>
 
@@ -83,7 +83,7 @@ You should run Brave using `--vmodule="*/vpn/*"=2 --enable-logging=stderr --v=0`
 - [ ] Reconnect to `VPN` via any method
 - [ ] Confirm you are prompted to `Add` the `BraveVPN` config
 
-
+</details>
 
 ## desktop, cancel
 <details>
@@ -111,7 +111,7 @@ You should run Brave using `--vmodule="*/vpn/*"=2 --enable-logging=stderr --v=0`
 
 </details>
 
-## desktop (purchase on `machine 1`) -> desktop (link VPN creds with `machine 2`)
+## desktop  -> desktop credentials linking
 <details>
 
 ### `machine 1`
