@@ -115,6 +115,7 @@ You should run Brave using `--vmodule="*/vpn/*"=2 --enable-logging=stderr --v=0`
 <details>
 
 ### `machine 1`
+<details>
 
 1. install latest `beta`
 1. launch Brave
@@ -172,8 +173,9 @@ You should run Brave using `--vmodule="*/vpn/*"=2 --enable-logging=stderr --v=0`
 [0] wireshark, Charles Proxy, Fiddler (Everywhere) etc.
 
 </details>
+</details>
 
-## Android (purchase) -> desktop (link)
+## Android -> desktop credentials linking
 <details>
 
 1. install latest beta
