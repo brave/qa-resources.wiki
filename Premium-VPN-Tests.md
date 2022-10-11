@@ -178,6 +178,7 @@ You should run Brave using `--vmodule="*/vpn/*"=2 --enable-logging=stderr --v=0`
 (more coming soon...)
 
 </details>
+
 ## Android -> iOS
 ## desktop -> Android
 <details>
@@ -202,7 +203,7 @@ You should run Brave using `--vmodule="*/vpn/*"=2 --enable-logging=stderr --v=0`
 1. click `Subscribe`
 1. click the `VPN` button in the toolbar
 1. toggle from `Disconnected` to `Connecting...`
-1. click `Allow` to accept the VPN configuration (macOS only)
+1. click `Allow` to accept the VPN configuration (macOS)
 1. click again on the `VPN` button
 1. toggle from `Disconnected` to `Connecting...`
 1. confirm via various methods that you are truly VPN-connected 🎉 
@@ -217,5 +218,8 @@ Outstanding issue:
 </details>
 
 ## desktop -> iOS
+<details>
 ## iOS -> Android
+<details>
 ## iOS -> desktop
+<details>
