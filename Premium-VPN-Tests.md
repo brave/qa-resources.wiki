@@ -1,5 +1,6 @@
 # Premium VPN Tests
 
+You should run Brave using `--vmodule="*/vpn/*"=2 --enable-logging=stderr --v=0`
 
 ## desktop (purchase on `machine 1`) -> desktop (link VPN creds with `machine 2`)
 <details>
