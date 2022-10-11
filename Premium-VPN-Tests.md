@@ -56,7 +56,7 @@ You should run Brave using `--vmodule="*/vpn/*"=2 --enable-logging=stderr --v=0`
 
 </details>
 
-## desktop  - edit payment - success
+## desktop, edit payment - success
 <details>
 
 ### PREREQUISITE: run `desktop, log in`
@@ -78,7 +78,7 @@ You should run Brave using `--vmodule="*/vpn/*"=2 --enable-logging=stderr --v=0`
 - [ ] Click the `Cancel subscription` button
 - [ ] Click on `Return to account` on the `Your plan has been canceled.` page
 - [ ] Confirm `Your subscription has been canceled.  Access until [date is 1 month from now].` message
-- [ ] Confirm `Renew plan` and `Refresh Brave VPN` links
+- [ ] Confirm `Renew plan` and `Refresh Brave VPN` links are present
 
 </details>
 
