@@ -71,6 +71,7 @@ You should run Brave using `--vmodule="*/vpn/*"=2 --enable-logging=stderr --v=0`
 
 ## desktop, cancel
 <details>
+
 ### PREREQUISITE: run `desktop, log in`
 - [ ] Load `account.bravesoftware.com/account/`
 - [ ] Click on `Cancel plan` under `Brave VPN Subscription`
