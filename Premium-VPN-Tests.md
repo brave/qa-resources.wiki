@@ -2,6 +2,36 @@
 
 You should run Brave using `--vmodule="*/vpn/*"=2 --enable-logging=stderr --v=0`
 
+## desktop, sign-up
+### Premium user - `sign up`
+- [ ] New profile, launch Brave using `--vmodule="*/vpn/*"=2 --enable-logging=stderr --v=0`
+- [ ] Open `brave://flags`
+- [ ] Set `brave://flags/#skus-sdk` to `Enabled`
+- [ ] Set `brave://flags/#brave-vpn` to `Enabled`
+- [ ] Shut down Brave
+- [ ] Relaunch using the same commandline args
+- [ ] Load `account.bravesoftware.com`.
+- [ ] Enter basic-authentication credentials and click `Sign in` on the modal dialog
+- [ ] Enter a new test/throwaway email address, e.g. [`brave@mailinator.com`](`brave@mailinator.com`)
+- [ ] Click on the `Get login link` button.
+- [ ] Check for a confirmation email (for e.g. but use your own: `brave@mailinator.com`, can be used with `https://www.mailinator.com/v4/public/inboxes.jsp?to=brave`) and click either the embedded `Confirm your access` button or the link.
+- [ ] Confirm the tab opens on `https://account.brave.com/account`.
+- [ ] Click on the `Browse plans` button
+- [ ] Scroll down to `Brave VPN Subscription`
+- [ ] Click on `Buy now`
+- [ ] Confirm you are taken to a Stripe checkout page, similar to `https://checkout.stripe.com/pay/cs_test_b....`
+- [ ] Fill out valid test data for all fields, using `https://stripe.com/docs/testing#cards`.
+- [ ] Ensure the email address used here matches the one on the account page.
+- [ ] Click `Subscribe`.
+- [ ] Confirm, after some processing time, it automatically redirects and loads `https://account.bravesoftware.com/account/?intent=provision&order_id=7d8c214...`.
+- [ ] Click on `Refresh Brave VPN`
+- [ ] Confirm there's a message saying `You have active credentials loaded!`
+- [ ] Click on the `VPN` button in the toolbar
+- [ ] Click on the toggle to `Connect`
+- [ ] Confirm you are connected to the VPN and have its IP
+
+# desktop, cancel
+
 ## desktop (purchase on `machine 1`) -> desktop (link VPN creds with `machine 2`)
 <details>
 
