@@ -72,6 +72,19 @@ You should run Brave using `--vmodule="*/vpn/*"=2 --enable-logging=stderr --v=0`
 
 </details>
 
+## desktop, missing VPN config
+<details>
+
+### PREREQUISITE: run `desktop, log in`
+- [ ] On macOS, open `System Preferences...` -> `Network`
+- [ ] Select the `BraveVPN` config
+- [ ] Click on the `-` to remove it
+- [ ] Click `Apply`
+- [ ] Reconnect to `VPN` via any method
+- [ ] Confirm you are prompted to `Add` the `BraveVPN` config
+
+
+
 ## desktop, cancel
 <details>
 
