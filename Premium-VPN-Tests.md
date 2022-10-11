@@ -3,7 +3,8 @@
 You should run Brave using `--vmodule="*/vpn/*"=2 --enable-logging=stderr --v=0`
 
 ## desktop, sign-up
-### Premium user - `sign up`
+<details>
+
 - [ ] New profile, launch Brave using `--vmodule="*/vpn/*"=2 --enable-logging=stderr --v=0`
 - [ ] Open `brave://flags`
 - [ ] Set `brave://flags/#skus-sdk` to `Enabled`
@@ -28,9 +29,37 @@ You should run Brave using `--vmodule="*/vpn/*"=2 --enable-logging=stderr --v=0`
 - [ ] Confirm there's a message saying `You have active credentials loaded!`
 - [ ] Click on the `VPN` button in the toolbar
 - [ ] Click on the toggle to `Connect`
-- [ ] Confirm you are connected to the VPN and have its IP
+- [ ] Confirm you are connected to the VPN
 
-# desktop, cancel
+</details>
+
+## desktop, log in
+### PREREQUISITE: run `desktop, sign up`
+- [ ] Load `account.bravesoftware.com`
+- [ ] Enter your Brave Premium-enabled email address and click the `Get Login link`.
+- [ ] Confirm you see `A login email is on the way` page, which has a `try again` link.
+- [ ] Click on either the `Log in to Brave` button or link in the email.
+- [ ] Confirm you are redirected and logged in to a page like `https://account.brave.com/account/?intent=recover&product_id=8297c863-bdd8-4ef4-b988-d9e461982c5a`, and then to `https://account.brave.com`.
+
+
+
+## desktop, cancel
+### PREREQUISITE: run `desktop, log in`
+- [ ] Load `account.bravesoftware.com/account/`
+- [ ] Click on `Cancel plan` under `Brave VPN Subscription`
+- [ ] Confirm you get a `Cancel subscription` page with pertinent info
+- [ ] Click the `Cancel subscription` button
+- [ ] Click on `Return to account` on the `Your plan has been canceled.` page
+- [ ] Confirm `Your subscription has been canceled.  Access until [date is 1 month from now].` message
+- [ ] Confirm only `Renew plan` and `Refresh Brave VPN` links
+
+## desktop, renew plan
+### PREREQUISITE: run `desktop, cancel`
+- [ ] Ensure you're logged in to an account with a canceled Brave VPN subscription
+- [ ] Click on `Renew plan`
+- [ ] Confirm the Stripe checkout page loads, with your email and payment details
+- [ ] Click `Subscribe`
+- [ ] Confirm `Edit payment` and `Cancel plan` links on `https://account.bravesoftware.com/account/`
 
 ## desktop (purchase on `machine 1`) -> desktop (link VPN creds with `machine 2`)
 <details>
