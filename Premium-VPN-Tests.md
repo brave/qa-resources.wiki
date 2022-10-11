@@ -16,7 +16,7 @@ You should run Brave using `--vmodule="*/vpn/*"=2 --enable-logging=stderr --v=0`
 - [ ] Enter a new test/throwaway email address, e.g. [`brave@mailinator.com`](`brave@mailinator.com`)
 - [ ] Click on the `Get login link` button.
 - [ ] Check for a confirmation email (for e.g. but use your own: `brave@mailinator.com`, can be used with `https://www.mailinator.com/v4/public/inboxes.jsp?to=brave`) and click either the embedded `Confirm your access` button or the link.
-- [ ] Confirm the tab opens on `https://account.brave.com/account`.
+- [ ] Confirm the tab opens on `https://account.bravesoftware.com/account`.
 - [ ] Click on the `Browse plans` button
 - [ ] Scroll down to `Brave VPN Subscription`
 - [ ] Click on `Buy now`
@@ -41,7 +41,7 @@ You should run Brave using `--vmodule="*/vpn/*"=2 --enable-logging=stderr --v=0`
 - [ ] Enter your Brave Premium-enabled email address and click the `Get Login link`.
 - [ ] Confirm you see `A login email is on the way` page, which has a `try again` link.
 - [ ] Click on either the `Log in to Brave` button or link in the email.
-- [ ] Confirm you are redirected and logged in to a page like `https://account.brave.com/account/?intent=recover&product_id=8297c863-bdd8-4ef4-b988-d9e461982c5a`, and then to `https://account.brave.com`.
+- [ ] Confirm you are redirected and logged in to a page like `https://account.bravesoftware.com/account/?intent=recover&product_id=8297c863-bdd8-4ef4-b988-d9e461982c5a`, and then to `https://account.brave.com`.
 
 </details>
 
@@ -219,7 +219,21 @@ Outstanding issue:
 
 ## desktop -> iOS
 <details>
+
+TBD
+
+</details>
+
 ## iOS -> Android
 <details>
+
+TBD
+
+</details>
+
 ## iOS -> desktop
 <details>
+
+TBD
+
+</details>
