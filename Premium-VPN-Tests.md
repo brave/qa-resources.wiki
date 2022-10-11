@@ -45,6 +45,25 @@ You should run Brave using `--vmodule="*/vpn/*"=2 --enable-logging=stderr --v=0`
 
 </details>
 
+## desktop, edit payment - failure
+<details>
+
+### PREREQUISITE: run `desktop, log in`
+- [ ] On the `Account` pane, click on the `Edit payment` link under `Your plan subscriptions`.
+- [ ] Confirm you are taken to a Stripe page.
+- [ ] Enter invalid [expired, random, etc.] pieces of the credentials.
+- [ ] Confirm Stripe catches errors and only proceeds when all pertinent information is correct.
+
+## desktop  - edit payment - success
+<details>
+### PREREQUISITE: run `desktop, log in`
+- [ ] On the `Account` pane, click on the `Edit payment` link under `Your plan subscriptions`.
+- [ ] Confirm you are taken to a Stripe page.
+- [ ] Confirm you can add a new card
+- [ ] Confirm once your new card is added, you can delete the old card.
+- [ ] Click on `Return to Brave Software`
+- [ ] Confirm you are taken to `account.bravesoftware.com/account` where your plan subscription is valid.
+
 ## desktop, cancel
 <details>
 ### PREREQUISITE: run `desktop, log in`
