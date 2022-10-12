@@ -179,6 +179,7 @@ You should run Brave using `--vmodule="*/vpn/*"=2 --enable-logging=stderr --v=0`
 ## Android -> desktop credentials linking
 <details>
 
+### `desktop`
 1. install latest beta
 1. launch Brave
 1. tap through onboarding
@@ -198,7 +199,7 @@ You should run Brave using `--vmodule="*/vpn/*"=2 --enable-logging=stderr --v=0`
 
 </details>
 
-## Android -> iOS
+## Android -> iOS credentials linking
 <details>
 
 TBD
@@ -244,7 +245,17 @@ Outstanding issue:
 - [ ] Switch to your iOS device
 - [ ] Install the appropriate build
 - [ ] Launch Brave
-- [ ] 
+- [ ] Load `account.bravesoftware.com`
+- [ ] Log in with the same email address you used from the `desktop, sign-up` testcase
+- [ ] Tap on the `Refresh Brave VPN` button
+- [ ] Confirm you see `You have active credentials loaded!`
+- [ ] Tap on the 3-dots menu
+- [ ] Tap `Settings`
+- [ ] Tap on `Brave Firewall & VPN` to toggle it from `Disabled` to `Enabled`
+- [ ] When prompted, click on `Allow`
+- [ ] Authenticate to iOS
+- [ ] After the config is added, tap `Enabled` to set it back to `On`
+- [ ] Confirm you're connected to `Brave VPN` via `whatismyipaddress.com` or `speed.cloudflare.com`, or similar
 
 
 </details>
