@@ -198,34 +198,35 @@ You should run Brave using `--vmodule="*/vpn/*"=2 --enable-logging=stderr --v=0`
 </details>
 
 ## Android -> iOS
+<details>
+
+TBD
+
+</details>
+
 ## desktop -> Android
 <details>
 
-1. install latest `beta`
-1. launch Brave
-1. open `brave://flags`
-1. set/ensure `Enable experimental SKU SDK` is `Enabled`
-1. set/ensure `Enable experimental Brave VPN` is `Enabled`
-1. click on `Relaunch`
-1. confirm the `VPN` button appears in the toolbar
-1. load `account.bravesoftware.com`
-1. enter basic auth (in 1PW), click `Sign In`
-1. enter a new test/throwaway email address, e.g. `something-unique-here@mailinator.com`
-1. click on the `Get login link` button
-1. Check for a confirmation email (for e.g. but use your own:  `https://www.mailinator.com/v4/public/inboxes.jsp?to=something-unique-here`) and click either the embedded `Confirm your access button` or the link
-1. confirm the tab opens `https://account.bravesoftware.com/account`
-1. click on `Browse plans`
-1. on `https://account.bravesoftware.com/plans/`, scroll down to `Brave VPN Subscription`, and click on `Buy now`
-1. confirm you are taken to a Stripe checkout page, similar to `https://checkout.stripe.com/pay/cs_test_b...`
-1. fill out valid test data for all fields, using `https://stripe.com/docs/testing#cards`
-1. click `Subscribe`
-1. click the `VPN` button in the toolbar
-1. toggle from `Disconnected` to `Connecting...`
-1. click `Allow` to accept the VPN configuration (macOS)
-1. click again on the `VPN` button
-1. toggle from `Disconnected` to `Connecting...`
-1. confirm via various methods that you are truly VPN-connected 🎉 
-1. [linking desktop credentials to Android steps go here]
+## PREREQUISITE: run `desktop, sign-up`
+- [ ] Switch to your Android device
+- [ ] Install the latest `nightly`
+- [ ] Launch Brave
+- [ ] Tap through onboarding
+- [ ] Tap the 3-dots menu
+- [ ] Tap `Settings` -> `Developer options` -> `QA Preferences`
+- [ ] Input the QA code and tap `OK`
+- [ ] Tap on `Brave VPN` to toggle it to `On`
+- [ ] Tap `Relaunch Now`
+- [ ] Load `account.bravesoftware.com`
+- [ ] Log in with the same email address you used from the `desktop - sign-up` testcase
+- [ ] Tap on the `Refresh Brave VPN` button
+- [ ] Confirm you see `You have active credentials loaded!`
+- [ ] Tap on the 3-dots menu
+- [ ] Tap on `Brave VPN`
+- [ ] Tap `Install VPN Profile`
+- [ ] Tap `OK` at the `Connection request` dialog
+- [ ] Confirm you see a white/green `VPN is enabled!` message (flashes quickly)
+- [ ] Confirm you're connected to `Brave VPN` via `whatismyipaddress.com` or `speed.cloudflare.com` or similar
 
 
 
