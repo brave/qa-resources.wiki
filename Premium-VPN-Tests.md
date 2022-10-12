@@ -237,10 +237,15 @@ Outstanding issue:
 
 </details>
 
-## desktop -> iOS
+## desktop -> iOS credentials linking
 <details>
 
-TBD
+## PREREQUISITE: run `desktop, sign-up`
+- [ ] Switch to your iOS device
+- [ ] Install the appropriate build
+- [ ] Launch Brave
+- [ ] 
+
 
 </details>
 
