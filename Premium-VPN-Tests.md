@@ -204,7 +204,7 @@ TBD
 
 </details>
 
-## desktop -> Android
+## desktop -> Android credentials linking
 <details>
 
 ## PREREQUISITE: run `desktop, sign-up`
