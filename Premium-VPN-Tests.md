@@ -4,6 +4,7 @@ You should run Brave using `--vmodule="*/vpn/*"=2 --enable-logging=stderr --v=0`
 
 ### Outstanding/known issues:
 
+[`Cross-platform VPN launch`](https://github.com/orgs/brave/projects/49/views/3) project board
 
 ## desktop, sign-up
 <details>
