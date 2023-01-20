@@ -29,7 +29,7 @@ Am expecting to see an appropriate "credentials have expired" message; see botto
 
 
 ===== Changes the script makes to `Local\ State`: =====
-* sets "expires_at\" to be `current date` + `00:00:00` (is this the same as `orders->expires_at to be yesterdays date` from the testing doc?  are they in different formats?)
+* sets "expires_at\" to be `current date` + `00:00:00` (is this the same as `orders->expires_at to be yesterdays date` from the testing doc?)
 * removes all `unblinded_creds` entries in the list which have a `valid_to` greater than today
 
 
