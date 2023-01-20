@@ -6,7 +6,7 @@
 1. launch Brave
 1. purchase and configure a `BraveVPN` connection via `account.bravesoftware.com`
 1. quit Brave (disconnect from `BraveVPN`, if connected)
-1. download `expire-tlv2-order.sh`
+1. download [expire-tlv2-order.sh](https://bravesoftware.slack.com/files/UTXG0GCAV/F04KR59TAKC/expire-tlv2-order.sh)
 1. edit its path to be `cd ~/Library/Application\ Support/BraveSoftware/Brave-Browser-Beta/` and save changes/exit
 1. `chmod 0777 expire-tlv2-order.sh` (to make it script-executable on macOS)
 1. `./expire-tlv2-order.sh`
