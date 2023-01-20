@@ -26,6 +26,7 @@
 
 Am expecting to see an appropriate "credentials have expired" message; see bottom note for more detail
 
+Should this be the `Edit payment method` dialog?  ([Figma design](https://www.figma.com/proto/qtMYwoj3JWJO5xzwLt6j2f/Desktop-VPN?node-id=268%3A15947&scaling=min-zoom&page-id=0%3A1))
 
 
 ===== Changes the script makes to `Local\ State`: =====
