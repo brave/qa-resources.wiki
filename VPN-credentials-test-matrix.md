@@ -21,6 +21,11 @@ subscription status, VPN state | condition  | user action | on `VPN` button (cli
 *canceled*, connected        | | advance to day `31` | `Connected` dialog | .
 *canceled*, connected        | | advance to day `32` | `Connected` dialog | .
 *canceled*, connected        | | advance to day `33` | `Buy VPN` card | past grace period
+*canceled*, disconnected        | current/purchase date| `Renew plan` | `Connected` dialog | .
+*canceled*, disconnected        | | advance to day `30` | `Connected` dialog | .
+*canceled*, disconnected        | | advance to day `31` | `Connected` dialog | .
+*canceled*, disconnected        | | advance to day `32` | `Connected` dialog | .
+*canceled*, disconnected        | | advance to day `33` | `Buy VPN` card | past grace period
 *payment expired*, connected | | | | `Buy VPN` card or `Edit your payment` card?
 *payment expired*, disconnected | | | | `Buy VPN` card or `Edit your payment` card?
 
