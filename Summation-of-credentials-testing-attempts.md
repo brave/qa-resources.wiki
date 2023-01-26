@@ -10,7 +10,7 @@ End-to-end testing (as much as possible) of purchasing, configuring, and using `
 
 
 
-Full steps are in each respective attempt's __refs__ section
+Full steps for each, below, are linked to in their __refs__ section
 
 #### Attempt 1: system-clock manipulation
 <details>
