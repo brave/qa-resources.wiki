@@ -1,6 +1,6 @@
 ### How to setup CarPlay Simulator on MacOS
 
-Step 1. Go to https://developer.apple.com/download/all/?q=Additional%20Tools%20for%20Xcode%2013.4 and download Additional Tools for Xcode 13.4 and install those to your machine
+Step 1. Go to `https://developer.apple.com/download/all/?q=Additional%20Tools%20for%20Xcode%2013.4` and download Additional Tools for Xcode 13.4 and install those to your machine
 <img width="600" alt="Download" src="https://user-images.githubusercontent.com/17885425/230427836-bf144a77-e5cf-4346-bede-47a53298be9c.png">
 
 
