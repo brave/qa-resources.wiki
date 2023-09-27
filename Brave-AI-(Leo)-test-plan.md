@@ -50,7 +50,9 @@
 ## Standard features:
 * has rate limiting
 * single LLM llama engine
-
+* Premium-upsell entrypoints
+   * URL bar
+   * rate-limit hit condition
 
 ## Premium features:
 * higher rate limiting
