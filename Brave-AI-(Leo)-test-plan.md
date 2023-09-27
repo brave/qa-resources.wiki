@@ -19,6 +19,7 @@
 1. responds appropriately to specific question types:
    * initial answers
    * follow-up responses
+1. per-tab conversation context (not shared)
 1. `Erase conversation history`
 1. `Disconnect`/`Start new conversation`
 1. feedback form
