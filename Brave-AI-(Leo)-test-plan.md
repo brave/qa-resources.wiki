@@ -16,6 +16,7 @@
    * retains tab selection
    * retains content
    * retains viewport/scroll position
+1. onboarding/opt-in process
 1. responds appropriately to specific question types:
    * initial answers
    * follow-up responses
