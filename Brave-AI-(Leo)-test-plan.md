@@ -39,7 +39,7 @@
 1. stability
    * Brave should not hang or crash when using Leo (or when it's enabled, but not "active")
 1. P3A?
-1. make sure privacy 
+1. make sure privacy is well-explained
 1. license in `brave://credits/`
 1. do a branding sweep/ask for Design review
 1. all `QA/Yes` issues with the relevant milestone
@@ -53,7 +53,7 @@
 
 
 ## Premium features:
-* NO rate limiting
+* higher rate limiting
 * LLM engine choice (open-source llama or Claude, from Anthropic)
 * feedback form
    * upsell to Premium
