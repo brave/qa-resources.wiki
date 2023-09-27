@@ -30,6 +30,9 @@
 1. accessibility
    * tooltips/titletips
    * keyboard navigation
+     * `spacebar`
+     * `tab`
+     * `return/enter`
 1. usability
 1. stability
 1. P3A?
