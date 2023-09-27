@@ -24,6 +24,7 @@
 1. `Erase conversation history`
 1. `Disconnect`/`Start new conversation`
 1. feedback form
+   * ping team to ensure data was sent
 1. various Premium-upsell dialogs (be sure to list/check all instances)
 1. general performance ("feels snappy")
    * user-text input
