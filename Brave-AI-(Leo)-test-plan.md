@@ -8,17 +8,17 @@
 
 ## In-scope:
 1. `brave://settings/leo-assistant`
-  * default prefs
-  * custom prefs
+   * default prefs
+   * custom prefs
 1. `Dark` and `Light` mode support
 1. sidebar integration
-  * (input) focus
-  * retains tab selection
-  * retains content
-  * retains viewport/scroll position
+   * (input) focus
+   * retains tab selection
+   * retains content
+   * retains viewport/scroll position
 1. responds appropriately to specific question types:
-  * initial answers
-  * follow-up responses
+   * initial answers
+   * follow-up responses
 1. `Erase conversation history`
 1. `Disconnect`/`Start new conversation`
 1. feedback form
@@ -28,8 +28,8 @@
    * response chunking
    * tab switching
 1. accessibility
-  * tooltips/titletips
-  * keyboard navigation
+   * tooltips/titletips
+   * keyboard navigation
 1. usability
 1. stability
 1. P3A?
