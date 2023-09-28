@@ -20,6 +20,7 @@
 1. responds appropriately to specific question types:
    * initial answers
    * follow-up responses
+      * no so-called "hallucinations"
 1. error conditions
    * rate-limited
    * network disconnected
