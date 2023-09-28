@@ -43,7 +43,7 @@
      * `return/enter`
 1. usability
 1. stability
-   * Brave should not hang or crash when using Leo (or when it's enabled, but not "active")
+   * Brave should not hang or crash when using Leo (or when it's enabled, post opt-in flow, but not "active")
 1. P3A?
 1. make sure privacy is well-explained
 1. license in `brave://credits/`
