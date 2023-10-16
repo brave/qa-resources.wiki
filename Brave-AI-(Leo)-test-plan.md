@@ -6,6 +6,8 @@
 1. quality of page-content summarizations
 1. performance (specific metrics)
 
+## MVP Lists: https://github.com/orgs/brave/projects/67/views/2?filterQuery=MVP
+
 ## Sidebar integration
 
    * expand/collapse via `Brave Leo` button
