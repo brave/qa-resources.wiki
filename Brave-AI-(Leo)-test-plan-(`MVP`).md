@@ -1,4 +1,4 @@
-# Brave Leo AI Chat test plan
+# Brave Leo AI Chat test plan (`MVP`)
 
 ## Out-of-scope:
 1. quality of suggested questions (the ones following `Summarize this page`)
