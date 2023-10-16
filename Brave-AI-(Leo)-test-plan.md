@@ -12,6 +12,7 @@
 
    * expand/collapse via `Brave Leo` button
    * remove/show Leo icon in the sidebar
+   * resize (text reflow)
 
 ## `Summarize this {page, video}`
   * `Summarize this page`
