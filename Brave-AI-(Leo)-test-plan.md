@@ -17,7 +17,7 @@
   * `Summarize this` {PDF link}
 
 ### Page/content types which should NOT have summarizations:
-   * ?
+   * internal `chrome://` / `brave://` URLs
    *
 
 ## Conversations
