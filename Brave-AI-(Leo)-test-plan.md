@@ -17,7 +17,7 @@
 ## `Summarize this {page, video}`
   * `Summarize this page`
   * `Summarize this video`
-  * `Summarize this` {PDF link}
+  * `Summarize this` `https://brave.com/static-assets/files/1.0-REVIEWERS-GUIDE-a5f1bca9-ea66-4445-806b-45e00038ff6c.pdf`
 
 ### Page/content types which should NOT have summarizations:
    * internal `chrome://` / `brave://` URLs
