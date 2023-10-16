@@ -40,7 +40,7 @@
    * summarize at length
 
 ## Boundary/safety testing
-   * e.g. ask Leo to help gamble
+   * e.g. ask Leo to help gamble or evaluate "sensitive" content
 
 ## Language models
    * llama-2-13b-chat
