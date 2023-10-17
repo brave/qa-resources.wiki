@@ -10,6 +10,8 @@
 
 https://github.com/orgs/brave/projects/67/views/2?filterQuery=MVP
 
+## QA will verify all `QA/Yes` issues within their respective milestone(s).
+
 ## Shared Steps: <--- start here
 1. install `1.60.x` (or `1.61.x`)
 2. launch Brave
