@@ -70,6 +70,7 @@ https://github.com/orgs/brave/projects/67/views/2?filterQuery=MVP
 
 ## Accessibility
    * tooltips
+   * titletips 
    * Keyboard navigation
      * `tab` to focus
      * `spacebar` to select
