@@ -6,7 +6,9 @@
 1. quality of page-content summarizations
 1. performance (specific metrics)
 
-## MVP Lists: https://github.com/orgs/brave/projects/67/views/2?filterQuery=MVP
+## MVP Issue Lists:
+
+https://github.com/orgs/brave/projects/67/views/2?filterQuery=MVP
 
 ## Shared Steps: <--- start here
 1. install `1.60.x` (or `1.61.x`)
