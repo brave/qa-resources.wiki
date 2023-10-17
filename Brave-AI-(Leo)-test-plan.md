@@ -56,8 +56,8 @@ https://github.com/orgs/brave/projects/67/views/2?filterQuery=MVP
 
 ## Language models
    * llama-2-13b-chat
-   * llama-2-70b-chat
-   * claude-instant-v1
+   * llama-2-70b-chat (`Premium`)
+   * claude-instant-v1 (`Premium`)
 
 ## Error states
    * network-disconnected (Wi-Fi/ethernet)
@@ -85,3 +85,4 @@ https://github.com/orgs/brave/projects/67/views/2?filterQuery=MVP
    * `Buy now`
    * `Edit payment` (handled by Stripe)
    * `Cancel plan`
+   * `Renew plan`
