@@ -8,6 +8,14 @@
 
 ## MVP Lists: https://github.com/orgs/brave/projects/67/views/2?filterQuery=MVP
 
+## Shared Steps: <--- start here
+1. install `1.60.x` (or `1.61.x`)
+2. launch Brave
+3. relaunch from the commandline using `--env-leo=staging --env-ai-chat.bsg=dev --env-ai-chat-premium.bsg=dev` (this will also pick up the `Brave AI Chat` Griffin seed)
+4. click on `Brave Leo` in the sidebar -or-
+5. type a search query/question for `Leo` into the URL bar and use the `search terms - Ask Leo` dropdown option
+
+
 ## Sidebar integration
 
    * expand/collapse via `Brave Leo` button
