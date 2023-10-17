@@ -38,8 +38,7 @@
 
 ## Contexts
    * `Summarize this page`
-   *
-   * follow-up questions
+   * there should be a minimum of three (3) `Suggested follow-ups` questions
    * negative cases/missing contexts
 
 ## General chatbot/commands
