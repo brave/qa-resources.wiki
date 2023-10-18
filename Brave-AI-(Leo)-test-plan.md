@@ -61,7 +61,7 @@ https://github.com/orgs/brave/projects/67/views/2?filterQuery=MVP
    * llama-2-70b-chat (`Premium`)
    * claude-instant-v1 (`Premium`)
 
-## Error states
+## Error states - tested in https://github.com/brave/brave-browser/issues/31391 ✅ 
    * network-disconnected (Wi-Fi/ethernet)
    * server/endpoint unreachable (127.0.0.1 hostname)
 
