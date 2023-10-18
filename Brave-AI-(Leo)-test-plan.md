@@ -34,7 +34,6 @@ https://github.com/orgs/brave/projects/67/views/2?filterQuery=MVP
 
 ### Page/content types which should NOT have summarizations:
    * internal `chrome://` / `brave://` URLs
-   *
 
 ## Conversations
    * Erase conversation history
@@ -62,6 +61,7 @@ https://github.com/orgs/brave/projects/67/views/2?filterQuery=MVP
    * llama-2-70b-chat (`Premium`)
    * claude-instant-v1 (`Premium`)
 
+
 ## Error states - tested in https://github.com/brave/brave-browser/issues/31391 ✅ 
    * network-disconnected (Wi-Fi/ethernet)
    * server/endpoint unreachable (127.0.0.1 hostname)
@@ -72,8 +72,8 @@ https://github.com/orgs/brave/projects/67/views/2?filterQuery=MVP
 
 
 ## Accessibility
-   * tooltips
-   * titletips 
+   * tooltips (for controls)
+   * titletips (for cropped text)
    * Keyboard navigation
      * `tab` to focus
      * `spacebar` to select
