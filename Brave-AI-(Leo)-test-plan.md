@@ -61,6 +61,11 @@ https://github.com/orgs/brave/projects/67/views/2?filterQuery=MVP
    * llama-2-70b-chat (`Premium`)
    * claude-instant-v1 (`Premium`)
 
+## (large-language) Model-switching
+   * confirm model name & attribution
+   * confirm self-introduction/prompt
+   * confirm `Summarize this page`
+   * confirm 3 or more additional `Suggested follow-ups` questions
 
 ## Error states - tested in https://github.com/brave/brave-browser/issues/31391 ✅ 
    * network-disconnected (Wi-Fi/ethernet)
