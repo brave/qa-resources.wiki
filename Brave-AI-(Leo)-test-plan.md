@@ -34,6 +34,7 @@ https://github.com/orgs/brave/projects/67/views/2?filterQuery=MVP
 
 ### Page/content types which should _NOT_ have summarizations:
    * internal `chrome://` / `brave://` URLs
+   * `PDF` rendered inline: `https://brave.com/static-assets/files/1.0-REVIEWERS-GUIDE-a5f1bca9-ea66-4445-806b-45e00038ff6c.pdf`
    * `https://account.bravesoftware.com` and other basic-auth challenged URLs
 
 ## Conversations
