@@ -32,8 +32,9 @@ https://github.com/orgs/brave/projects/67/views/2?filterQuery=MVP
   * `Summarize this video`
   * `Summarize this` `https://brave.com/static-assets/files/1.0-REVIEWERS-GUIDE-a5f1bca9-ea66-4445-806b-45e00038ff6c.pdf`
 
-### Page/content types which should NOT have summarizations:
+### Page/content types which should _NOT_ have summarizations:
    * internal `chrome://` / `brave://` URLs
+   * `https://account.bravesoftware.com` and other basic-auth challenged URLs
 
 ## Conversations
    * Erase conversation history
