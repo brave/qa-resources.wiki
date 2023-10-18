@@ -1,6 +1,6 @@
 # Brave Leo AI Chat test plan (`MVP`)
 
-## Out-of-scope:
+## Out-of-scope (for this round):
 1. quality of suggested questions (the ones following `Summarize this page`)
 1. quality of responses
 1. quality of page-content summarizations
@@ -11,6 +11,7 @@
 https://github.com/orgs/brave/projects/67/views/2?filterQuery=MVP
 
 ## QA will verify all `QA/Yes` issues within their respective milestone(s).
+
 
 ## Shared Steps: <--- start here
 1. install `1.60.x` (or `1.61.x`)
