@@ -77,6 +77,7 @@ https://github.com/orgs/brave/projects/67/views/2?filterQuery=MVP
 ## Rate-limiting
    * `Retry`
    * `Premium` upsell
+     * `Go Premium` button opens `https://account.brave.com/?intent=checkout&product=leo` in a new window
 
 
 ## Accessibility
