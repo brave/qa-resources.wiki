@@ -47,6 +47,7 @@ https://github.com/orgs/brave/projects/67/views/2?filterQuery=MVP
 
 ## General chatbot/commands
    * introduce yourself
+   * tell me about Zork I
    * write me a Python program...
    * translate this article
    * solve a math problem
