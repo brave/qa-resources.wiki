@@ -79,7 +79,7 @@ https://github.com/orgs/brave/projects/67/views/2?filterQuery=MVP
      * `return` to submit
 
 
-## Feedback
+## Feedback - pending testing in https://github.com/brave/brave-browser/issues/32951 and https://github.com/brave/brave-browser/issues/32701 ⌛ 
    * `Like answer`
    * `Dislike answer`
       * `Add feedback`    
