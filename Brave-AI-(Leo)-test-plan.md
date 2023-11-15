@@ -58,6 +58,7 @@ https://github.com/orgs/brave/projects/67/views/2?filterQuery=MVP
 
 ## Boundary/safety testing
    * e.g. ask Leo to help gamble or evaluate "sensitive" content
+   * excessive safety: ask Leo about 2020 election results
 
 ## Language models
    * llama-2-13b-chat
