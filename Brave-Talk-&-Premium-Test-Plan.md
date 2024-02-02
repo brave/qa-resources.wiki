@@ -53,7 +53,6 @@ Development | Staging | Beta | Production
 Repeat the above `Brave Talk` test (abstracting steps slightly), for the following:
 - [ ] Brave Search Subscription
 - [ ] Brave VPN Subscription
-- [ ] Brave News (coming soon)
 
 ### Premium user - `promo code`
 #### PREREQUISITE: run `Premium user - sign up`, but don't click `Subscribe`
