@@ -12,32 +12,7 @@ Development | Staging | Beta | Production
 
 
 ### Premium user - `sign up`
-`Brave Talk:`
-- [ ] New profile, launch Brave.
-- [ ] Load `talk.brave.com`.
-- [ ] Click on the `Start free trial` button.
-- [ ] Enter a new test/throwaway email address, e.g. [`brave@mailinator.com`](`brave@mailinator.com`)
-- [ ] Click on the `Get login link` button.
-- [ ] Check for a confirmation email (for e.g. but use your own: `brave@mailinator.com`, can be used with `https://www.mailinator.com/v4/public/inboxes.jsp?to=brave`) and click either the embedded `Confirm your access` button or the link.
-- [ ] Confirm the tab opens on `https://account.brave.com/account`.
-- [ ] Confirm `Account` heading.
-- [ ] Confirm `Email address` subheading.
-- [ ] Confirm your email address is listed, in a read-only textfield.
-- [ ] Confirm `Your plan subscriptions` heading.
-- [ ] Confirm `Brave Talk Premium` plan for current $/month price.
-- [ ] Confirm `Edit payment` link.
-- [ ] Confirm `Cancel` link.
-- [ ] Click the `Complete payment` button.
-- [ ] Confirm you are taken to a Stripe checkout page, similar to `https://checkout.stripe.com/pay/cs_test_b....`
-- [ ] Confirm there is a `<- Brave Software` nav link which returns you to `https://account.brave.software/plans/?intent=checkout&order_id=8....`
-- [ ] Fill out valid test data for all fields, using `https://stripe.com/docs/testing#cards`.
-- [ ] Ensure the email address used here matches the one on the account page.
-- [ ] Click `Subscribe`.
-- [ ] Confirm, after some processing time, it automatically redirects and loads `https://talk.brave.com`.
 
-Repeat the above `Brave Talk` test (abstracting steps slightly), for the following:
-- [ ] Brave Search Subscription
-- [ ] Brave VPN Subscription
 
 ### Premium user - `promo code`
 #### PREREQUISITE: run `Premium user - sign up`, but don't click `Subscribe`
