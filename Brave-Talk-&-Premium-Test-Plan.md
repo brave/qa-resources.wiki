@@ -9,22 +9,7 @@ Development | Staging | Beta | Production
 
 * note the test plan references `talk.brave.com` (production) for brevity; for `staging` and `development`, substitute the respective FQDN from above
 
-### Non Brave-Browser Roadblocks
-- [ ] Verify loading `talk.brave.com` with each of the below browsers shows the orange `Download Brave` button; clicking on it loads `https://brave.com/download/bravetalk`, finally redirecting to `https://brave.com/?ref=LVT920`:
- - [ ] Chrome [desktop, mobile]
- - [ ] Safari [desktop, mobile]
- - [ ] Firefox [desktop]
- - [ ] Verify the `Download Brave` button on `https://brave.com/?ref=LVT920` (from above) links to `https://laptop-updates.brave.com/download/LVT920`.
 
-### Minimum iOS-Version `(12.5+`) Roadblocks
-- [ ] Verify using unsupported iOS versions (< = `ios 12.4`) gives the `Brave Talk requires that your device is running the latest version of iOS.  Please upgrade.  Yes, this is an inconvenience and we do apologize!` message.
-
-### New Brave user (no account), Ads _disabled_ - `start free call (up to 4 people)`
-- [ ] New profile, launch Brave.
-- [ ] Load `talk.brave.com`.
-- [ ] Click `Start free call (up to 4 people)`.
-- [ ] Confirm the page automatically refreshes and gives you the `Creating the meeting room...` interstitial.
-- [ ] Confirm you are now on a talk URL such as `talk.brave.com/osq24izezq1m0pvXg6K60-mJ7j22S3siQHXtgN-2oU8`, and are prompted for microphone/video-camera permissions.
 
 ### Premium user - `sign up`
 `Brave Talk:`
@@ -197,3 +182,20 @@ Repeat the above `Brave Talk` test (abstracting steps slightly), for the followi
 - [ ] Using Brave, load `talk.brave.com` in `Light` mode, under `Brave colors`
 in `brave://settings`.  Confirm the site's dialog boxes are light-themed.
 - [ ] Using Brave, load `talk.brave.com` in `Dark` mode, under `Brave colors` in `brave://settings`.  Confirm the site's dialog boxes are dark-themed.
+
+### Non Brave-Browser Roadblocks
+- [ ] Verify loading `talk.brave.com` with each of the below browsers shows the orange `Download Brave` button; clicking on it loads `https://brave.com/download/bravetalk`, finally redirecting to `https://brave.com/?ref=LVT920`:
+ - [ ] Chrome [desktop, mobile]
+ - [ ] Safari [desktop, mobile]
+ - [ ] Firefox [desktop]
+ - [ ] Verify the `Download Brave` button on `https://brave.com/?ref=LVT920` (from above) links to `https://laptop-updates.brave.com/download/LVT920`.
+
+### Minimum iOS-Version `(12.5+`) Roadblocks
+- [ ] Verify using unsupported iOS versions (< = `ios 12.4`) gives the `Brave Talk requires that your device is running the latest version of iOS.  Please upgrade.  Yes, this is an inconvenience and we do apologize!` message.
+
+### New Brave user (no account), Ads _disabled_ - `start free call (up to 4 people)`
+- [ ] New profile, launch Brave.
+- [ ] Load `talk.brave.com`.
+- [ ] Click `Start free call (up to 4 people)`.
+- [ ] Confirm the page automatically refreshes and gives you the `Creating the meeting room...` interstitial.
+- [ ] Confirm you are now on a talk URL such as `talk.brave.com/osq24izezq1m0pvXg6K60-mJ7j22S3siQHXtgN-2oU8`, and are prompted for microphone/video-camera permissions.
