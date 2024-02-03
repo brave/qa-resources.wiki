@@ -2,7 +2,7 @@
 
 Development | Staging | Beta | Production
 ------------|------------|------|-----------
-`account.bravesoftware.com` | `account.brave.software`| `N/A` | `account.brave.com` | `N/A` |
+`account.bravesoftware.com` | `account.brave.software`| `account.bravesoftware.com/beta` | `account.brave.com` | `N/A` |
 `Leo` | `TBD` | `N/A` | `.`
 `TBD` | `TBD` | `N/A` | `subscriptions.bsg.brave.com`
 `talk.brave.software` | `talk.bravesoftware.com` | `talk-beta.brave.com` | `talk.brave.com`
