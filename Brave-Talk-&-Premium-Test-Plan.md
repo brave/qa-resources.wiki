@@ -13,6 +13,20 @@ Development | Staging | Beta | Production
 
 ### Premium user - `sign up`
 
+- [ ] install Brave
+- [ ] launch Brave
+- [ ] load `account.bravesoftware.com/beta`
+- [ ] enter basic-auth username/password
+- [ ] click `OK`
+- [ ] enter a unique email address
+- [ ] click on `Get login link`
+- [ ] in the resulting email, click on the `Log in to Brave` link (temporarily add `/beta` in the appropriate place)
+- [ ] when landing on /account, click on `Browse plans`
+- [ ] click on `Buy now` for `Leo Premium`
+complete `Stripe` checkout using test cc credentials
+- [ ] confirm `Leo` under `Your plan subscriptions` (with `credentials loaded` messaging)
+
+
 
 ### Premium user - `promo code`
 #### PREREQUISITE: run `Premium user - sign up`, but don't click `Subscribe`
