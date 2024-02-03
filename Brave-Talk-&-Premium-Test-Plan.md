@@ -2,10 +2,11 @@
 
 Development | Staging | Beta | Production
 ------------|------------|------|-----------
-`talk.brave.software` | `talk.bravesoftware.com` | `talk-beta.brave.com` | `talk.brave.com`
 `account.bravesoftware.com` | `account.brave.software`| `N/A` | `account.brave.com` | `N/A` |
+`Leo` | `TBD` | `N/A` | `.`
 `TBD` | `TBD` | `N/A` | `subscriptions.bsg.brave.com`
-`TBD` | `meet.jit.si` | `beta.meet.jit.si` | `8x8.vc`
+`talk.brave.software` | `talk.bravesoftware.com` | `talk-beta.brave.com` | `talk.brave.com`
+
 
 * note the test plan references `talk.brave.com` (production) for brevity; for `staging` and `development`, substitute the respective FQDN from above
 
