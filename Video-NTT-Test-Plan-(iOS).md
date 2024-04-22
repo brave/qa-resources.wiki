@@ -1,5 +1,6 @@
 ## Feature: Add Video NTT (NTP SI) for Japan region.
 
+* Release: 1.66.x (iOS) 
 * Specs: https://docs.google.com/document/d/171X4IOksd1VrZRRrrLXEPRDmPb90rn9qZ0VH2yspSsA/edit
 * Epic: https://github.com/brave/brave-browser/issues/36435
 
@@ -7,6 +8,21 @@
 * iOS only
 * Japan region
 * Portrait
+
+## Onboarding: 
+* Staging:
+ 
+   1. Fresh install
+   2. Turn off WiFi and mobile network
+   3. Launch browser
+   4. Toggle Use `Staging CRX components` in Settings -> BraveCore Switches
+   5. Close the browser
+   6. Turn on WiFi or mobile network
+   7. Launch Brave browser
+   7. Staging components are downloaded and applied in a minute after start
+
+* Production: 
+   * Brave NTT Server
 
 ## Test Cases:
 
