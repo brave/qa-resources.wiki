@@ -19,7 +19,8 @@
    7. Staging components are downloaded and applied in a minute after start
 
 * Production: 
-   * Brave NTT Server
+   * Fresh install
+   * Open NTP 
 
 ## Test Cases:
 
