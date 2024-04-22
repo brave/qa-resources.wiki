@@ -25,7 +25,7 @@
 - Long form video is less than 45 seconds in length.
 - Timing should be adjustable via Griffin like image NTT.
 - Stop keyframe (KF) logic
-   - Test it pauses at specific keyframe that is predefined in filename: <video name>-KF<frame number>.mp4
+   - Test it pauses at specific keyframe that is predefined in filename: `<video name>-KF<frame number>.mp4`
    - When KF is missing, autoplay whole short form video and only 6 seconds for long form.
    - Test if KF is past 6 seconds or end of file, behavior should be the same as above. 
 - Video NTT on iPad / Multi-window.
