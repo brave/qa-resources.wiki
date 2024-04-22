@@ -7,7 +7,7 @@
 * Region: Japan (JP)
 
 ## Onboarding: 
-* Staging:
+* Staging (POC testing):
  
    1. Fresh install
    2. Turn off WiFi and mobile network
