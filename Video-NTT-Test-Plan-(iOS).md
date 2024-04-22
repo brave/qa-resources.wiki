@@ -5,6 +5,8 @@
 
 ## Scope: 
 * iOS only
+* Japan region
+* Portrait
 
 ## Test Cases:
 
