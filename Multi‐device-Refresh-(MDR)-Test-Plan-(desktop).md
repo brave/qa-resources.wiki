@@ -70,7 +70,7 @@ Product shows as `Canceled` in `brave://skus-internals`, with an appropriate `ex
 
 ---
 
-### Renewal
+## Renewal
 
 ### Steps:
 * purchase VPN
