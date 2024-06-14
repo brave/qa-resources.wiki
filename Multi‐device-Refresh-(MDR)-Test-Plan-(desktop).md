@@ -1,7 +1,13 @@
 # Multi-device Refresh (MDR) Test Plan (desktop)
 
-## Spec: https://docs.google.com/document/d/13HZ5ir0bCI1c83EfrrZ_aEJqt9v9_EVUJuIggHCqntI/edit?tab=t.0#heading=h.u1umkweurnde
-## Roadmap: https://github.com/brave/roadmap/issues/1243
+## Spec:
+https://docs.google.com/document/d/13HZ5ir0bCI1c83EfrrZ_aEJqt9v9_EVUJuIggHCqntI/edit?tab=t.0#heading=h.u1umkweurnde
+## Roadmap:
+https://github.com/brave/roadmap/issues/1243
+
+## Setup:
+Latest available `beta` build on `Windows 10-x64`/`Windows 11-x64` and `macOS-x64`
+
 
 ## Purchases
 
