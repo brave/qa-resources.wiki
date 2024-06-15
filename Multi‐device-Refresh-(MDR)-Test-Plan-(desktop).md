@@ -10,8 +10,8 @@ https://github.com/brave/roadmap/issues/1243
 </details>
 
 ## Setup:
-Latest available `beta` build on `Windows 10-x64`/`Windows 11-x64` and `macOS-x64`
-
+* Latest available `beta` build on `Windows 10-x64`/`Windows 11-x64` and `macOS-x64`
+* Testing will be completed against `account.bravesoftware.com` (staging)
 
 ## Purchases
 <details>
