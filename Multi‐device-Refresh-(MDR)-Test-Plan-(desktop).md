@@ -1,6 +1,7 @@
 # Multi-device Refresh (MDR) Test Plan (desktop)
 ## Docs:
 <details>
+
 ### Spec:
 https://docs.google.com/document/d/13HZ5ir0bCI1c83EfrrZ_aEJqt9v9_EVUJuIggHCqntI/edit?tab=t.0#heading=h.u1umkweurnde
 ### Roadmap:
