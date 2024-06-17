@@ -34,6 +34,7 @@ https://github.com/brave/roadmap/issues/1243
 10. complete Stripe checkout
 11. confirm `You have active credentials loaded!` green banner and messaging
 
+### Expected Results:
 
 
 </details>
@@ -57,7 +58,7 @@ https://github.com/brave/roadmap/issues/1243
 13. click on `Start free trial` on the `Leo Premium` section
 14. complete Stripe checkout
 
-## Expected Results:
+### Expected Results:
 
 
 
@@ -79,7 +80,7 @@ https://github.com/brave/roadmap/issues/1243
 10. confirm `Brave Talk Premium` page, with `Start Premium call` button
 
 
-## Expected Results:
+### Expected Results:
 
 
 </details>
@@ -99,7 +100,7 @@ https://github.com/brave/roadmap/issues/1243
 8. complete Stripe checkout
 9. open `brave://skus-internals`
 
-## Expected Results:
+### Expected Results:
 
 Product shows as `Paid` in `brave://skus-internals`, with an appropriate `expires_at` value 1 month from the original `created_at` date
 
@@ -124,6 +125,11 @@ Product shows as `Paid` in `brave://skus-internals`, with an appropriate `expire
 12. click on `Plans`
 13. click on `Start free trial` on the `Leo Premium` section
 14. complete Stripe checkout
+
+
+### Expected Results:
+
+
 
 * purchase (a) specific combination(s) of the above
 
@@ -242,7 +248,7 @@ Product shows as `Paid` in `brave://skus-internals`, with an appropriate `expire
 16. click on `Renew plan`
 
 
-## Expected Results:
+### Expected Results:
 
 Product shows as `ActiveCredentials` in `brave://skus-internals` with a valid, extended `expires_at` value
 
