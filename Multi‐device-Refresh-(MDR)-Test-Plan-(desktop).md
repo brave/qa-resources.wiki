@@ -59,6 +59,22 @@ Tests:
 </details>
 
 * purchase Brave Search Premium
+<details>
+
+### Steps:
+1. install [appropriate Brave version]
+2. load `account.bravesoftware.com`
+3. enter basic auth username/password
+4. enter @mailinator.com test address
+5. click `Get login link`
+6. click on the `Log in to Brave` link in the resulting email
+7. click on `Browse plans`
+8. click on `Buy now` button for the `Brave Search Premium` product
+8. complete Stripe checkout
+
+</details>
+
+
 * purchase all at once
 * purchase (a) specific combination(s) of the above
 
