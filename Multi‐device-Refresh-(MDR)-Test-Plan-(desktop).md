@@ -107,7 +107,7 @@ Product shows as `Paid` in `brave://skus-internals`, with an appropriate `expire
 </details>
 
 
-### purchase all at once
+### purchase all Premium products
 <details>
 
 1. install [appropriate Brave version]
@@ -133,6 +133,7 @@ Product shows as `Paid` in `brave://skus-internals`, with an appropriate `expire
 
 ### Expected Results:
 
+Each purchased product shows as `ActiveCredentials` in `brave://skus-internals` with a valid, extended `expires_at` value; should be 1 month past the initial `expires_at`
 
 
 ### purchase (a) specific combination(s) of the above
