@@ -10,8 +10,8 @@ https://github.com/brave/roadmap/issues/1243
 </details>
 
 ## Setup:
-* Most testing will be against the latest available `beta` build on `Windows 10-x64`/`Windows 11-x64` and `macOS-x64`
-* We'll also test v1.61.x, as this doesn't have multi-device refresh support, but needs too work nonetheless over the old API
+* _Most_ testing will be against the latest available `beta` build on `Windows 10-x64`/`Windows 11-x64` and `macOS-x64`
+* We'll also test v1.61.x, as this doesn't have multi-device refresh support, but needs to work nonetheless over the old API
 * Testing will be completed against `account.bravesoftware.com` (staging)
 
 ## Purchases
@@ -19,6 +19,10 @@ https://github.com/brave/roadmap/issues/1243
 
 Tests:
 * purchase Leo
+<details>
+
+</details>
+
 * purchase VPN + Leo
 * purchase Talk Premium
 * purchase Brave Search
@@ -45,7 +49,7 @@ The credentials on `device B` should be valid and mirror those of `device A` (sa
 
 ---
 
-## Max limit # of actively-linked/recovered devices
+## Max limit # of actively-linked/recovered devices {1.68.x, 1.61.x}
 <details>
 
 
@@ -63,7 +67,7 @@ Confirm visible, logical error message (`exceeded recovery limit for subscriptio
 
 ---
 
-## Auto-renew (within 5 days of exp.)
+## Auto-renew (within 5 days of exp.) {1.68.x, 1.61.x}
 <details>
 
 ### Steps:
