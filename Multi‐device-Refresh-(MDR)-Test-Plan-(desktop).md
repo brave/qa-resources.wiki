@@ -42,6 +42,22 @@ Tests:
 
 * purchase VPN + Leo
 * purchase Brave Talk Premium
+<details>
+
+### Steps:
+1. install [appropriate Brave version]
+2. load `account.bravesoftware.com`
+3. enter basic auth username/password
+4. enter @mailinator.com test address
+5. click `Get login link`
+6. click on the `Log in to Brave` link in the resulting email
+7. click on `Browse plans`
+8. click on `Start free trial` button for the `Brave Talk Premium` product
+8. complete Stripe checkout
+10. confirm `Brave Talk Premium` page, with `Start Premium call` button
+
+</details>
+
 * purchase Brave Search Premium
 * purchase all at once
 * purchase (a) specific combination(s) of the above
