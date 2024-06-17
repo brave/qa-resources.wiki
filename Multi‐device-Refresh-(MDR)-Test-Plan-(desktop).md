@@ -88,18 +88,28 @@ Confirm visible, logical error message (`exceeded recovery limit for subscriptio
 <details>
 
 ### Steps:
-* purchase VPN
-* be 6 days before `expires_at` for VPN in `brave://skus-internals`
-* quit Brave
-* time-travel to 2 days in the future (you are now 4 days until the original `expires_at` date)
-* relaunch Brave
-* wait a couple minutes
-* check `brave://skus-internals`
+1. install [appropriate Brave version]
+2. launch Brave using `--env-leo=staging --env-ai-chat.bsg=dev --env-ai-chat-premium.bsg=dev`
+3. load `account.bravesoftware.com`
+4. enter basic auth username/password
+5. enter @mailinator.com test address
+6. click `Get login link`
+7. click on the `Log in to Brave` link in the resulting email
+8. click on `Browse plans`
+9. click on `Start free trial` for `Brave VPN`
+10. complete Stripe checkout
+11. open `brave://skus-internals`
+12. confirm `created_at` and `expires_at` are 1 month apart
+13. quit Brave
+14. time-travel (advance system clock) to 4 days before `expires_at` for VPN in `brave://skus-internals`
+15. relaunch Brave
+16. wait a couple minutes
+17 check `brave://skus-internals`
 
 
 ### Expected Results:
 
-Product shows as `ActiveCredentials` in `brave://skus-internals` with a valid, extended `expires_at` value
+Product shows as `ActiveCredentials` in `brave://skus-internals` with a valid, extended `expires_at` value; should be 1 month past the initial `expires_at`
 
 </details>
 
