@@ -18,7 +18,7 @@ https://github.com/brave/roadmap/issues/1243
 <details>
 
 Tests:
-* purchase Leo
+* purchase Leo Premium
 
 <details>
 
@@ -40,8 +40,8 @@ Tests:
 </details>
 
 * purchase VPN + Leo
-* purchase Talk Premium
-* purchase Brave Search
+* purchase Brave Talk Premium
+* purchase Brave Search Premium
 * purchase all at once
 * purchase (a) specific combination(s) of the above
 
