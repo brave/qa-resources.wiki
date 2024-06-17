@@ -19,7 +19,23 @@ https://github.com/brave/roadmap/issues/1243
 
 Tests:
 * purchase Leo
+
 <details>
+
+### Steps:
+1. install [appropriate Brave version]
+2. launch Brave using `--env-leo=staging --env-ai-chat.bsg=dev --env-ai-chat-premium.bsg=dev`
+3. load `account.bravesoftware.com`
+4. enter basic auth username/password
+5. enter @mailinator.com test address
+6. click `Get login link`
+7. click on the `Log in to Brave` link in the resulting email
+8. click on `Browse plans`
+9. click on `Start free trial` button
+10. complete Stripe checkout
+11. confirm `You have active credentials loaded!` green banner and messaging
+
+
 
 </details>
 
