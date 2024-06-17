@@ -17,7 +17,7 @@ https://github.com/brave/roadmap/issues/1243
 
 ## Purchases
 
-* purchase Leo Premium
+### purchase `Leo Premium`
 
 <details>
 
@@ -39,7 +39,7 @@ https://github.com/brave/roadmap/issues/1243
 
 </details>
 
-* purchase VPN + Leo
+### purchase `VPN` + `Leo`
 <details>
 
 ### Steps:
@@ -64,7 +64,7 @@ https://github.com/brave/roadmap/issues/1243
 
 </details>
 
-* purchase Brave Talk Premium
+### purchase `Brave Talk Premium`
 <details>
 
 ### Steps:
@@ -85,7 +85,7 @@ https://github.com/brave/roadmap/issues/1243
 
 </details>
 
-* purchase Brave Search Premium
+### purchase `Brave Search Premium`
 <details>
 
 ### Steps:
@@ -108,7 +108,7 @@ Product shows as `Paid` in `brave://skus-internals`, with an appropriate `expire
 </details>
 
 
-* purchase all at once
+### purchase all at once
 <details>
 
 1. install [appropriate Brave version]
