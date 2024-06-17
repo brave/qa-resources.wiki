@@ -13,6 +13,7 @@ https://github.com/brave/roadmap/issues/1243
 * _Most_ testing will be against the latest available `beta` build on `Windows 10-x64`/`Windows 11-x64` and `macOS-x64`
 * We'll also test v1.61.x, as this doesn't have multi-device refresh support, but needs to work nonetheless over the old API
 * Testing will be completed against `account.bravesoftware.com` (staging)
+* For `Leo Premium` only, we'll need to run using `--env-leo=staging --env-ai-chat.bsg=dev --env-ai-chat-premium.bsg=dev`
 
 ## Purchases
 <details>
