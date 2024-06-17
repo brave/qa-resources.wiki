@@ -16,9 +16,7 @@ https://github.com/brave/roadmap/issues/1243
 * For `Leo Premium` only, we'll need to run using `--env-leo=staging --env-ai-chat.bsg=dev --env-ai-chat-premium.bsg=dev`
 
 ## Purchases
-<details>
 
-Tests:
 * purchase Leo Premium
 
 <details>
@@ -110,11 +108,27 @@ Product shows as `Paid` in `brave://skus-internals`, with an appropriate `expire
 
 
 * purchase all at once
+<details>
+
+1. install [appropriate Brave version]
+2. launch Brave using `--env-leo=staging --env-ai-chat.bsg=dev --env-ai-chat-premium.bsg=dev`
+3. load `account.bravesoftware.com`
+4. enter basic auth username/password
+5. enter @mailinator.com test address
+6. click `Get login link`
+7. click on the `Log in to Brave` link in the resulting email
+8. click on `Browse plans`
+9. click on `Start free trial` button on the `Brave VPN` section
+10. complete Stripe checkout
+11. confirm `You have active credentials loaded!` green banner and messaging
+12. click on `Plans`
+13. click on `Start free trial` on the `Leo Premium` section
+14. complete Stripe checkout
+
 * purchase (a) specific combination(s) of the above
 
 </details>
 
----
 
 ## `Refresh` (redeem) credentials
 <details>
@@ -130,7 +144,6 @@ The credentials on `device B` should be valid and mirror those of `device A` (sa
 
 </details>
 
----
 
 ## Max limit # of actively-linked/recovered devices {1.68.x, 1.61.x}
 <details>
@@ -148,7 +161,6 @@ Confirm visible, logical error message (`exceeded recovery limit for subscriptio
 
 </details>
 
----
 
 ## Auto-renew (within 5 days of exp.) {1.68.x, 1.61.x}
 <details>
