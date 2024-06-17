@@ -104,7 +104,7 @@ Confirm visible, logical error message (`exceeded recovery limit for subscriptio
 14. time-travel (advance system clock) to 4 days before `expires_at` for VPN in `brave://skus-internals`
 15. relaunch Brave
 16. wait a couple minutes
-17 check `brave://skus-internals`
+17. check `brave://skus-internals`
 
 
 ### Expected Results:
