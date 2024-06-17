@@ -135,12 +135,24 @@ Product shows as `ActiveCredentials` in `brave://skus-internals` with a valid, e
 <details>
 
 ### Steps:
-* purchase Leo
-* click cancel plan, cancel subscription
+1. install [appropriate Brave version]
+2. launch Brave using `--env-leo=staging --env-ai-chat.bsg=dev --env-ai-chat-premium.bsg=dev`
+3. load `account.bravesoftware.com`
+4. enter basic auth username/password
+5. enter @mailinator.com test address
+6. click `Get login link`
+7. click on the `Log in to Brave` link in the resulting email
+8. click on `Browse plans`
+9. click on `Start free trial` button
+10. complete Stripe checkout
+11. confirm `You have active credentials loaded!` green banner and messaging* cancel VPN
+12. click on `Cancel plan`
+13. click on `Cancel subscription`
+14. confirm `Your plan has been canceled.` message
 
 ### Expected Results:
 
-Product shows as `Canceled` in `brave://skus-internals`, with an appropriate `expires_at` value (still valid until then)
+Product shows as `Paid` in `brave://skus-internals`, with an appropriate `expires_at` value 1 month from the original `created_at` date
 
 </details>
 
@@ -151,9 +163,24 @@ Product shows as `Canceled` in `brave://skus-internals`, with an appropriate `ex
 
 
 ### Steps:
-* purchase VPN
-* cancel VPN
-* renew plan
+1. install [appropriate Brave version]
+2. launch Brave using `--env-leo=staging --env-ai-chat.bsg=dev --env-ai-chat-premium.bsg=dev`
+3. load `account.bravesoftware.com`
+4. enter basic auth username/password
+5. enter @mailinator.com test address
+6. click `Get login link`
+7. click on the `Log in to Brave` link in the resulting email
+8. click on `Browse plans`
+9. click on `Start free trial` button
+10. complete Stripe checkout
+11. confirm `You have active credentials loaded!` green banner and messaging* cancel VPN
+12. click on `Cancel plan`
+13. click on `Cancel subscription`
+14. confirm `Your plan has been canceled.` message
+15. click on `Return to account`
+16. confirm `Your subscription has been canceled.  Access until {1 month from now}.
+16. click on `Renew plan`
+
 
 ## Expected Results:
 
