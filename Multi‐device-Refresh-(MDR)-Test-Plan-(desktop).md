@@ -100,9 +100,10 @@ Tests:
 8. click on `Buy now` button for the `Brave Search Premium` product
 8. complete Stripe checkout
 9. open `brave://skus-internals`
-10. confirm `expires_at` is 1 month
 
 ## Expected Results:
+
+Product shows as `Paid` in `brave://skus-internals`, with an appropriate `expires_at` value 1 month from the original `created_at` date
 
 
 </details>
