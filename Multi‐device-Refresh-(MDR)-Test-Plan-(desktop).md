@@ -144,13 +144,27 @@ Product shows as `Paid` in `brave://skus-internals`, with an appropriate `expire
 <details>
 
 ### Steps:
-* purchase Leo on `device A`
-* on `device B`, log in to `account.bravesoftware.com` with the same email address
-* click `Refresh Leo` on `device B`
+1. install [appropriate Brave version]
+2. launch Brave on `device A`
+3. load `account.bravesoftware.com`
+4. enter basic auth username/password
+5. enter @mailinator.com test address
+6. click `Get login link`
+7. click on the `Log in to Brave` link in the resulting email
+8. click on `Browse plans`
+9. click on `Start free trial` for `Brave VPN`
+10. complete Stripe checkout
+11. confirm working `Brave VPN`
+12. quit Brave
+13. switch to a new device, `device B`
+14. launch Brave
+15. log in to `account.bravesoftware.com` using the same @mailinator.com address you used for `device A`
+16. click on `Refresh Leo`
+
 
 ### Expected Results:
 
-The credentials on `device B` should be valid and mirror those of `device A` (same `expires_at`)
+The credentials on `device B` should be valid (`ActiveCredentials`) and mirror those of `device A` (same `expires_at`)
 
 </details>
 
