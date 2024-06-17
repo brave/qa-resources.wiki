@@ -98,7 +98,6 @@ https://github.com/brave/roadmap/issues/1243
 7. click on `Browse plans`
 8. click on `Buy now` button for the `Brave Search Premium` product
 8. complete Stripe checkout
-9. open `brave://skus-internals`
 
 ### Expected Results:
 
@@ -125,13 +124,18 @@ Product shows as `Paid` in `brave://skus-internals`, with an appropriate `expire
 12. click on `Plans`
 13. click on `Start free trial` on the `Leo Premium` section
 14. complete Stripe checkout
+15. click on `Plans`
+16. click on `Start free trial` on the `Brave Talk Premium` section
+17. complete Stripe checkout
+18. click on `Plans`
+19. click on `Buy now` on the `Brave Search Premium` section
 
 
 ### Expected Results:
 
 
 
-* purchase (a) specific combination(s) of the above
+### purchase (a) specific combination(s) of the above
 
 </details>
 
