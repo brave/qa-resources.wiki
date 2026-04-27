@@ -141,6 +141,55 @@
 
 ---
 
+## Tab restore
+
+### Recently closed tab - Ctrl+Shift+T restores same container
+
+- Open https://dev-pages.bravesoftware.com/storage/frames.html in container
+  **Work**.
+- Set a distinctive storage value and note the values shown for the main frame
+  and iframes.
+- Close the Work container tab.
+- Press **Ctrl+Shift+T** (or the platform equivalent for reopening the most
+  recently closed tab).
+- Verify the tab reopens in **Work**, not as a normal tab and not in another
+  container.
+- Refresh page.
+- Verify the storage values are still the Work container values.
+
+---
+
+### Recently closed tab - restore order with normal and container tabs
+
+- Open https://dev-pages.bravesoftware.com/storage/frames.html in a normal
+  non-container tab and set a distinctive normal-tab storage value.
+- Open the same URL in container **Personal** and set a different distinctive
+  value.
+- Close the normal tab, then close the Personal container tab.
+- Press **Ctrl+Shift+T** once.
+- Verify the Personal tab reopens first and is still in **Personal**.
+- Press **Ctrl+Shift+T** again.
+- Verify the normal tab reopens second and is still not associated with any
+  container.
+- Verify the restored tabs keep their separate storage values.
+
+---
+
+### Recently closed tab - multiple containers preserve identity
+
+- Open https://dev-pages.bravesoftware.com/storage/frames.html in container
+  **Social** and set a distinctive value.
+- Open the same URL in container **School** and set a different distinctive
+  value.
+- Close both tabs.
+- Reopen them with **Ctrl+Shift+T** until both tabs return.
+- Verify each reopened tab is associated with the same container it had when it
+  was closed.
+- Verify Social and School still show different storage values and do not share
+  data.
+
+---
+
 ## Session restore
 
 ### Session restore - container tabs preserve container
