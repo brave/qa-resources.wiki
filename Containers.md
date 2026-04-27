@@ -247,3 +247,32 @@
   non-container tab does not show the contained storage value.
 
 ---
+
+## Sync
+
+### Sync - contained tab on unsupported or disabled-feature browser
+
+- Set up tab and preferences Sync between two Brave profiles/devices.
+- On device A, enable Containers and open
+  https://dev-pages.bravesoftware.com/storage/frames.html in a container (for
+  example **Work**).
+- Confirm the tab is visible through synced tabs/history on device B.
+- On device B disable the Containers feature and restart.
+- Open the synced tab entry from device A.
+- Verify the tab opens with a URL in the form `containers+<uuid>:...`.
+- Verify the original page content is not loaded into the normal browsing
+  context.
+
+---
+
+### Sync - mapped container opens correctly on supported browser
+
+- Set up tab and preferences Sync between two Brave profiles/devices.
+- On device A, ensure a known container exists (for example **Work**).
+- On device A, open
+  https://dev-pages.bravesoftware.com/storage/frames.html in that container.
+- Wait until device A's tab is visible as a synced tab on device B.
+- On device B, open the synced tab from device A.
+- Verify Brave maps the synced tab to the matching local container on device B,
+  rather than opening it as a normal tab.
+- Verify the opened tab shows the expected container association in the UI.
