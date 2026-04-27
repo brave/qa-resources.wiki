@@ -1,10 +1,10 @@
 # Containers
 
-## Precondition
+## Preconditions
 
-### Precondition — feature enabled
+### Feature enabled
 
-- Enable the Containers feature.
+- Enable the Containers feature at `brave://flags`.
 - Restart the browser.
 - Open `brave://settings/braveContent`.
 - Verify a **Containers** section is visible (not only when the flag is
@@ -80,7 +80,7 @@
 ### Tab strip - manage from tab context menu
 
 - Right-click a tab, open **Open in container**, then choose **Manage
-  containers** (if offered there).
+  containers**.
 - Verify settings open to `brave://settings/braveContent` with Containers
   visible (same as **+** menu path).
 
@@ -93,10 +93,9 @@
 - Right-click a link (not the page background).
 - Verify **Open link in container** (or equivalent) appears.
 - Open the submenu and verify Personal, Work, Social, School (and **Manage
-  containers** if applicable).
+  containers**).
 - Choose **Work** (or any container).
-- Verify the link opens in a **new** tab assigned to that container (or the
-  documented behavior: new tab vs same tab).
+- Verify the link opens in a **new** tab assigned to that container.
 
 ---
 
