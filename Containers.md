@@ -1,6 +1,8 @@
 # Containers
 
-**Precondition — feature enabled**
+## Precondition
+
+### Precondition — feature enabled
 
 - Enable the Containers feature.
 - Restart the browser.
@@ -11,7 +13,9 @@
 
 ---
 
-**Settings — Containers section and defaults**
+## Settings
+
+### Containers section and defaults
 
 - With Containers enabled, open `brave://settings/braveContent`.
 - Verify a **Containers** section is present on that page.
@@ -23,7 +27,7 @@
 
 ---
 
-**Settings — feature disabled**
+### Feature disabled
 
 - Disable Containers feature, restart.
 - Open `brave://settings/braveContent`.
@@ -31,7 +35,9 @@
 
 ---
 
-**New tab (+) — context menu lists containers and manage**
+## Context menus
+
+### New tab (+) - context menu lists containers and manage
 
 - Open a normal window with at least one tab.
 - Right-click the **+** control (new tab button) in the tab strip.
@@ -45,7 +51,7 @@
 
 ---
 
-**New tab (+) — open new tab in a container**
+### New tab (+) - open new tab in a container
 
 - Right-click the **+** button.
 - Choose one container (for example **Work**) from the submenu.
@@ -56,7 +62,7 @@
 
 ---
 
-**Tab strip — “Open in container” submenu**
+### Tab strip - "Open in container" submenu
 
 - Open a tab that is **not** in a container (or in **Personal**, per your
   baseline).
@@ -71,7 +77,7 @@
 
 ---
 
-**Tab strip — manage from tab context menu**
+### Tab strip - manage from tab context menu
 
 - Right-click a tab, open **Open in container**, then choose **Manage
   containers** (if offered there).
@@ -80,7 +86,7 @@
 
 ---
 
-**Link context menu — “Open link in container”**
+### Link context menu - "Open link in container"
 
 - Open any page with a normal link (for example a simple HTML page or the frames
   test page below).
@@ -94,7 +100,17 @@
 
 ---
 
-**Storage isolation — frames test page**
+### Consistency - same submenu contents
+
+- Compare container lists from: right-click **+**, right-click tab → **Open in
+  container**, right-click link → **Open link in container**.
+- Verify the same four defaults appear everywhere.
+
+---
+
+## Storage isolation
+
+### Isolation on test page in frames
 
 - In a tab in container **Personal**, open
   https://dev-pages.bravesoftware.com/storage/frames.html
@@ -110,7 +126,7 @@
 
 ---
 
-**Open link in container — preserves isolation**
+### Open link in container - preserves isolation
 
 - In a **Personal** tab on
   https://dev-pages.bravesoftware.com/storage/frames.html, set a distinctive
@@ -125,9 +141,61 @@
 
 ---
 
-**Consistency — same submenu contents**
+## Session restore
 
-- Compare container lists from: right-click **+**, right-click tab → **Open in
-  container**, right-click link → **Open link in container**.
-- Verify the same four defaults appear everywhere.
+### Session restore - container tabs preserve container
 
+- Enable the browser setting that restores the previous session on startup, if
+  it is not already enabled.
+- Open https://dev-pages.bravesoftware.com/storage/frames.html in container
+  **Personal**.
+- Set a distinctive storage value and note the values shown for the main frame
+  and iframes.
+- Open the same URL in container **Work**.
+- Set a different distinctive storage value and note the values shown for the
+  main frame and iframes.
+- Quit Brave completely and restart it.
+- Verify both tabs are restored.
+- Verify each restored tab still shows the correct container association
+  (**Personal** stays Personal, **Work** stays Work).
+- Verify the storage values are still separated by container after restore:
+  Personal shows the Personal values, Work shows the Work values, and neither
+  tab reads from the normal/non-container storage partition.
+
+---
+
+### Session restore - mixed normal and container tabs
+
+- Enable previous-session restore.
+- Open https://dev-pages.bravesoftware.com/storage/frames.html in a normal
+  non-container tab.
+- Set a distinctive normal-tab storage value.
+- Open the same URL in container **Social** and set a different distinctive
+  value.
+- Quit Brave completely and restart it.
+- Verify both tabs are restored.
+- Verify the normal tab is still not associated with any container.
+- Verify the Social tab is still associated with **Social**.
+- Verify the normal tab and Social tab each retain their own stored values and
+  do not share storage after restore.
+
+---
+
+### Session restore - feature disabled protection
+
+- With Containers enabled, enable previous-session restore.
+- Open https://dev-pages.bravesoftware.com/storage/frames.html in container
+  **School**.
+- Set a distinctive storage value and confirm content is loaded.
+- Disable the Containers feature.
+- Restart Brave.
+- Verify the previously contained tab is restored with a URL in the form
+  `containers+<uuid>:...`.
+- Verify the tab does **not** load the original page content.
+- Verify the previously contained page's storage is not exposed in the normal
+  browsing context.
+- Verify navigating to the normal
+  `https://dev-pages.bravesoftware.com/storage/frames.html` URL in a separate
+  non-container tab does not show the contained storage value.
+
+---
