@@ -120,7 +120,7 @@
 - On the Work tab, **set** a **different** value than on Personal.
 - Switch back to the Personal tab and refresh or re-read displayed storage per
   page behavior.
-- Verify the Personal tab still shows the **Personal** value for the main frame,
+- Verify the Personal tab still shows the **Personal** value for the main frame (This page),
   not the Work value.
 
 ---
