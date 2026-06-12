@@ -258,7 +258,7 @@
   example **Work**).
 - Confirm the tab is visible through synced tabs/history on device B.
 - On device B disable the Containers feature and restart.
-- Open the synced tab entry from device A.
+- On device B open the synced tab entry that was created on device A.
 - Verify the tab opens with a URL in the form `containers+<uuid>:...`.
 - Verify the original page content is not loaded into the normal browsing
   context.
